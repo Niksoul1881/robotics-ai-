@@ -13,8 +13,10 @@
     <button class="solution-toggle" type="button" aria-expanded="false">Показать решение</button>
     <div class="solution-content" hidden>
         {{ .Inner | markdownify }}
-        <a class="solution-ask" href="{{ site.Params.telegramBot }}?start={{ $payload }}" target="_blank" rel="noopener" data-goal="bot_from_solution">
-            Не понял решение? Разобрать с Квасичем по шагам →
+        {{ with site.Params.telegramBot }}{{ if ne . "#bot" }}
+        <a class="solution-ask" href="{{ . }}?start={{ $payload }}" target="_blank" rel="noopener" data-goal="bot_from_solution">
+            Не понял решение? Разобрать по шагам →
         </a>
+        {{ end }}{{ end }}
     </div>
 </div>

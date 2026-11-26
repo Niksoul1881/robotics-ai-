@@ -1,4 +1,4 @@
-{{ define "main" }}
+﻿{{ define "main" }}
 
 <!-- 1. ВЕРНУЛ ПОЛОСУ ПРОКРУТКИ -->
 <div class="reading-progress">
@@ -104,25 +104,27 @@
         <article class="lesson-article">
             {{ .Content }}
             
+            {{ with site.Params.telegramBot }}
+            {{ if ne . "#bot" }}
             <!-- Telegram CTA -->
             <div class="cta-block">
                 <h3>Остались вопросы по теме?</h3>
-                <p>Профессор Квасич разберёт любую задачу из урока по шагам и подберёт тренировку под твои ошибки.</p>
-                <a href="{{ site.Params.telegramBot }}?start=lesson_{{ replaceRE "[^A-Za-z0-9_-]" "" .File.BaseFileName }}" class="btn btn-primary" target="_blank" rel="noopener" data-goal="bot_from_cta">
+                <p>Разберём любую задачу из урока по шагам и подберём тренировку под твои ошибки.</p>
+                <a href="{{ . }}?start=lesson_{{ replaceRE "[^A-Za-z0-9_-]" "" $.File.BaseFileName }}" class="btn btn-primary" target="_blank" rel="noopener" data-goal="bot_from_cta">
                     Разобрать в Telegram
                 </a>
-                {{- $lm := findRE "^[0-9]+" .File.BaseFileName 1 -}}
-                {{- $lnum := cond (gt (len $lm) 0) (strings.TrimLeft "0" (index $lm 0) | default "0") "" -}}
                 <p class="cta-pro-note">
-                    <a href="{{ site.Params.telegramBot }}?start=pro_{{ with $lnum }}l{{ . }}{{ else }}cta{{ end }}" target="_blank" rel="noopener" data-goal="pro_click">5 вопросов в день бесплатно. Безлимит и подробные разборы — Квасич Pro, 200 Stars за 30 дней →</a>
+                    <a href="{{ . }}?start=pro_cta" target="_blank" rel="noopener" data-goal="pro_click">Подробные разборы и тренировка под ошибки →</a>
                 </p>
             </div>
 
             <!-- Обратная связь по уроку -->
             <div class="feedback-block">
                 <span>Нашёл ошибку или есть вопрос по уроку?</span>
-                <a href="{{ site.Params.telegramBot }}?start=feedback_{{ replaceRE "[^A-Za-z0-9_-]" "" .File.BaseFileName }}" target="_blank" rel="noopener">Написать в Telegram →</a>
+                <a href="{{ . }}?start=feedback_{{ replaceRE "[^A-Za-z0-9_-]" "" $.File.BaseFileName }}" target="_blank" rel="noopener">Написать в Telegram →</a>
             </div>
+            {{ end }}
+            {{ end }}
 
             {{ partial "donate.html" . }}
         </article>

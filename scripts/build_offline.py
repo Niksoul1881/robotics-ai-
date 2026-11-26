@@ -1,4 +1,4 @@
-"""Собирает офлайн-версию курса в ОДИН html-файл.
+﻿"""Собирает офлайн-версию курса в ОДИН html-файл.
 
 Зачем: читать на даче без интернета. Внутрь вшиваются стили и все схемы
 (SVG кодируются в base64), поэтому файл открывается двойным кликом и не
@@ -14,7 +14,7 @@ import sys
 
 sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-PUBLIC = ROOT / "public"
+PUBLIC = ROOT / "offline" / "site"
 OUT = ROOT / "offline" / "Промышленный-ML-офлайн.html"
 
 # порядок модулей = порядок в data/program.yaml
@@ -61,6 +61,7 @@ def inline_images(block):
 sections = []
 nav = []
 found = 0
+included = {}   # "section/slug" -> anchor, чтобы починить внутренние ссылки
 for c in courses:
     written = []
     for les in c["lessons"]:
@@ -80,6 +81,7 @@ for c in courses:
         body = re.sub(r"(?s)<script.*?</script>", "", body)
         body = inline_images(body)
         anchor = f'les-{les["num"]}'
+        included[f'{c["id"]}/{les["slug"]}'] = anchor
         written.append((anchor, les["idx"], les["title"]))
         sections.append(
             f'<section id="{anchor}"><div class="ol-module">Модуль {c["num"]} · '
@@ -93,6 +95,22 @@ for c in courses:
         )
         nav.append(f'<div class="ol-mod"><b>Модуль {c["num"]}. {html.escape(c["title"])}</b>'
                    f'<ul>{items}</ul></div>')
+
+
+def fix_links(text):
+    """Внутренние ссылки: на включённые уроки — якорь, на остальные — просто текст."""
+    def repl(m):
+        path = m.group(1).strip("/")
+        label = m.group(2)
+        anchor = included.get(path)
+        if anchor:
+            return f'<a href="#{anchor}">{label}</a>'
+        # урок ещё не написан или это служебная страница — ссылку убираем
+        return label
+    return re.sub(r'<a href="/([a-z0-9\-]+/[^"/]+)/?">(.*?)</a>', repl, text, flags=re.S)
+
+
+body_html = fix_links("".join(sections))
 
 doc = f"""<!doctype html>
 <html lang="ru"><head><meta charset="utf-8">
@@ -133,7 +151,7 @@ body {{ background:#FAFAF9; }}
 </div>
 <div class="ol-wrap">
   <nav class="ol-nav">{''.join(nav)}</nav>
-  <main class="ol-main">{''.join(sections)}</main>
+  <main class="ol-main">{body_html}</main>
 </div>
 </body></html>"""
 
