@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600" font-family="Arial, Helvetica, sans-serif">
+  <rect width="1200" height="600" fill="#ffffff"/>
+  <text x="600" y="40" text-anchor="middle" font-size="25" font-weight="bold" fill="#111827">Что объединяет курс: одна цепочка от металла до денег</text>
+  <text x="600" y="70" text-anchor="middle" font-size="14" fill="#6B7280">Каждый модуль — один переход в цепочке. Пропустить переход нельзя: модель учится на том, что дал предыдущий шаг</text>
+
+  <!-- блоки -->
+  <g>
+    <rect x="30" y="100" width="200" height="115" rx="14" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2.5"/>
+    <text x="130" y="128" text-anchor="middle" font-size="13" font-weight="bold" fill="#475569">1. ПРОЦЕСС</text>
+    <text x="130" y="154" text-anchor="middle" font-size="13" fill="#1F2937">резец режет металл</text>
+    <text x="130" y="176" text-anchor="middle" font-size="12" fill="#6B7280">есть физика: сила,</text>
+    <text x="130" y="194" text-anchor="middle" font-size="12" fill="#6B7280">нагрев, износ</text>
+
+    <rect x="260" y="100" width="200" height="115" rx="14" fill="#FFF7ED" stroke="#FDBA74" stroke-width="2.5"/>
+    <text x="360" y="128" text-anchor="middle" font-size="13" font-weight="bold" fill="#9A3412">2. СИГНАЛ</text>
+    <text x="360" y="154" text-anchor="middle" font-size="13" fill="#1F2937">датчик даёт 4–20 мА</text>
+    <text x="360" y="176" text-anchor="middle" font-size="12" fill="#6B7280">физика стала</text>
+    <text x="360" y="194" text-anchor="middle" font-size="12" fill="#6B7280">напряжением</text>
+
+    <rect x="490" y="100" width="200" height="115" rx="14" fill="#EFF6FF" stroke="#93C5FD" stroke-width="2.5"/>
+    <text x="590" y="128" text-anchor="middle" font-size="13" font-weight="bold" fill="#1E40AF">3. ДАННЫЕ</text>
+    <text x="590" y="154" text-anchor="middle" font-size="13" fill="#1F2937">ПЛК пишет в историк</text>
+    <text x="590" y="176" text-anchor="middle" font-size="12" fill="#6B7280">метки времени,</text>
+    <text x="590" y="194" text-anchor="middle" font-size="12" fill="#6B7280">таблица, разметка</text>
+
+    <rect x="720" y="100" width="200" height="115" rx="14" fill="#F5F3FF" stroke="#C4B5FD" stroke-width="2.5"/>
+    <text x="820" y="128" text-anchor="middle" font-size="13" font-weight="bold" fill="#5B21B6">4. МОДЕЛЬ</text>
+    <text x="820" y="154" text-anchor="middle" font-size="13" fill="#1F2937">предсказание</text>
+    <text x="820" y="176" text-anchor="middle" font-size="12" fill="#6B7280">брак, износ,</text>
+    <text x="820" y="194" text-anchor="middle" font-size="12" fill="#6B7280">остаточный ресурс</text>
+
+    <rect x="950" y="100" width="215" height="115" rx="14" fill="#F0FDFA" stroke="#5EEAD4" stroke-width="2.5"/>
+    <text x="1057" y="128" text-anchor="middle" font-size="13" font-weight="bold" fill="#115E59">5. РЕШЕНИЕ</text>
+    <text x="1057" y="154" text-anchor="middle" font-size="13" fill="#1F2937">остановить / заменить</text>
+    <text x="1057" y="176" text-anchor="middle" font-size="12" fill="#6B7280">и посчитать,</text>
+    <text x="1057" y="194" text-anchor="middle" font-size="12" fill="#6B7280">сколько сэкономили</text>
+  </g>
+
+  <!-- стрелки между блоками -->
+  <g stroke="#111827" stroke-width="3">
+    <line x1="232" y1="157" x2="254" y2="157"/><line x1="462" y1="157" x2="484" y2="157"/>
+    <line x1="692" y1="157" x2="714" y2="157"/><line x1="922" y1="157" x2="944" y2="157"/>
+  </g>
+  <g fill="#111827">
+    <path d="M254,151 L266,157 L254,163 z"/><path d="M484,151 L496,157 L484,163 z"/>
+    <path d="M714,151 L726,157 L714,163 z"/><path d="M944,151 L956,157 L944,163 z"/>
+  </g>
+
+  <!-- модули -->
+  <g font-size="12.5" text-anchor="middle" fill="#6B7280">
+    <text x="130" y="238">модуль 2</text>
+    <text x="360" y="238">модули 1 и 5</text>
+    <text x="590" y="238">модуль 6</text>
+    <text x="820" y="238">модули 7–11</text>
+    <text x="1057" y="238">модули 12–14</text>
+  </g>
+
+  <!-- два мира -->
+  <rect x="90" y="258" width="300" height="28" rx="14" fill="#FFF7ED" stroke="#FDBA74" stroke-width="1.5"/>
+  <text x="240" y="277" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#9A3412">мир железа: модули 1, 2, 5</text>
+
+  <rect x="810" y="258" width="360" height="28" rx="14" fill="#F5F3FF" stroke="#C4B5FD" stroke-width="1.5"/>
+  <text x="990" y="277" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#5B21B6">мир данных и моделей: модули 6–14</text>
+  <text x="600" y="316" text-anchor="middle" font-size="12.5" fill="#0F766E">Петля обратной связи: в эксплуатации мониторинг возвращает нас к модели — дрейф данных, ложные тревоги, переобучение</text>
+
+  <line x1="30" y1="344" x2="1175" y2="344" stroke="#E7E5E4" stroke-width="2"/>
+
+  <text x="600" y="404" text-anchor="middle" font-size="15.5" font-weight="bold" fill="#111827">В этом и смысл: ML-инженер на производстве — переводчик между двумя мирами</text>
+  <text x="600" y="434" text-anchor="middle" font-size="13.5" fill="#374151">Технолог говорит «деталь ведёт» — это про мир железа. Дата-сайентист говорит «у признака высокий эксцесс» — это про мир данных.</text>
+  <text x="600" y="458" text-anchor="middle" font-size="13.5" fill="#374151">Обычно между ними стена. Курс снимает её: каждый урок проходит цепочку насквозь, от физики до метрики.</text>
+
+  <rect x="180" y="486" width="840" height="56" rx="10" fill="#FFF7ED" stroke="#FDBA74" stroke-width="2"/>
+  <text x="600" y="510" text-anchor="middle" font-size="13.5" font-weight="bold" fill="#9A3412">Правило курса: модель без понимания процесса — это гадание.</text>
+  <text x="600" y="530" text-anchor="middle" font-size="13.5" font-weight="bold" fill="#9A3412">Понимание процесса без модели — это ручной труд. Нужно и то, и другое, и в этом порядке.</text>
+
+  <text x="600" y="576" text-anchor="middle" font-size="12" fill="#9CA3AF">Практика связывает всё: 20 заданий в каждом уроке идут по цепочке — от «что происходит в цеху» до «сколько это стоит в рублях»</text>
+</svg>
