@@ -48,3 +48,4 @@ for f in sorted((ROOT / "content").rglob("[0-9]*.md")):
         print(f"  {f.relative_to(ROOT)}: {', '.join(issues)}")
 
 print(f"уроков готово: {n}, с замечаниями: {bad}")
+sys.exit(1 if bad else 0)

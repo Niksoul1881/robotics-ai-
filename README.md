@@ -66,9 +66,9 @@
 1. Открыть `LESSON-PROMPT-INDUSTRIAL.md` — это инструкция.
 2. Взять название и номер из `PROGRAM.md`.
 3. Написать файл в `content/<модуль>/NNN-slug.md`.
-4. Нарисовать 5–6 схем в `static/images/lessons/NNN/`.
+4. Нарисовать 5–8 схем в `static/images/lessons/NNN/` (в курсе 1 — 6–8).
 5. Проверить: `python scripts/check_lessons.py`
-6. Собрать офлайн: `python scripts/build_offline.py`
+6. Обновить сайт для офлайна: `hugo --baseURL http://localhost:8080/ --destination offline/site`. Затем выполнить `python scripts/build_offline.py`.
 7. Закоммитить и запушить — GitHub Pages пересоберётся сам.
 
 **Посмотреть локально:**
@@ -79,5 +79,5 @@ hugo server --noBuildLock --bind 127.0.0.1 --port 1314
 ## Статус
 
 - Модулей: **14**, уроков в программе: **257**
-- Написано: **4** (электрика 1, производство 1–3)
-- Осталось: **253**
+- Написано: **5** (электрика 1, производство 1–4)
+- Осталось: **252**
