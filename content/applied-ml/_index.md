@@ -65,3 +65,7 @@ title: "Прикладной ML"
 3. [ROC AUC и первые две тревоги](/applied-ml/week-08-lesson-03/)
 4. [Редкие опоздания: почему падает precision](/applied-ml/week-08-lesson-04/)
 5. [Практика: вероятности и очередь диспетчера](/applied-ml/week-08-lesson-05/)
+
+## Неделя 9
+
+1. [Дерево решений: один вопрос, два прогноза](/applied-ml/week-09-lesson-01/)
