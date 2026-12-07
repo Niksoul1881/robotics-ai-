@@ -1,0 +1,11 @@
+{"request_id":"base-1","route":"/predict","status":200,"duration_ms":3,"model":"contrast-a","label":1,"error":null}
+{"request_id":"base-2","route":"/predict","status":200,"duration_ms":3,"model":"contrast-a","label":1,"error":null}
+{"request_id":"base-3","route":"/predict","status":200,"duration_ms":3,"model":"contrast-a","label":0,"error":null}
+{"request_id":"base-4","route":"/predict","status":200,"duration_ms":3,"model":"contrast-a","label":0,"error":null}
+{"request_id":"base-5","route":"/predict","status":200,"duration_ms":3,"model":"contrast-a","label":0,"error":null}
+{"request_id":"base-6","route":"/predict","status":200,"duration_ms":3,"model":"contrast-a","label":0,"error":null}
+{"request_id":"base-7","route":"/predict","status":200,"duration_ms":3,"model":"contrast-a","label":0,"error":null}
+{"request_id":"base-8","route":"/predict","status":200,"duration_ms":3,"model":"contrast-a","label":0,"error":null}
+{"request_id":"base-9","route":"/predict","status":422,"duration_ms":3,"model":"contrast-a","label":null,"error":"invalid_frame"}
+{"request_id":"base-10","route":"/predict","status":200,"duration_ms":3,"model":"contrast-b","label":1,"error":null}
+{"request_id":"base-11","route":"/predict","status":200,"duration_ms":3,"model":"contrast-b","label":0,"error":null}

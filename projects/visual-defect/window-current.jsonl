@@ -1,0 +1,12 @@
+{"request_id":"current-1","route":"/predict","status":200,"duration_ms":3,"model":"contrast-a","label":1,"error":null}
+{"request_id":"current-2","route":"/predict","status":200,"duration_ms":3,"model":"contrast-a","label":1,"error":null}
+{"request_id":"current-3","route":"/predict","status":200,"duration_ms":3,"model":"contrast-a","label":1,"error":null}
+{"request_id":"current-4","route":"/predict","status":200,"duration_ms":3,"model":"contrast-a","label":1,"error":null}
+{"request_id":"current-5","route":"/predict","status":200,"duration_ms":3,"model":"contrast-a","label":1,"error":null}
+{"request_id":"current-6","route":"/predict","status":200,"duration_ms":3,"model":"contrast-a","label":1,"error":null}
+{"request_id":"current-7","route":"/predict","status":200,"duration_ms":3,"model":"contrast-a","label":0,"error":null}
+{"request_id":"current-8","route":"/predict","status":200,"duration_ms":3,"model":"contrast-a","label":0,"error":null}
+{"request_id":"current-9","route":"/predict","status":422,"duration_ms":3,"model":"contrast-a","label":null,"error":"invalid_frame"}
+{"request_id":"current-10","route":"/predict","status":200,"duration_ms":3,"model":"contrast-b","label":1,"error":null}
+{"request_id":"current-11","route":"/predict","status":200,"duration_ms":3,"model":"contrast-b","label":1,"error":null}
+{"request_id":"current-12","route":"/predict","status":200,"duration_ms":3,"model":"contrast-c","label":0,"error":null}
