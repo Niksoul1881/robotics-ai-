@@ -1,0 +1,13 @@
+{
+  "target": "units_sold_same_day",
+  "release_local_time": "08:00",
+  "development_start": "2026-09-07",
+  "development_end": "2026-09-27",
+  "final_start": "2026-09-28",
+  "final_end": "2026-10-11",
+  "sku": ["A", "B"],
+  "baseline": "weekly",
+  "candidate": "combined",
+  "promotion_adjustment": 4,
+  "score": "mae_on_common_known_pairs"
+}
