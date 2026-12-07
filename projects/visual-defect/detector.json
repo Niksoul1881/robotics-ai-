@@ -1,0 +1,5 @@
+{
+  "schema": 1,
+  "model": "contrast-a",
+  "threshold": 0.25
+}
