@@ -157,3 +157,4 @@ title: "Прикладной ML"
 ## Неделя 20
 
 1. [Первый HTTP API детектора](/applied-ml/week-20-lesson-01/)
+2. [Контракт HTTP: OpenAPI и проверка живых ответов](/applied-ml/week-20-lesson-02/)

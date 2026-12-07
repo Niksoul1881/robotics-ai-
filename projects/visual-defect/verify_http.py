@@ -7,7 +7,7 @@ from unittest import TestCase
 from api import ROOT, make_server
 from detector import load_detector, predict
 
-def run_checks():
+def run_checks(observe=None):
     detector = load_detector((ROOT / "detector.json").read_text(encoding="utf-8"))
     fixtures = json.loads((ROOT / "fixtures.json").read_text(encoding="utf-8"))
     check = TestCase()
@@ -21,7 +21,10 @@ def run_checks():
                 with_connection.request(method, path, body=body, headers={"Content-Type": media})
                 response = with_connection.getresponse()
                 check.assertEqual(response.getheader("Content-Type"), "application/json")
-                return response.status, json.loads(response.read())
+                payload = json.loads(response.read())
+                if observe is not None:
+                    observe(method, path, response.status, payload)
+                return response.status, payload
             finally:
                 with_connection.close()
 
