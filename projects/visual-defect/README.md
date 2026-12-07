@@ -30,3 +30,11 @@ python -B projects/visual-defect/verify_http.py
 Проверка сама запускает локальный сервер на свободном порту и закрывает его. Учебный API пока не упакован в Docker.
 
 Формальный контракт описан в `openapi.json`. Чтобы сверить описанные ответы с работающим сервером, запусти `python -B projects/visual-defect/verify_contract.py`.
+
+Когда API запущен, отправь пример кадра клиентом:
+
+```powershell
+python -B projects/visual-defect/client.py projects/visual-defect/example-frame.json
+```
+
+Для самостоятельной проверки клиента без ручного запуска сервера используй `python -B projects/visual-defect/verify_client.py`.

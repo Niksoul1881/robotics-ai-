@@ -158,3 +158,4 @@ title: "Прикладной ML"
 
 1. [Первый HTTP API детектора](/applied-ml/week-20-lesson-01/)
 2. [Контракт HTTP: OpenAPI и проверка живых ответов](/applied-ml/week-20-lesson-02/)
+3. [Клиент детектора: прогноз, отказ и сетевой сбой](/applied-ml/week-20-lesson-03/)
