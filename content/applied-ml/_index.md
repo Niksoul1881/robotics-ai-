@@ -63,3 +63,4 @@ title: "Прикладной ML"
 1. [Логистическая регрессия: оцениваем риск опоздания](/applied-ml/week-08-lesson-01/)
 2. [Калибровка: что означает риск 70%](/applied-ml/week-08-lesson-02/)
 3. [ROC AUC и первые две тревоги](/applied-ml/week-08-lesson-03/)
+4. [Редкие опоздания: почему падает precision](/applied-ml/week-08-lesson-04/)
