@@ -22,7 +22,7 @@ def child(root, script, *args):
         raise RuntimeError(f"{script} failed:\n{result.stdout}{result.stderr}")
     return result.stdout
 
-def run(revision):
+def run(revision, include_demo=False):
     commit = git("rev-parse", "--verify", "--end-of-options", revision + "^{commit}").decode().strip()
     archive = git("archive", "--format=zip", commit, "--", PROJECT.as_posix())
     with TemporaryDirectory(prefix="detector-repro-") as target:
@@ -43,10 +43,19 @@ def run(revision):
         if not expected.issubset(incident.splitlines()):
             raise RuntimeError("incident replay disagrees with the stored example")
         print("incident: coverage 8/8, FP=3 FN=1")
+        if include_demo:
+            demo = child(clean, "demo.py")
+            lines = demo.splitlines()
+            if ("invalid frame: HTTP 422, no prediction" not in lines
+                    or not any(line.startswith("edge: ") and line.endswith("result=known_miss")
+                               for line in lines)):
+                raise RuntimeError("handoff demo lacks the known miss or explicit rejection")
+            print("demo: known miss and rejection reproduced")
     print("clean export removed")
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("--revision", default="HEAD")
+    parser.add_argument("--demo", action="store_true", help="also verify the defense demo")
     args = parser.parse_args()
-    run(args.revision)
+    run(args.revision, args.demo)
