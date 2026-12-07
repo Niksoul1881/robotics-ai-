@@ -136,3 +136,4 @@ title: "Прикладной ML"
 2. [Autograd: сверяем градиент PyTorch с расчётом руками](/applied-ml/week-17-lesson-02/)
 3. [Цикл обучения: SGD и контроль на новых кадрах](/applied-ml/week-17-lesson-03/)
 4. [Linear: где заканчиваются возможности одного слоя](/applied-ml/week-17-lesson-04/)
+5. [Практика с ReLU: сеть видит обе стороны, но теряет центр](/applied-ml/week-17-lesson-05/)
