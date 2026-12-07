@@ -17,10 +17,10 @@ ASSORTMENT = {"A": (START, START + timedelta(days=20)),
               "B": (START, START + timedelta(days=20))}
 
 
-def synthetic_panel():
+def synthetic_panel(days=21):
     rows = []
     for sku, level in [("A", 10), ("B", 20)]:
-        for i in range(21):
+        for i in range(days):
             day = START + timedelta(days=i)
             sold = level + i % 7 + i // 7
             if sku == "A" and i == 14:
