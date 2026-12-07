@@ -38,3 +38,5 @@ python -B projects/visual-defect/client.py projects/visual-defect/example-frame.
 ```
 
 Для самостоятельной проверки клиента без ручного запуска сервера используй `python -B projects/visual-defect/verify_client.py`.
+
+Для сквозной проверки именно команд запуска сервера и клиента выполни `python -B projects/visual-defect/verify_smoke.py`. Она проверяет stdout, код выхода и завершение дочернего сервера.
