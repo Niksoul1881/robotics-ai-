@@ -1,0 +1,10 @@
+{
+  "expected": 28,
+  "known_facts": 27,
+  "paired": 27,
+  "weekly_mae": 4.185185185185185,
+  "combined_mae": 0.8148148148148148,
+  "delta_total": -91.0,
+  "start": "2026-09-28",
+  "end": "2026-10-11"
+}
