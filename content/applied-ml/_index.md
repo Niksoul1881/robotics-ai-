@@ -166,3 +166,4 @@ title: "Прикладной ML"
 
 1. [Первый Docker-образ детектора](/applied-ml/week-21-lesson-01/)
 2. [Контейнерный smoke-тест: готовность, запрос и остановка](/applied-ml/week-21-lesson-02/)
+3. [Идентификатор Docker-образа и сверка файлов](/applied-ml/week-21-lesson-03/)
