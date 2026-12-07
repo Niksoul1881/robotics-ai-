@@ -20,7 +20,9 @@
                 {{ range .CurrentSection.RegularPages }}
                     {{ $numMatch := findRE "^[0-9]+" .File.BaseFileName }}
                     {{ $num := 0 }}
-                    {{ if $numMatch }}
+                    {{ if eq $.Section "applied-ml" }}
+                        {{ $num = .Weight }}
+                    {{ else if $numMatch }}
                         {{ $trimmed := strings.TrimLeft "0" (index $numMatch 0) }}
                         {{ if ne $trimmed "" }}
                             {{ $num = int $trimmed }}
@@ -49,11 +51,15 @@
             <h1>{{ .Title }}</h1>
             <p class="subtitle">{{ .Params.description }}</p>
 
+            {{ if eq .Section "applied-ml" }}
+            <div class="lesson-content applied-ml-toc">{{ .Content }}</div>
+            {{ else }}
             <div class="welcome-card">
                 <h2>Выбери урок</h2>
                 <p>Нажми на кнопку «Уроки» внизу экрана,<br>чтобы открыть список тем.</p>
                 <div class="lesson-counter">{{ len .Pages }} уроков ждут тебя!</div>
             </div>
+            {{ end }}
         </div>
     </div>
 </div>
