@@ -134,3 +134,4 @@ title: "Прикладной ML"
 
 1. [Тензоры PyTorch: от двух кадров к двум оценкам](/applied-ml/week-17-lesson-01/)
 2. [Autograd: сверяем градиент PyTorch с расчётом руками](/applied-ml/week-17-lesson-02/)
+3. [Цикл обучения: SGD и контроль на новых кадрах](/applied-ml/week-17-lesson-03/)
