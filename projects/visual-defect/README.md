@@ -90,3 +90,5 @@ python -B projects/visual-defect/verify_rollback.py
 Два непересекающихся окна можно сравнить командой `python -B projects/visual-defect/compare_windows.py projects/visual-defect/window-base.jsonl projects/visual-defect/window-current.jsonl`. Учебный сигнал означает, что стоит проверить состав входов и качество с метками, а не что модель автоматически сломалась.
 
 Учебный аудит запоздавших меток: `python -B projects/visual-defect/quality_audit.py projects/visual-defect/window-current.jsonl projects/visual-defect/example-labels.csv --as-of 3`. CSV здесь имитирует внешнюю проверку с уже сопоставленными ID запросов. Это офлайн-пример, API не собирает метки осмотра.
+
+Разбор учебного инцидента: `python -B projects/visual-defect/incident_replay.py --as-of 3`. Для сравнения повтори с `--as-of 1`. Команда читает сохранённые данные и не меняет конфигурацию детектора.
