@@ -13,6 +13,8 @@ class Day:
 
 
 START = date(2026, 8, 3)
+ASSORTMENT = {"A": (START, START + timedelta(days=20)),
+              "B": (START, START + timedelta(days=20))}
 
 
 def synthetic_panel():
@@ -43,11 +45,22 @@ def weekly_reference(sku, target_day, release_day, history):
     return history.get((sku, lag_day))
 
 
-def evaluate(rows, first_day, last_day):
+def expected_keys(assortment, first_day, last_day):
+    if first_day > last_day:
+        raise ValueError("Invalid evaluation window")
+    keys = []
+    for sku, (active_from, active_until) in sorted(assortment.items()):
+        if active_from > active_until:
+            raise ValueError(f"Invalid active interval: {sku}")
+        start, end = max(first_day, active_from), min(last_day, active_until)
+        keys.extend((sku, start + timedelta(days=i))
+                    for i in range((end-start).days+1))
+    return keys
+
+
+def evaluate(rows, first_day, last_day, assortment=ASSORTMENT):
     history = indexed(rows)
-    expected = [(sku, first_day + timedelta(days=i))
-                for sku in sorted({r.sku for r in rows})
-                for i in range((last_day-first_day).days+1)]
+    expected = expected_keys(assortment, first_day, last_day)
     scored = []
     for sku, day in expected:
         # This source contract closes a known daily fact before the next release.
