@@ -40,3 +40,12 @@ python -B projects/visual-defect/client.py projects/visual-defect/example-frame.
 Для самостоятельной проверки клиента без ручного запуска сервера используй `python -B projects/visual-defect/verify_client.py`.
 
 Для сквозной проверки именно команд запуска сервера и клиента выполни `python -B projects/visual-defect/verify_smoke.py`. Она проверяет stdout, код выхода и завершение дочернего сервера.
+
+Перед упаковкой проверь все уровни одной командой:
+
+```powershell
+python -B projects/visual-defect/verify_all.py
+python -B projects/visual-defect/verify_all.py --stage http-contract
+```
+
+Вторая команда повторяет только выбранный уровень и печатает подробный отчёт. Первая останавливается на первом сбое и не считает непроверенные уровни успешными.
