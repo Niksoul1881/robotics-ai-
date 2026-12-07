@@ -40,3 +40,4 @@ title: "Прикладной ML"
 2. [Дубли событий и версии заказов](/applied-ml/week-05-lesson-02/)
 3. [Проверяем витрину перед JOIN](/applied-ml/week-05-lesson-03/)
 4. [Одинаковое среднее, разные продажи](/applied-ml/week-05-lesson-04/)
+5. [Практика: витрина с проверками](/applied-ml/week-05-lesson-05/)
