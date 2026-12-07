@@ -45,6 +45,18 @@ def weekly_reference(sku, target_day, release_day, history):
     return history.get((sku, lag_day))
 
 
+def weekly_with_fallback(sku, day, history, max_age=3):
+    weekly = weekly_reference(sku, day, day, history)
+    if weekly is not None:
+        return weekly, "weekly", day - timedelta(days=7)
+    for age in range(1, max_age + 1):
+        source_day = day - timedelta(days=age)
+        value = history.get((sku, source_day))
+        if value is not None:
+            return value, "last_known", source_day
+    return None, "no_history", None
+
+
 def expected_keys(assortment, first_day, last_day):
     if first_day > last_day:
         raise ValueError("Invalid evaluation window")
