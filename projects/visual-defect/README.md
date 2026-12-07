@@ -68,3 +68,13 @@ python -B projects/visual-defect/client.py projects/visual-defect/example-frame.
 После сборки запусти `python -B projects/visual-defect/verify_container.py`. Проверка временно запускает образ на свободном локальном порту, ждёт `/health`, сверяет эталоны и отказ, затем проверяет код остановки и удаляет свой контейнер.
 
 Чтобы записать сведения о локальном образе и сверить три рабочих файла с текущим исходником, запусти `python -B projects/visual-defect/image_report.py`. Команда выводит JSON с ID образа, платформой, подписью базового образа из Dockerfile и контрольными суммами файлов. Для краткого вывода добавь `--summary`. Это не аттестация происхождения образа.
+
+## Репетиция переключения и отката
+
+```powershell
+docker build -t visual-defect-course:local projects/visual-defect
+docker build -t visual-defect-course:candidate --build-arg DETECTOR_CONFIG=detector-candidate.json projects/visual-defect
+python -B projects/visual-defect/verify_rollback.py
+```
+
+Кандидат специально поднимает порог. Скрипт запускает оба образа по ID на временных локальных портах и меняет адрес только своего тестового клиента. Внешнего маршрутизатора и выкладки нет. Оба тестовых контейнера удаляются.

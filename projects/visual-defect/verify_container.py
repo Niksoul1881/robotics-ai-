@@ -25,28 +25,32 @@ def get_health(port):
     finally:
         connection.close()
 
+def wait_ready(cid, model):
+    check = TestCase()
+    binding = docker("port", cid, "8000/tcp")
+    match = re.fullmatch(r"127\.0\.0\.1:(\d+)", binding)
+    check.assertIsNotNone(match, f"unexpected port mapping: {binding}")
+    port = int(match[1])
+    deadline = monotonic() + 10
+    while True:
+        try:
+            status, health = get_health(port)
+            if status == 200:
+                check.assertEqual(health, {"status": "ok", "model": model})
+                return port
+        except (OSError, HTTPException, ValueError):
+            pass
+        if monotonic() >= deadline:
+            raise RuntimeError(f"health timeout; logs: {docker('logs', cid)}")
+        sleep(0.15)
+
 def run(image):
     check = TestCase()
     cases = json.loads((ROOT / "fixtures.json").read_text(encoding="utf-8"))
     cid = docker("run", "-d", "-p", "127.0.0.1::8000", image)
     stopped = False
     try:
-        binding = docker("port", cid, "8000/tcp")
-        match = re.fullmatch(r"127\.0\.0\.1:(\d+)", binding)
-        check.assertIsNotNone(match, f"unexpected port mapping: {binding}")
-        port = int(match[1])
-        deadline = monotonic() + 10
-        while True:
-            try:
-                status, health = get_health(port)
-                if status == 200:
-                    break
-            except (OSError, HTTPException, ValueError):
-                pass
-            if monotonic() >= deadline:
-                raise RuntimeError(f"health timeout; logs: {docker('logs', cid)}")
-            sleep(0.15)
-        check.assertEqual(health, {"status": "ok", "model": "contrast-a"})
+        port = wait_ready(cid, "contrast-a")
         print("container health: 200 contrast-a")
 
         for case in cases:
