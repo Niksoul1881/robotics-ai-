@@ -3,13 +3,15 @@ import argparse
 import json
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
+from time import perf_counter
+from uuid import uuid4
 
 from detector import load_detector, predict
 
 ROOT = Path(__file__).resolve().parent
 MAX_BODY = 4096
 
-def make_server(host="127.0.0.1", port=8000):
+def make_server(host="127.0.0.1", port=8000, emit=None):
     detector = load_detector((ROOT / "detector.json").read_text(encoding="utf-8"))
 
     class Handler(BaseHTTPRequestHandler):
@@ -24,14 +26,30 @@ def make_server(host="127.0.0.1", port=8000):
             self.send_header("Content-Length", str(len(body)))
             self.end_headers()
             self.wfile.write(body)
+            if emit is not None:
+                emit({
+                    "request_id": self.request_id,
+                    "route": self.path if self.path in {"/health", "/predict"} else "unmatched",
+                    "status": status,
+                    "duration_ms": round((perf_counter() - self.started) * 1000, 3),
+                    "model": detector.model_version,
+                    "label": payload.get("label"),
+                    "error": payload.get("error"),
+                })
+
+        def begin_request(self):
+            self.started = perf_counter()
+            self.request_id = uuid4().hex
 
         def do_GET(self):
+            self.begin_request()
             if self.path == "/health":
                 self.reply(200, {"status": "ok", "model": detector.model_version})
             else:
                 self.reply(404, {"error": "not_found"})
 
         def do_POST(self):
+            self.begin_request()
             if self.path != "/predict":
                 self.reply(404, {"error": "not_found"})
                 return
@@ -75,8 +93,12 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("--host", default="127.0.0.1")
     parser.add_argument("--port", type=int, default=8000)
+    parser.add_argument("--log-requests", action="store_true")
     args = parser.parse_args()
-    with make_server(args.host, args.port) as server:
+    def emit_json(event):
+        print(json.dumps(event, allow_nan=False), flush=True)
+
+    with make_server(args.host, args.port, emit_json if args.log_requests else None) as server:
         print(f"Listening at http://{args.host}:{server.server_port}", flush=True)
         try:
             server.serve_forever()
