@@ -18,6 +18,8 @@ python -B projects/visual-defect/verify_snapshot.py --revision HEAD --demo
 
 `python -B projects/visual-defect/verify_docker_release.py` собирает локальные образы, сверяет файлы, повторяет работу HTTP и репетирует возврат. Запускай её с Docker Engine в проверяемой версии рабочей папки. Если этот путь недоступен, запиши «Docker не проверен», а не «пройден». Образы не публикуются.
 
+Чтобы Python-проверки, демонстрация и Docker относились к одному и тому же зафиксированному снимку, запусти `python -B projects/visual-defect/verify_snapshot.py --revision HEAD --demo --docker`. Команда собирает оба локальных образа из временного Git-экспорта.
+
 ## Что передать вместе с результатом
 
 - Полный SHA коммита, версию Python и окружение.
