@@ -16,7 +16,7 @@ print(json.dumps({name: hashlib.sha256(Path(name).read_bytes()).hexdigest()
                   for name in names}))
 """
 
-def report(tag):
+def report(tag, config_name="detector.json"):
     data = json.loads(docker("image", "inspect", tag))[0]
     image_id = data["Id"]
     if re.fullmatch(r"sha256:[0-9a-f]{64}", image_id) is None:
@@ -25,14 +25,15 @@ def report(tag):
     base = re.fullmatch(r"FROM (\S+@sha256:[0-9a-f]{64})", line)
     if base is None:
         raise ValueError("Dockerfile base is not pinned")
-    expected = {name: sha256((ROOT / name).read_bytes()).hexdigest() for name in RUNTIME}
+    expected = {name: sha256((ROOT / (config_name if name == "detector.json" else name))
+                             .read_bytes()).hexdigest() for name in RUNTIME}
     observed = json.loads(docker("run", "--pull=never", "--rm", "--network", "none",
                                  image_id, "python", "-c", INSIDE))
     if observed != expected:
         differing = sorted(name for name in set(observed) | set(expected)
                            if observed.get(name) != expected.get(name))
         raise ValueError(f"image files differ: {', '.join(differing)}")
-    config = json.loads((ROOT / "detector.json").read_text(encoding="utf-8"))
+    config = json.loads((ROOT / config_name).read_text(encoding="utf-8"))
     return {"image_id": image_id, "tag": tag, "platform": f"{data['Os']}/{data['Architecture']}",
             "base_in_dockerfile": base[1], "model": config["model"],
             "runtime_sha256": expected}
@@ -40,9 +41,11 @@ def report(tag):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("--image", default="visual-defect-course:local")
+    parser.add_argument("--config", choices=("detector.json", "detector-candidate.json"),
+                        default="detector.json", help="expected source configuration")
     parser.add_argument("--summary", action="store_true")
     args = parser.parse_args()
-    result = report(args.image)
+    result = report(args.image, args.config)
     if args.summary:
         print("base: digest pinned in Dockerfile")
         print("image ID: sha256 recorded")
