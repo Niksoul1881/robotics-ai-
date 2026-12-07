@@ -64,3 +64,5 @@ python -B projects/visual-defect/client.py projects/visual-defect/example-frame.
 ```
 
 Останови контейнер Ctrl+C в терминале с `docker run`. Порт публикуется для локальной работы, а клиент и проверочные данные остаются на хосте.
+
+После сборки запусти `python -B projects/visual-defect/verify_container.py`. Проверка временно запускает образ на свободном локальном порту, ждёт `/health`, сверяет эталоны и отказ, затем проверяет код остановки и удаляет свой контейнер.
