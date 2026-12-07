@@ -92,3 +92,7 @@ python -B projects/visual-defect/verify_rollback.py
 Учебный аудит запоздавших меток: `python -B projects/visual-defect/quality_audit.py projects/visual-defect/window-current.jsonl projects/visual-defect/example-labels.csv --as-of 3`. CSV здесь имитирует внешнюю проверку с уже сопоставленными ID запросов. Это офлайн-пример, API не собирает метки осмотра.
 
 Разбор учебного инцидента: `python -B projects/visual-defect/incident_replay.py --as-of 3`. Для сравнения повтори с `--as-of 1`. Команда читает сохранённые данные и не меняет конфигурацию детектора.
+
+## Повтор из чистого снимка
+
+`python -B projects/visual-defect/verify_snapshot.py --revision HEAD` экспортирует папку проекта из коммита, запускает проверки в отдельном временном каталоге и удаляет экспорт. Грязная рабочая папка, незакоммиченные файлы и Python-пакеты пользователя не нужны. Используются установленный Git и текущий интерпретатор Python. Docker отдельно проверяется командой `verify_docker_release.py`.
