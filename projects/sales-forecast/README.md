@@ -11,9 +11,12 @@ python scripts/applied_ml_week15_protocol.py
 python scripts/applied_ml_week15_holdout.py
 python scripts/applied_ml_week15_report.py --out forecast-final-report
 python scripts/applied_ml_week15_verify.py
+python scripts/applied_ml_week15_reference.py
 ```
 
 Первая команда проверяет протокол на разработке, не открывая финальные даты. Вторая оценивает зафиксированные правила на финальном периоде. Третья создаёт `forecasts.csv` и `metrics.json` в новом каталоге и не перезаписывает существующий. Четвёртая запускает проверку ключей, покрытия, пересчёта ошибок и повторяемости.
+
+Пятая команда сравнивает новый запуск с сохранёнными [построчными прогнозами](reference/forecasts.csv) и [метриками](reference/metrics.json), не перезаписывая эталон.
 
 ## Контракт
 
