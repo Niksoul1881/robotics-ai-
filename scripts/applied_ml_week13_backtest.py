@@ -18,11 +18,16 @@ def build_series():
     return rows
 
 
-def replay(events, sku, day):
+def replay_details(events, sku, day):
     history = snapshot(events, day)
-    base, path, _ = weekly_with_fallback(sku, day, history)
+    base, path, source_day = weekly_with_fallback(sku, day, history)
     drift = weekly_drift(sku, day, history)
     trend = max(0,base+drift) if path == "weekly" and drift is not None else base
+    return base, trend, path, source_day, drift
+
+
+def replay(events, sku, day):
+    base, trend, _, _, _ = replay_details(events, sku, day)
     return base, trend
 
 
