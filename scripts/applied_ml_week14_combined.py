@@ -18,12 +18,11 @@ def forecast(sku, day, base, lift, plans, readings, no_replenishment):
     return (base,promo,stock_only,combined),status,route
 
 
-def main():
+def fixture():
     # Plan state, opening stock, measurement age, no inbound, observed sales.
     cases = [("active",6,20,True,6), ("active",20,20,True,14),
              ("late",8,20,True,8), ("cancelled",12,20,True,11),
              ("active",2,20,False,13), ("absent",0,180,True,10)]
-    errors = [[],[],[],[]]
     for i, (state,units,age,bounded,fact) in enumerate(cases,28):
         day = START+timedelta(days=i)
         cutoff = release(day)
@@ -33,6 +32,12 @@ def main():
         if state == "cancelled":
             plans.append(Plan("A",day,cutoff-timedelta(hours=1),2,False))
         readings = [Stock(units,cutoff-timedelta(minutes=age),cutoff-timedelta(minutes=5))]
+        yield day, plans, readings, bounded, fact
+
+
+def main():
+    errors = [[],[],[],[]]
+    for day, plans, readings, bounded, fact in fixture():
         predictions, status, route = forecast("A",day,10,4,plans,readings,bounded)
         for series, value in zip(errors,predictions):
             series.append(abs(value-fact))
