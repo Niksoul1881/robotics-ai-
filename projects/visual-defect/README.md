@@ -84,3 +84,5 @@ python -B projects/visual-defect/verify_rollback.py
 ## Журнал запросов
 
 Добавь `--log-requests` к запуску `api.py`, чтобы печатать JSON-событие после прикладного ответа. Событие не содержит пикселей, тела запроса или произвольного пути. Проверка: `python -B projects/visual-defect/verify_logs.py`.
+
+Сводка выбранного окна: `python -B projects/visual-defect/metrics_window.py projects/visual-defect/example-events.jsonl`. Вход — только строки событий JSONL, без строки запуска сервера. Сводка разделяет версии, отказы и тревоги. Она не рассчитывает качество без истинных меток.
