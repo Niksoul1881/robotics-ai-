@@ -27,7 +27,7 @@ python -B projects/visual-defect/api.py
 python -B projects/visual-defect/verify_http.py
 ```
 
-Проверка сама запускает локальный сервер на свободном порту и закрывает его. Учебный API пока не упакован в Docker.
+Проверка сама запускает локальный сервер на свободном порту и закрывает его.
 
 Формальный контракт описан в `openapi.json`. Чтобы сверить описанные ответы с работающим сервером, запусти `python -B projects/visual-defect/verify_contract.py`.
 
@@ -49,3 +49,18 @@ python -B projects/visual-defect/verify_all.py --stage http-contract
 ```
 
 Вторая команда повторяет только выбранный уровень и печатает подробный отчёт. Первая останавливается на первом сбое и не считает непроверенные уровни успешными.
+
+## Локальный запуск в Docker
+
+```powershell
+docker build -t visual-defect-course:local projects/visual-defect
+docker run --rm -p 127.0.0.1:8001:8000 visual-defect-course:local
+```
+
+Во втором терминале проверь прогноз:
+
+```powershell
+python -B projects/visual-defect/client.py projects/visual-defect/example-frame.json --port 8001
+```
+
+Останови контейнер Ctrl+C в терминале с `docker run`. Порт публикуется для локальной работы, а клиент и проверочные данные остаются на хосте.
