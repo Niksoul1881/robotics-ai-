@@ -1,1 +1,27 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 220"><title>Выбор на раннем пакете</title><rect width="100%" height="100%" rx="14" fill="#f3f6fa"/><g font-family="Arial, sans-serif" fill="#111827"><text x="35" y="52" font-size="29" font-weight="bold">Выбор на раннем пакете</text><rect x="28" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="43" y="138" font-size="18">0,40 · четыре, вне лимита</text><rect x="348" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="363" y="138" font-size="18">0,60 · две, цена 5</text><rect x="668" y="91" width="300" height="76" rx="9" fill="#dceafe" stroke="#64748b"/><text x="683" y="138" font-size="18">0,80 · одна, цена 10</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 293">
+  <title>Выбор порога на дне 12</title>
+  <rect width="640" height="293" rx="16" fill="#eef4fa"/>
+  <g font-family="Arial, sans-serif">
+    <text x="30" y="47" font-size="29" font-weight="700" fill="#172b42">Выбор порога на дне 12</text>
+    <rect x="30" y="75" width="580" height="194" rx="7" fill="#fff"/>
+    <text x="48" y="106" font-size="21" font-weight="400" fill="#172b42">Порог</text>
+    <text x="250" y="106" font-size="21" font-weight="400" fill="#172b42">Кандидаты</text>
+    <text x="450" y="106" font-size="21" font-weight="400" fill="#172b42">Цена</text>
+    <line x1="47" y1="118" x2="595" y2="118" stroke="#c9d8e8" stroke-width="1"/>
+    <text x="49" y="143" font-size="21" font-weight="400" fill="#a24224">0,40</text>
+    <text x="250" y="143" font-size="21" font-weight="400" fill="#a24224">4 · вне лимита</text>
+    <text x="450" y="143" font-size="21" font-weight="400" fill="#a24224">7</text>
+    <line x1="47" y1="154" x2="595" y2="154" stroke="#c9d8e8" stroke-width="1"/>
+    <text x="49" y="179" font-size="21" font-weight="400" fill="#176950">0,60</text>
+    <text x="250" y="179" font-size="21" font-weight="400" fill="#176950">2 · выбран</text>
+    <text x="450" y="179" font-size="21" font-weight="400" fill="#176950">5</text>
+    <line x1="47" y1="190" x2="595" y2="190" stroke="#c9d8e8" stroke-width="1"/>
+    <text x="49" y="215" font-size="21" font-weight="400" fill="#172b42">0,80</text>
+    <text x="250" y="215" font-size="21" font-weight="400" fill="#172b42">1</text>
+    <text x="450" y="215" font-size="21" font-weight="400" fill="#172b42">10</text>
+    <line x1="47" y1="226" x2="595" y2="226" stroke="#c9d8e8" stroke-width="1"/>
+    <text x="49" y="251" font-size="21" font-weight="400" fill="#172b42">Без тревог</text>
+    <text x="250" y="251" font-size="21" font-weight="400" fill="#172b42">0</text>
+    <text x="450" y="251" font-size="21" font-weight="400" fill="#172b42">15</text>
+  </g>
+</svg>
