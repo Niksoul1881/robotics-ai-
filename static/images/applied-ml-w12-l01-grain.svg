@@ -1,1 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 220"><title>Один выпуск на товар и день</title><rect width="100%" height="100%" rx="14" fill="#f3f6fa"/><g font-family="Arial, sans-serif" fill="#111827"><text x="35" y="52" font-size="29" font-weight="bold">Один выпуск на товар и день</text><rect x="28" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="43" y="138" font-size="18">Товар A · утром</text><rect x="348" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="363" y="138" font-size="18">Товар B · утром</text><rect x="668" y="91" width="300" height="76" rx="9" fill="#dceafe" stroke="#64748b"/><text x="683" y="138" font-size="18">Цель · продажи за день</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 248">
+  <title>Товар, день и выпуск</title>
+  <rect width="640" height="248" rx="16" fill="#eef4fa"/>
+  <g font-family="Arial, sans-serif">
+    <text x="30" y="47" font-size="29" font-weight="700" fill="#172b42">Товар, день и выпуск</text>
+    <rect x="31" y="73" width="276" height="127" rx="7" fill="#dceafa"/>
+    <text x="49" y="111" font-size="23" font-weight="700" fill="#145ab2">Ключ</text>
+    <text x="49" y="152" font-size="24" font-weight="400" fill="#172b42">Товар × день</text>
+    <text x="49" y="182" font-size="20" font-weight="400" fill="#172b42">Один выпуск утром</text>
+    <rect x="330" y="73" width="279" height="127" rx="7" fill="#dcefe6"/>
+    <text x="348" y="111" font-size="23" font-weight="700" fill="#176950">Цель</text>
+    <text x="348" y="152" font-size="24" font-weight="400" fill="#172b42">Проданные штуки</text>
+    <text x="348" y="182" font-size="20" font-weight="400" fill="#172b42">За тот же день</text>
+    <text x="30" y="232" font-size="22" font-weight="400" fill="#172b42">На 7 дней для A и B ожидаем 14 выпусков.</text>
+  </g>
+</svg>

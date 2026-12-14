@@ -2,7 +2,6 @@
 
 from dataclasses import dataclass
 from datetime import date, timedelta
-from statistics import mean
 
 
 @dataclass(frozen=True)
@@ -82,19 +81,33 @@ def evaluate(rows, first_day, last_day, assortment=ASSORTMENT):
     return scored
 
 
+def report(label, releases):
+    pairs = [(prediction, actual) for _, _, prediction, actual in releases
+             if prediction is not None and actual is not None]
+    predicted = sum(prediction is not None for _, _, prediction, _ in releases)
+    known = sum(actual is not None for _, _, _, actual in releases)
+    absolute_error = sum(abs(prediction - actual) for prediction, actual in pairs)
+    mae = f"{absolute_error / len(pairs):.2f}" if pairs else "undefined"
+    print(f"{label}: expected={len(releases)} predictions={predicted} "
+          f"known facts={known} scored={len(pairs)} sum AE={absolute_error} MAE={mae}")
+
+
 def main():
     rows = synthetic_panel()
     first_day, last_day = START + timedelta(days=14), START + timedelta(days=20)
     scored = evaluate(rows, first_day, last_day)
     assert len(scored) == 14 and len({r[:2] for r in scored}) == 14
     assert scored[0][2:] == (11, 0) and scored[1][2:] == (12, None)
-    pairs = [(prediction, actual) for _, _, prediction, actual in scored
-             if prediction is not None and actual is not None]
-    print(f"expected releases={len(scored)} predictions={sum(r[2] is not None for r in scored)}")
-    print(f"known facts={sum(r[3] is not None for r in scored)} scored={len(pairs)}")
-    print(f"weekly reference MAE={mean(abs(p-y) for p,y in pairs):.2f}")
+    report("weekly reference", scored)
     for sku, day, prediction, actual in scored[:2]:
         print(f"{sku} {day}: prediction={prediction} actual={actual}")
+    for sku in ASSORTMENT:
+        report(sku, [release for release in scored if release[0] == sku])
+
+    # Diagnostic: remove just the historical source for A's first target day.
+    missing_key = ("A", first_day - timedelta(days=7))
+    sparse = [row for row in rows if (row.sku, row.day) != missing_key]
+    report("missing source diagnostic", evaluate(sparse, first_day, last_day))
 
 
 if __name__ == "__main__":
