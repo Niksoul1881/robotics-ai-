@@ -1,1 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 220"><title>Число строк совпало, а выпуски нет</title><rect width="100%" height="100%" rx="14" fill="#f3f6fa"/><g font-family="Arial, sans-serif" fill="#111827"><text x="35" y="52" font-size="29" font-weight="bold">Число строк совпало, а выпуски нет</text><rect x="28" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="43" y="138" font-size="18">Основа · 1, 2, 3, 4</text><rect x="348" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="363" y="138" font-size="18">INNER JOIN · 1, 1, 3, 4</text><rect x="668" y="91" width="300" height="76" rx="9" fill="#dceafe" stroke="#64748b"/><text x="683" y="138" font-size="18">В обоих случаях 4 строки</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 235">
+  <title>Строк поровну, ключи различаются</title>
+  <rect width="640" height="235" rx="14" fill="#f3f6fa"/>
+  <g font-family="Arial, sans-serif" fill="#111827">
+    <text x="24" y="42" font-size="25" font-weight="bold">Строк поровну, ключи различаются</text>
+    <rect x="22" y="71" width="596" height="41" rx="8" fill="#e2e8f0"/>
+    <rect x="229" y="131" width="58" height="39" rx="6" fill="#fef3c7"/>
+    <g font-size="21" text-anchor="middle">
+      <text x="81" y="98">Основа</text><text x="191" y="98">A/1</text><text x="258" y="98">A/2</text><text x="325" y="98">A/3</text><text x="392" y="98">A/4</text><text x="459" y="98">B/3</text><text x="526" y="98">B/4</text><text x="586" y="98">6</text>
+      <text x="81" y="157">INNER JOIN</text><text x="191" y="157">A/1</text><text x="258" y="157" fill="#92400e">A/1</text><text x="325" y="157">A/3</text><text x="392" y="157">A/4</text><text x="459" y="157">B/3</text><text x="526" y="157">B/4</text><text x="586" y="157">6</text>
+    </g>
+    <text x="24" y="205" font-size="20" fill="#92400e">Вторая копия A/1 скрывает потерю A/2.</text>
+  </g>
+</svg>

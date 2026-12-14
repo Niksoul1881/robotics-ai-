@@ -1,1 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 220"><title>Снимок и значение проверяем отдельно</title><rect width="100%" height="100%" rx="14" fill="#f3f6fa"/><g font-family="Arial, sans-serif" fill="#111827"><text x="35" y="52" font-size="29" font-weight="bold">Снимок и значение проверяем отдельно</text><rect x="28" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="43" y="138" font-size="18">A/2 · нет снимка</text><rect x="348" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="363" y="138" font-size="18">A/3 · снимок есть, NULL</text><rect x="668" y="91" width="300" height="76" rx="9" fill="#dceafe" stroke="#64748b"/><text x="683" y="138" font-size="18">A/4 · снимок есть, 0</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 243">
+  <title>Три состояния ожидаемого входа</title>
+  <rect width="640" height="243" rx="14" fill="#f3f6fa"/>
+  <g font-family="Arial, sans-serif" fill="#111827">
+    <text x="24" y="42" font-size="25" font-weight="bold">Три состояния ожидаемого входа</text>
+    <rect x="22" y="73" width="596" height="38" rx="6" fill="#e2e8f0"/>
+    <path d="M25 152H617 M25 191H617" stroke="#cbd5e1"/>
+    <g font-size="21" text-anchor="middle">
+      <text x="71" y="99">Ключ</text><text x="205" y="99">Снимок</text><text x="340" y="99">Признак</text><text x="515" y="99">Расчёт</text>
+      <text x="71" y="138">A/2</text><text x="205" y="138">Нет</text><text x="340" y="138">NULL</text><text x="515" y="138">Запасной</text>
+      <text x="71" y="177">A/3</text><text x="205" y="177">Есть</text><text x="340" y="177">NULL</text><text x="515" y="177">Запасной</text>
+      <text x="71" y="217">A/4</text><text x="205" y="217">Есть</text><text x="340" y="217" fill="#065f46">0</text><text x="515" y="217" fill="#065f46">Берём ноль</text>
+    </g>
+  </g>
+</svg>
