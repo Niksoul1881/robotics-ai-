@@ -1,1 +1,27 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 220"><title>Кто останется после LEFT JOIN</title><rect width="100%" height="100%" rx="14" fill="#f3f6fa"/><g font-family="Arial, sans-serif" fill="#111827"><text x="35" y="49" font-size="29" font-weight="bold">Кто останется после LEFT JOIN</text><rect x="28" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="43" y="138" font-size="21">A: продажи и остаток</text><rect x="348" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="363" y="138" font-size="21">B: продажи, остаток NULL</text><rect x="668" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="683" y="138" font-size="21">C: вне набора продаж</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 655 329" role="img" aria-labelledby="title description">
+  <title id="title">Левая сторона задаёт состав витрины</title>
+  <desc id="description">Из заказов приходят товары A и B. Из планового каталога приходят A, B, C с нулевыми продажами и D с незакрытым фактом.</desc>
+  <rect width="655" height="329" rx="14" fill="#f3f6fa"/>
+  <g font-family="Arial, sans-serif" fill="#111827">
+    <text x="29" y="40" font-weight="bold" font-size="24">Какие строки сохраняет витрина</text>
+    <rect x="28" y="63" width="598" height="237" rx="9" fill="#fff" stroke="#90a5bb"/>
+    <path d="M92 64V300 M315 64V300 M28 114H626 M28 160H626 M28 207H626 M28 254H626" stroke="#d3dce6"/>
+    <g font-size="18">
+      <text x="42" y="96" font-weight="bold">SKU</text>
+      <text x="108" y="96" font-weight="bold">Старт с продаж</text>
+      <text x="332" y="96" font-weight="bold">Старт с каталога</text>
+      <text x="49" y="143">A</text>
+      <text x="108" y="143">5 продаж</text>
+      <text x="332" y="143">5 продаж</text>
+      <text x="49" y="190">B</text>
+      <text x="108" y="190">4 продажи</text>
+      <text x="332" y="190">4 продажи</text>
+      <text x="49" y="237">C</text>
+      <text x="108" y="237" fill="#556477">Строки нет</text>
+      <text x="332" y="237">0, отчёт закрыт</text>
+      <text x="49" y="284">D</text>
+      <text x="108" y="284" fill="#556477">Строки нет</text>
+      <text x="332" y="284">NULL, отчёт не закрыт</text>
+    </g>
+  </g>
+</svg>
