@@ -1,1 +1,35 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 220"><title>Денежный итог зависит от цены промаха</title><rect width="100%" height="100%" rx="14" fill="#f3f6fa"/><g font-family="Arial, sans-serif" fill="#111827"><text x="35" y="52" font-size="29" font-weight="bold">Денежный итог зависит от цены промаха</text><rect x="28" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="43" y="138" font-size="21">Недобор дороже</text><rect x="348" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="363" y="138" font-size="21">A: 2 000 ₽</text><rect x="668" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="683" y="138" font-size="21">B: 670 ₽</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 710 373" role="img" aria-labelledby="title description">
+  <title id="title">Условная стоимость при разных ценах перепрогноза</title>
+  <desc id="description">При цене недопрогноза 100 рублей итог A равен 2 000 рублей, а B пересекает этот уровень при цене перепрогноза 100 рублей.</desc>
+  <rect width="710" height="373" rx="14" fill="#f3f6fa"/>
+  <g font-family="Arial, sans-serif" fill="#111827">
+    <text x="34" y="40" font-weight="bold" font-size="24">Когда меняется выбор стратегии</text>
+    <text x="34" y="72" font-size="18">Условная стоимость всех выпусков, ₽</text>
+    <g stroke="#c4ceda">
+      <path d="M110 278H623 M110 223H623 M110 168H623 M110 113H623"/>
+      <path d="M110 86V278"/>
+    </g>
+    <g font-size="17" text-anchor="end">
+      <text x="99" y="283">0</text>
+      <text x="99" y="228">1 000</text>
+      <text x="99" y="173">2 000</text>
+      <text x="99" y="118">3 000</text>
+    </g>
+    <path d="M110 168H623" fill="none" stroke="#1b6a56" stroke-width="4"/>
+    <path d="M110 272.5L623 84.4" fill="none" stroke="#9e4719" stroke-width="4" stroke-dasharray="9 5"/>
+    <path d="M395 168V278" stroke="#5d6879" stroke-dasharray="5 5"/>
+    <circle cx="395" cy="168" r="6" fill="#111827"/>
+    <text x="279" y="151" font-size="17">Равная стоимость</text>
+    <g font-weight="bold" font-size="19">
+      <text x="634" y="174" fill="#1b6a56">A</text>
+      <text x="634" y="92" fill="#9e4719">B</text>
+    </g>
+    <g font-size="17" text-anchor="middle">
+      <text x="110" y="307">0</text>
+      <text x="195.5" y="307">30</text>
+      <text x="395" y="307">100</text>
+      <text x="623" y="307">180</text>
+      <text x="365" y="342" font-size="19">Перепрогноз, ₽ за единицу</text>
+    </g>
+  </g>
+</svg>
