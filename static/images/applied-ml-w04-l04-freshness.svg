@@ -1,1 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 220"><title>Возраст и пригодность</title><rect width="100%" height="100%" rx="14" fill="#f3f6fa"/><g font-family="Arial, sans-serif" fill="#111827"><text x="35" y="52" font-size="29" font-weight="bold">Возраст и пригодность</text><rect x="28" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="43" y="138" font-size="19">Возраст 2 ч → свежий</text><rect x="348" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="363" y="138" font-size="19">Возраст 10 ч → старый</text><rect x="668" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="683" y="138" font-size="19">Учебная граница: 4 ч</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 205">
+  <title>Возраст считается от замера</title>
+  <rect width="640" height="205" rx="14" fill="#f3f6fa"/>
+  <g font-family="Arial, sans-serif" fill="#111827">
+    <text x="24" y="43" font-size="26" font-weight="bold">Срок свежести замера из 10:00</text>
+    <path d="M77 108h395" stroke="#047857" stroke-width="8"/>
+    <path d="M472 108h98" stroke="#b45309" stroke-width="8" stroke-dasharray="7 5"/>
+    <g fill="#fff" stroke-width="3">
+      <circle cx="77" cy="108" r="8" stroke="#047857"/>
+      <circle cx="373" cy="108" r="8" stroke="#047857"/>
+      <circle cx="472" cy="108" r="8" stroke="#047857"/>
+      <circle cx="570" cy="108" r="8" stroke="#b45309"/>
+    </g>
+    <g font-size="20" text-anchor="middle">
+      <text x="77" y="80">Замер</text><text x="373" y="80">Поправка</text>
+      <text x="77" y="145">10:00</text><text x="373" y="145">13:00</text>
+      <text x="472" y="145">14:00</text><text x="570" y="145">15:00</text>
+      <text x="456" y="176" fill="#065f46">4 ч · свежий</text>
+      <text x="570" y="176" fill="#92400e">5 ч · старый</text>
+    </g>
+  </g>
+</svg>
