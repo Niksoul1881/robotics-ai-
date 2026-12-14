@@ -1,1 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 220"><title>У отрезков разные роли</title><rect width="100%" height="100%" rx="14" fill="#f3f6fa"/><g font-family="Arial, sans-serif" fill="#111827"><text x="35" y="52" font-size="29" font-weight="bold">У отрезков разные роли</text><rect x="28" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="43" y="138" font-size="18">6 · обучаем</text><rect x="348" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="363" y="138" font-size="18">6 · выбираем шаг</text><rect x="668" y="91" width="300" height="76" rx="9" fill="#dceafe" stroke="#64748b"/><text x="683" y="138" font-size="18">5 · оцениваем</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 242">
+  <title>Три последовательных окна</title>
+  <rect width="640" height="242" rx="16" fill="#eef4fa"/>
+  <g font-family="Arial, sans-serif">
+    <text x="30" y="47" font-size="29" font-weight="700" fill="#172b42">Три последовательных окна</text>
+    <rect x="30" y="76" width="182" height="129" rx="7" fill="#dceafa"/>
+    <text x="42" y="110" font-size="21" font-weight="700" fill="#145ab2">Обучение</text>
+    <text x="42" y="148" font-size="21" font-weight="400" fill="#172b42">6 заказов</text>
+    <text x="42" y="181" font-size="18" font-weight="400" fill="#172b42">Строим деревья</text>
+    <rect x="223" y="76" width="182" height="129" rx="7" fill="#dceafa"/>
+    <text x="235" y="110" font-size="21" font-weight="700" fill="#145ab2">Выбор</text>
+    <text x="235" y="148" font-size="21" font-weight="400" fill="#172b42">6 заказов</text>
+    <text x="235" y="181" font-size="18" font-weight="400" fill="#172b42">Фиксируем шаг</text>
+    <rect x="416" y="76" width="182" height="129" rx="7" fill="#dcefe6"/>
+    <text x="428" y="110" font-size="21" font-weight="700" fill="#176950">Будущий тест</text>
+    <text x="428" y="148" font-size="21" font-weight="400" fill="#172b42">5 заказов</text>
+    <text x="428" y="181" font-size="18" font-weight="400" fill="#172b42">Считаем потери</text>
+  </g>
+</svg>
