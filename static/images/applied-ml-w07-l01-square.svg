@@ -1,1 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 220"><title>Ошибки при обучении</title><rect width="100%" height="100%" rx="14" fill="#f3f6fa"/><g font-family="Arial, sans-serif" fill="#111827"><text x="35" y="48" font-size="29" font-weight="bold">Ошибки при обучении</text><rect x="28" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="43" y="138" font-size="18">Остаток · факт минус линия</text><rect x="348" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="363" y="138" font-size="18">Квадрат · знак исчезает</text><rect x="668" y="91" width="300" height="76" rx="9" fill="#dceafe" stroke="#64748b"/><text x="683" y="138" font-size="18">Выбираем меньшую сумму</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 302">
+  <title>Квадраты остатков обученной линии</title>
+  <rect width="640" height="302" rx="14" fill="#f3f6fa"/>
+  <g font-family="Arial, sans-serif" fill="#111827">
+    <text x="24" y="42" font-size="25" font-weight="bold">Квадраты остатков обученной линии</text>
+    <rect x="22" y="73" width="596" height="41" rx="8" fill="#e2e8f0"/>
+    <path d="M23 148H617 M23 183H617 M23 218H617 M23 253H617" stroke="#cbd5e1"/>
+    <g font-size="20" text-anchor="middle">
+      <text x="97" y="99">Расстояние</text><text x="305" y="99">Факт − прогноз</text><text x="520" y="99">Квадрат</text>
+      <text x="97" y="135">1 км</text><text x="305" y="135">−0,6</text><text x="520" y="135">0,36</text>
+      <text x="97" y="170">2 км</text><text x="305" y="170">+1,8</text><text x="520" y="170">3,24</text>
+      <text x="97" y="205">3 км</text><text x="305" y="205">−1,8</text><text x="520" y="205">3,24</text>
+      <text x="97" y="240">4 км</text><text x="305" y="240">+0,6</text><text x="520" y="240">0,36</text>
+      <text x="97" y="275">Сумма</text><text x="305" y="275">0</text><text x="520" y="275" fill="#065f46">7,20</text>
+    </g>
+  </g>
+</svg>

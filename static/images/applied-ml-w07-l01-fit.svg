@@ -1,1 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 220"><title>Линия через средние</title><rect width="100%" height="100%" rx="14" fill="#f3f6fa"/><g font-family="Arial, sans-serif" fill="#111827"><text x="35" y="48" font-size="29" font-weight="bold">Линия через средние</text><rect x="28" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="43" y="138" font-size="18">Среднее x · 2,5</text><rect x="348" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="363" y="138" font-size="18">Среднее y · 15</text><rect x="668" y="91" width="300" height="76" rx="9" fill="#dceafe" stroke="#64748b"/><text x="683" y="138" font-size="18">Наклон · 8/5 = 1,6</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 226">
+  <title>Наклон и сумма квадратов ошибок</title>
+  <rect width="640" height="226" rx="14" fill="#f3f6fa"/>
+  <g font-family="Arial, sans-serif" fill="#111827">
+    <text x="24" y="42" font-size="25" font-weight="bold">Наклон и сумма квадратов ошибок</text>
+    <rect x="22" y="73" width="596" height="41" rx="8" fill="#e2e8f0"/>
+    <path d="M23 151H617 M23 186H617" stroke="#cbd5e1"/>
+    <g font-size="20">
+      <text x="34" y="99">Наклон</text><text x="213" y="99">Свободный член</text><text x="482" y="99">Сумма</text>
+      <text x="39" y="137">0</text><text x="284" y="137">15</text><text x="489" y="137">20,00</text>
+      <text x="39" y="172" fill="#065f46">1,6</text><text x="284" y="172" fill="#065f46">11</text><text x="489" y="172" fill="#065f46">7,20</text>
+      <text x="39" y="208">2</text><text x="284" y="208">10</text><text x="489" y="208">8,00</text>
+    </g>
+  </g>
+</svg>

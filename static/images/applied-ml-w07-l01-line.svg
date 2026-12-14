@@ -1,1 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 220"><title>Уравнение прогноза</title><rect width="100%" height="100%" rx="14" fill="#f3f6fa"/><g font-family="Arial, sans-serif" fill="#111827"><text x="35" y="48" font-size="29" font-weight="bold">Уравнение прогноза</text><rect x="28" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="43" y="138" font-size="18">x · расстояние, км</text><rect x="348" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="363" y="138" font-size="18">11 + 1,6 × x</text><rect x="668" y="91" width="300" height="76" rx="9" fill="#dceafe" stroke="#64748b"/><text x="683" y="138" font-size="18">y · минуты</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 287">
+  <title>Время доставки и расстояние</title>
+  <rect width="640" height="287" rx="14" fill="#f3f6fa"/>
+  <g font-family="Arial, sans-serif" fill="#111827">
+    <text x="24" y="42" font-size="25" font-weight="bold">Время доставки и расстояние</text>
+    <path d="M75 77v155h521 M75 203H596 M75 130H596 M75 94H596" stroke="#cbd5e1" fill="none"/>
+    <g font-size="17" text-anchor="end"><text x="63" y="209">12</text><text x="63" y="136">16</text><text x="63" y="100">18</text></g>
+    <path d="M133 192L538 104" stroke="#0369a1" stroke-width="4"/>
+    <g fill="#111827"><circle cx="133" cy="203" r="6"/><circle cx="268" cy="130" r="6"/><circle cx="403" cy="166" r="6"/><circle cx="538" cy="94" r="6"/></g>
+    <g font-size="19" text-anchor="middle"><text x="133" y="259">1</text><text x="268" y="259">2</text><text x="403" y="259">3</text><text x="538" y="259">4</text></g>
+    <text x="24" y="74" font-size="17">мин</text><text x="578" y="259" font-size="17">км</text>
+    <text x="292" y="81" font-size="20" fill="#075985">ŷ = 11 + 1,6 × x</text>
+    <text x="99" y="115" font-size="17">Точки — закрытые заказы.</text>
+  </g>
+</svg>

@@ -1,1 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 220"><title>Договор проверки</title><rect width="100%" height="100%" rx="14" fill="#f3f6fa"/><g font-family="Arial, sans-serif" fill="#111827"><text x="35" y="48" font-size="29" font-weight="bold">Договор проверки</text><rect x="28" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="43" y="138" font-size="18">Первые · 4 завершённые</text><rect x="348" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="363" y="138" font-size="18">Фиксируем линию</text><rect x="668" y="91" width="300" height="76" rx="9" fill="#dceafe" stroke="#64748b"/><text x="683" y="138" font-size="18">Поздние · 3 проверки</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 235">
+  <title>Срез обучения в минуту 50</title>
+  <rect width="640" height="235" rx="14" fill="#f3f6fa"/>
+  <g font-family="Arial, sans-serif" fill="#111827">
+    <text x="24" y="42" font-size="25" font-weight="bold">Срез обучения в минуту 50</text>
+    <rect x="22" y="74" width="267" height="128" rx="8" fill="#e0f2fe"/><rect x="348" y="74" width="270" height="128" rx="8" fill="#dcfce7"/>
+    <path d="M317 67v142" stroke="#0369a1" stroke-dasharray="6 5" stroke-width="2"/>
+    <g font-size="20">
+      <text x="35" y="108" font-weight="bold">До обучения</text><text x="35" y="144">4 закрытые доставки</text><text x="35" y="176">1 ещё в пути</text>
+      <text x="361" y="108" font-weight="bold">С минуты 50</text><text x="361" y="144">3 новых назначения</text><text x="361" y="176">Контроль после вручения</text>
+    </g>
+  </g>
+</svg>
