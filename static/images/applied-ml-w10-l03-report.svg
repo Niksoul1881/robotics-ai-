@@ -1,1 +1,28 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 220"><title>Что сохранять для диагностики</title><rect width="100%" height="100%" rx="14" fill="#f3f6fa"/><g font-family="Arial, sans-serif" fill="#111827"><text x="35" y="52" font-size="29" font-weight="bold">Что сохранять для диагностики</text><rect x="28" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="43" y="138" font-size="18">Ключ заказа</text><rect x="348" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="363" y="138" font-size="18">Допустимые голоса</text><rect x="668" y="91" width="300" height="76" rx="9" fill="#dceafe" stroke="#64748b"/><text x="683" y="138" font-size="18">Ошибка и покрытие</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 293">
+  <title>Что меняется при росте ансамбля</title>
+  <rect width="640" height="293" rx="16" fill="#eef4fa"/>
+  <g font-family="Arial, sans-serif">
+    <text x="30" y="47" font-size="29" font-weight="700" fill="#172b42">Что меняется при росте ансамбля</text>
+    <rect x="31" y="74" width="578" height="181" rx="7" fill="#fff"/>
+    <text x="48" y="110" font-size="21" font-weight="400" fill="#172b42">Деревьев</text>
+    <text x="265" y="110" font-size="21" font-weight="700" fill="#145ab2">Покрытие</text>
+    <text x="444" y="110" font-size="21" font-weight="400" fill="#172b42">Ошибки OOB</text>
+    <line x1="48" y1="125" x2="595" y2="125" stroke="#c9d8e8" stroke-width="1"/>
+    <text x="48" y="148" font-size="21" font-weight="400" fill="#172b42">1</text>
+    <text x="265" y="148" font-size="21" font-weight="400" fill="#145ab2">2 / 6</text>
+    <text x="444" y="148" font-size="21" font-weight="400" fill="#172b42">1 / 2</text>
+    <line x1="48" y1="155" x2="595" y2="155" stroke="#c9d8e8" stroke-width="1"/>
+    <text x="48" y="178" font-size="21" font-weight="400" fill="#172b42">3</text>
+    <text x="265" y="178" font-size="21" font-weight="400" fill="#145ab2">5 / 6</text>
+    <text x="444" y="178" font-size="21" font-weight="400" fill="#172b42">3 / 5</text>
+    <line x1="48" y1="185" x2="595" y2="185" stroke="#c9d8e8" stroke-width="1"/>
+    <text x="48" y="208" font-size="21" font-weight="400" fill="#172b42">9</text>
+    <text x="265" y="208" font-size="21" font-weight="400" fill="#145ab2">6 / 6</text>
+    <text x="444" y="208" font-size="21" font-weight="400" fill="#172b42">3 / 6</text>
+    <line x1="48" y1="215" x2="595" y2="215" stroke="#c9d8e8" stroke-width="1"/>
+    <text x="48" y="238" font-size="21" font-weight="400" fill="#172b42">31</text>
+    <text x="265" y="238" font-size="21" font-weight="400" fill="#145ab2">6 / 6</text>
+    <text x="444" y="238" font-size="21" font-weight="400" fill="#172b42">3 / 6</text>
+    <text x="31" y="279" font-size="20" font-weight="400" fill="#172b42">Зерно 21, минимум один голос.</text>
+  </g>
+</svg>

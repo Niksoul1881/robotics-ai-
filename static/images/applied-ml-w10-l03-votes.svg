@@ -1,1 +1,27 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 220"><title>Учёт ошибок OOB</title><rect width="100%" height="100%" rx="14" fill="#f3f6fa"/><g font-family="Arial, sans-serif" fill="#111827"><text x="35" y="52" font-size="29" font-weight="bold">Учёт ошибок OOB</text><rect x="28" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="43" y="138" font-size="18">Индекс 2 · ошибка B</text><rect x="348" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="363" y="138" font-size="18">Индекс 3 · ошибка A</text><rect x="668" y="91" width="300" height="76" rx="9" fill="#dceafe" stroke="#64748b"/><text x="683" y="138" font-size="18">Индекс 4 · ошибка C</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 282">
+  <title>Три OOB-прогноза</title>
+  <rect width="640" height="282" rx="16" fill="#eef4fa"/>
+  <g font-family="Arial, sans-serif">
+    <text x="30" y="47" font-size="29" font-weight="700" fill="#172b42">Три OOB-прогноза</text>
+    <rect x="31" y="75" width="577" height="178" rx="7" fill="#fff"/>
+    <text x="48" y="111" font-size="21" font-weight="400" fill="#172b42">Индекс</text>
+    <text x="222" y="111" font-size="21" font-weight="400" fill="#172b42">Дерево</text>
+    <text x="368" y="111" font-size="21" font-weight="400" fill="#172b42">Прогноз</text>
+    <text x="518" y="111" font-size="21" font-weight="400" fill="#172b42">Факт</text>
+    <line x1="48" y1="127" x2="595" y2="127" stroke="#c9d8e8" stroke-width="1"/>
+    <text x="48" y="152" font-size="22" font-weight="400" fill="#172b42">2</text>
+    <text x="222" y="152" font-size="22" font-weight="400" fill="#145ab2">B</text>
+    <text x="368" y="152" font-size="22" font-weight="400" fill="#a24224">0</text>
+    <text x="518" y="152" font-size="22" font-weight="400" fill="#176950">1</text>
+    <line x1="48" y1="166" x2="595" y2="166" stroke="#c9d8e8" stroke-width="1"/>
+    <text x="48" y="191" font-size="22" font-weight="400" fill="#172b42">3</text>
+    <text x="222" y="191" font-size="22" font-weight="400" fill="#145ab2">A</text>
+    <text x="368" y="191" font-size="22" font-weight="400" fill="#a24224">1</text>
+    <text x="518" y="191" font-size="22" font-weight="400" fill="#176950">0</text>
+    <line x1="48" y1="205" x2="595" y2="205" stroke="#c9d8e8" stroke-width="1"/>
+    <text x="48" y="230" font-size="22" font-weight="400" fill="#172b42">4</text>
+    <text x="222" y="230" font-size="22" font-weight="400" fill="#145ab2">C</text>
+    <text x="368" y="230" font-size="22" font-weight="400" fill="#a24224">0</text>
+    <text x="518" y="230" font-size="22" font-weight="400" fill="#176950">1</text>
+  </g>
+</svg>
