@@ -1,1 +1,47 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 220"><title>На тесте смотрим и среднее, и строки</title><rect width="100%" height="100%" rx="14" fill="#f3f6fa"/><g font-family="Arial, sans-serif" fill="#111827"><text x="35" y="52" font-size="29" font-weight="bold">На тесте смотрим и среднее, и строки</text><rect x="28" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="43" y="138" font-size="21">Без флага: MAE 6</text><rect x="348" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="363" y="138" font-size="21">С флагом: MAE 4,5</text><rect x="668" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="683" y="138" font-size="21">При факте 18: прогноз 36</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 330" role="img" aria-labelledby="title description">
+  <title id="title">Абсолютные ошибки на четырёх тестовых выпусках</title>
+  <desc id="description">На днях 31, 32 и 34 модель без флага ошибается на три штуки, с флагом ошибок нет. На дне 33 ошибки моделей 15 и 18 штук.</desc>
+  <rect width="640" height="330" rx="14" fill="#f3f6fa"/>
+  <g font-family="Arial, sans-serif" fill="#111827">
+    <text x="29" y="40" font-weight="bold" font-size="24">Абсолютная ошибка по выпускам, шт.</text>
+    <g stroke="#c4ceda">
+      <path d="M75 240H603 M75 186H603 M75 132H603 M75 78H603"/>
+    </g>
+    <g font-size="16" text-anchor="end">
+      <text x="65" y="246">0</text>
+      <text x="65" y="192">6</text>
+      <text x="65" y="138">12</text>
+      <text x="65" y="84">18</text>
+    </g>
+    <g fill="#245e98">
+      <rect x="131" y="213" width="32" height="27"/>
+      <rect x="249" y="213" width="32" height="27"/>
+      <rect x="367" y="105" width="32" height="135"/>
+      <rect x="485" y="213" width="32" height="27"/>
+    </g>
+    <g fill="#9e4719">
+      <circle cx="185" cy="240" r="3.5"/>
+      <circle cx="303" cy="240" r="3.5"/>
+      <rect x="405" y="78" width="32" height="162"/>
+      <circle cx="539" cy="240" r="3.5"/>
+    </g>
+    <g font-size="15" font-weight="bold" text-anchor="middle">
+      <text x="185" y="230">0</text>
+      <text x="303" y="230">0</text>
+      <text x="383" y="100">15</text>
+      <text x="421" y="71">18</text>
+      <text x="539" y="230">0</text>
+    </g>
+    <g font-size="17" text-anchor="middle">
+      <text x="166" y="264">31</text>
+      <text x="284" y="264">32</text>
+      <text x="402" y="264">33</text>
+      <text x="520" y="264">34</text>
+    </g>
+    <text x="600" y="264" font-size="17" text-anchor="end">День</text>
+    <rect x="136" y="293" width="14" height="14" fill="#245e98"/>
+    <text x="157" y="305" font-size="18">Без флага</text>
+    <rect x="321" y="293" width="14" height="14" fill="#9e4719"/>
+    <text x="342" y="305" font-size="18">С промофлагом</text>
+  </g>
+</svg>
