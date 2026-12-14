@@ -1,1 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 220"><title>Что спросить сначала</title><rect width="100%" height="100%" rx="14" fill="#f3f6fa"/><g font-family="Arial, sans-serif" fill="#111827"><text x="35" y="52" font-size="29" font-weight="bold">Что спросить сначала</text><rect x="28" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="43" y="138" font-size="18">Километры · 0,1875</text><rect x="348" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="363" y="138" font-size="18">Пик · 0,4375</text><rect x="668" y="91" width="300" height="76" rx="9" fill="#dceafe" stroke="#64748b"/><text x="683" y="138" font-size="18">Берём меньшую нечистоту</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 252">
+  <title>Какой вопрос выбрать в корне</title>
+  <rect width="640" height="252" rx="16" fill="#eef4fa"/>
+  <g font-family="Arial, sans-serif">
+    <text x="30" y="47" font-size="29" font-weight="700" fill="#172b42">Какой вопрос выбрать в корне</text>
+    <rect x="31" y="72" width="577" height="147" rx="7" fill="#fff"/>
+    <text x="48" y="108" font-size="23" font-weight="400" fill="#172b42">Нечистота корня</text>
+    <text x="445" y="108" font-size="23" font-weight="400" fill="#172b42">0,46875</text>
+    <text x="48" y="150" font-size="23" font-weight="700" fill="#176950">Разрез по расстоянию</text>
+    <text x="445" y="150" font-size="23" font-weight="700" fill="#176950">0,1875</text>
+    <text x="48" y="192" font-size="23" font-weight="400" fill="#145ab2">Разрез по флагу пика</text>
+    <text x="445" y="192" font-size="23" font-weight="400" fill="#145ab2">0,4375</text>
+  </g>
+</svg>
