@@ -1,1 +1,31 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 220"><title>Как два правила реагируют на всплеск</title><rect width="100%" height="100%" rx="14" fill="#f3f6fa"/><g font-family="Arial, sans-serif" fill="#111827"><text x="35" y="52" font-size="29" font-weight="bold">Как два правила реагируют на всплеск</text><rect x="28" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="43" y="138" font-size="21">Лаг 1: 47</text><rect x="348" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="363" y="138" font-size="21">Среднее: 29,67</text><rect x="668" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="683" y="138" font-size="21">Факт: 21</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 340" role="img" aria-labelledby="title description">
+  <title id="title">Прогноз продаж на день 5 после всплеска в день 4</title>
+  <desc id="description">Лаг предсказал 47 единиц, среднее предсказало 29,67, а факт составил 21.</desc>
+  <rect width="760" height="340" rx="14" fill="#f3f6fa"/>
+  <g font-family="Arial, sans-serif" fill="#111827">
+    <text x="32" y="46" font-size="27" font-weight="bold">День 5: прогнозы и факт</text>
+    <text x="32" y="79" font-size="19">Продажи в единицах, учебные данные</text>
+    <g stroke="#c4ceda">
+      <path d="M206 101V269 M296 101V269 M386 101V269 M476 101V269 M566 101V269 M656 101V269"/>
+    </g>
+    <g font-size="19">
+      <text x="32" y="140">Лаг 1</text>
+      <text x="32" y="192">Среднее за 3 дня</text>
+      <text x="32" y="244">Факт</text>
+      <rect x="206" y="118" width="423" height="30" fill="#ad4e16"/>
+      <rect x="206" y="170" width="267" height="30" fill="#245e98"/>
+      <rect x="206" y="222" width="189" height="30" fill="#1e6e60"/>
+      <text x="639" y="140" font-weight="bold">47</text>
+      <text x="483" y="192" font-weight="bold">29,67</text>
+      <text x="405" y="244" font-weight="bold">21</text>
+    </g>
+    <g font-size="17" text-anchor="middle">
+      <text x="206" y="294">0</text>
+      <text x="296" y="294">10</text>
+      <text x="386" y="294">20</text>
+      <text x="476" y="294">30</text>
+      <text x="566" y="294">40</text>
+      <text x="656" y="294">50</text>
+    </g>
+  </g>
+</svg>
