@@ -1,1 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 220"><title>Случайность в каждом узле</title><rect width="100%" height="100%" rx="14" fill="#f3f6fa"/><g font-family="Arial, sans-serif" fill="#111827"><text x="35" y="52" font-size="29" font-weight="bold">Случайность в каждом узле</text><rect x="28" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="43" y="138" font-size="18">Первый узел · выбираем</text><rect x="348" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="363" y="138" font-size="18">Следующий узел · снова</text><rect x="668" y="91" width="300" height="76" rx="9" fill="#dceafe" stroke="#64748b"/><text x="683" y="138" font-size="18">Порог · по нечистоте</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 273">
+  <title>Два источника случайности</title>
+  <rect width="640" height="273" rx="16" fill="#eef4fa"/>
+  <g font-family="Arial, sans-serif">
+    <text x="30" y="47" font-size="29" font-weight="700" fill="#172b42">Два источника случайности</text>
+    <rect x="31" y="75" width="578" height="158" rx="7" fill="#fff"/>
+    <text x="48" y="113" font-size="23" font-weight="700" fill="#145ab2">1. Бутстрэп строк для целого дерева</text>
+    <text x="48" y="155" font-size="23" font-weight="700" fill="#176950">2. Выбор признаков в текущем узле</text>
+    <text x="48" y="197" font-size="23" font-weight="400" fill="#172b42">3. Поиск порога по Джини</text>
+    <text x="31" y="256" font-size="21" font-weight="400" fill="#172b42">В дочерней ветке снова выполняем шаг 2.</text>
+  </g>
+</svg>
