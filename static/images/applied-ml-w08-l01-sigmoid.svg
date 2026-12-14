@@ -1,1 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 220"><title>От линейной оценки к вероятности</title><rect width="100%" height="100%" rx="14" fill="#f3f6fa"/><g font-family="Arial, sans-serif" fill="#111827"><text x="35" y="48" font-size="29" font-weight="bold">От линейной оценки к вероятности</text><path d="M75 178H925M500 78V188" stroke="#64748b"/><path d="M95 170 C320 170 360 152 500 126 S680 83 905 83" fill="none" stroke="#215db5" stroke-width="4"/><circle cx="500" cy="126" r="6" fill="#137758"/><text x="517" y="146" font-size="17">z = 0, p = 0,5</text><text x="80" y="203" font-size="17">Меньше риск</text><text x="790" y="203" font-size="17">Больше риск</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 295">
+  <title>Как сигмоида переводит логит в риск</title>
+  <rect width="640" height="295" rx="14" fill="#f3f6fa"/>
+  <g font-family="Arial, sans-serif" fill="#111827">
+    <text x="24" y="42" font-size="25" font-weight="bold">Как сигмоида переводит логит в риск</text>
+    <path d="M76 79v158h496 M76 158H572 M324 79v158" stroke="#cbd5e1" fill="none"/>
+    <g font-size="19" text-anchor="end"><text x="62" y="244">0</text><text x="62" y="164">0,5</text><text x="62" y="86">1</text></g>
+    <path d="M76.0 234.2 L83.8 233.8 L91.5 233.4 L99.3 232.9 L107.0 232.4 L114.8 231.8 L122.5 231.1 L130.3 230.4 L138.0 229.5 L145.8 228.6 L153.5 227.5 L161.3 226.3 L169.0 225.0 L176.8 223.6 L184.5 221.9 L192.3 220.1 L200.0 218.2 L207.8 216.0 L215.5 213.6 L223.3 211.0 L231.0 208.2 L238.8 205.1 L246.5 201.8 L254.3 198.3 L262.0 194.5 L269.8 190.5 L277.5 186.3 L285.3 181.9 L293.0 177.3 L300.8 172.6 L308.5 167.8 L316.3 162.9 L324.0 158.0 L331.8 153.1 L339.5 148.2 L347.3 143.4 L355.0 138.7 L362.8 134.1 L370.5 129.7 L378.3 125.5 L386.0 121.5 L393.8 117.7 L401.5 114.2 L409.3 110.9 L417.0 107.8 L424.8 105.0 L432.5 102.4 L440.3 100.0 L448.0 97.8 L455.8 95.9 L463.5 94.1 L471.3 92.4 L479.0 91.0 L486.8 89.7 L494.5 88.5 L502.3 87.4 L510.0 86.5 L517.8 85.6 L525.5 84.9 L533.3 84.2 L541.0 83.6 L548.8 83.1 L556.5 82.6 L564.3 82.2 L572.0 81.8" fill="none" stroke="#0369a1" stroke-width="4"/>
+    <g fill="#0369a1"><circle cx="276.88" cy="186.65388993866603" r="6"/><circle cx="324" cy="158" r="6"/><circle cx="371.12" cy="129.34611006133395" r="6"/></g>
+    <g font-size="17" text-anchor="middle" fill="#075985"><text x="236" y="175">−0,76 → 0,32</text><text x="364" y="186">0 → 0,50</text><text x="423" y="115">+0,76 → 0,68</text></g>
+    <g font-size="18" text-anchor="middle"><text x="76" y="264">−4</text><text x="324" y="264">0</text><text x="572" y="264">4</text></g>
+    <text x="537" y="286" font-size="18">логит z</text>
+  </g>
+</svg>
