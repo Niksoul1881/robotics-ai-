@@ -1,1 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 220"><title>Признаки и цель имеют разные роли</title><rect width="100%" height="100%" rx="14" fill="#f3f6fa"/><g font-family="Arial, sans-serif" fill="#111827"><text x="35" y="52" font-size="29" font-weight="bold">Признаки и цель имеют разные роли</text><rect x="28" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="43" y="138" font-size="19">Цена и остаток → входы</text><rect x="348" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="363" y="138" font-size="19">Продажи после дня → цель</text><rect x="668" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="683" y="138" font-size="19">Частичная сумма → разбор</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 274">
+  <title>Две временные границы для выпуска A/3</title>
+  <rect width="640" height="274" rx="14" fill="#f3f6fa"/>
+  <g font-family="Arial, sans-serif" fill="#111827">
+    <text x="24" y="40" font-weight="bold" font-size="26">A/3: один выпуск, два отчёта</text>
+    <path d="M75 112 H565" stroke="#64748b" stroke-width="3"/>
+    <g fill="#0369a1">
+      <circle cx="95" cy="112" r="8"/><circle cx="320" cy="112" r="8"/><circle cx="545" cy="112" r="8"/>
+    </g>
+    <g font-size="21" text-anchor="middle">
+      <text x="95" y="91">час 72</text><text x="320" y="91">час 90</text><text x="545" y="91">час 110</text>
+      <text x="95" y="154">Выпуск</text><text x="320" y="154">Частичный отчёт</text><text x="545" y="154">Закрытый отчёт</text>
+      <text x="95" y="185">Цена 85</text><text x="320" y="185">Пришло 4</text><text x="545" y="185">Пришло 7</text>
+      <text x="95" y="216">Остаток 2</text><text x="320" y="216">Цель ещё пуста</text><text x="545" y="216">Цель 7</text>
+    </g>
+    <text x="320" y="251" font-size="19" text-anchor="middle" fill="#075985">Оба отчёта сохраняют входы из часа 72</text>
+  </g>
+</svg>

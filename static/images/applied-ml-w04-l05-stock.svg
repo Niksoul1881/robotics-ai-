@@ -1,1 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 220"><title>Два разных случая остатков</title><rect width="100%" height="100%" rx="14" fill="#f3f6fa"/><g font-family="Arial, sans-serif" fill="#111827"><text x="35" y="52" font-size="29" font-weight="bold">Два разных случая остатков</text><rect x="28" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="43" y="138" font-size="19">A/2: снимок просрочен</text><rect x="348" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="363" y="138" font-size="19">B/2: измерен ноль</text><rect x="668" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="683" y="138" font-size="19">Модель видит NULL и 0</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 277">
+  <title>Что видит прогноз после проверки свежести</title>
+  <rect width="640" height="277" rx="14" fill="#f3f6fa"/>
+  <g font-family="Arial, sans-serif" fill="#111827">
+    <text x="24" y="40" font-size="26" font-weight="bold">Возраст остатка на выпуске</text>
+    <text x="24" y="73" font-size="19">Порог пригодности: 4 часа включительно</text>
+    <rect x="17" y="96" width="606" height="41" rx="7" fill="#e2e8f0"/>
+    <path d="M24 175 H615 M24 216 H615" stroke="#cbd5e1"/>
+    <g font-size="20" text-anchor="middle">
+      <text x="70" y="122">Выпуск</text><text x="227" y="122">Снимок</text><text x="362" y="122">Возраст</text><text x="528" y="122">Вход модели</text>
+      <text x="70" y="163">A/2</text><text x="227" y="163">10</text><text x="362" y="163">27 ч</text><text x="528" y="163" fill="#92400e">неизвестен</text>
+      <text x="70" y="204">B/2</text><text x="227" y="204">0</text><text x="362" y="204">1 ч</text><text x="528" y="204" fill="#065f46">0</text>
+      <text x="70" y="245">B/3</text><text x="227" y="245">0</text><text x="362" y="245">25 ч</text><text x="528" y="245" fill="#92400e">неизвестен</text>
+    </g>
+  </g>
+</svg>

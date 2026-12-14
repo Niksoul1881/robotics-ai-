@@ -1,1 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 220"><title>Восстанавливаем цену на выпуск</title><rect width="100%" height="100%" rx="14" fill="#f3f6fa"/><g font-family="Arial, sans-serif" fill="#111827"><text x="35" y="52" font-size="29" font-weight="bold">Восстанавливаем цену на выпуск</text><rect x="28" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="43" y="138" font-size="19">Час 48: цена 90</text><rect x="348" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="363" y="138" font-size="19">Час 60: известна правка</text><rect x="668" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="683" y="138" font-size="19">Старый выпуск остаётся 90</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 236">
+  <title>Версии цены и отсечки выпусков</title>
+  <rect width="640" height="236" rx="14" fill="#f3f6fa"/>
+  <g font-family="Arial, sans-serif" fill="#111827">
+    <text x="24" y="40" font-size="26" font-weight="bold">Цена A: версии для дня 2</text>
+    <text x="24" y="73" font-size="19">Хронология событий, расстояния условны</text>
+    <path d="M82 130 H560" stroke="#64748b" stroke-width="3"/>
+    <g fill="#0369a1"><circle cx="84" cy="130" r="7"/><circle cx="387" cy="130" r="7"/></g>
+    <g fill="#047857"><circle cx="235" cy="130" r="7"/><circle cx="542" cy="130" r="7"/></g>
+    <g font-size="20" text-anchor="middle">
+      <text x="84" y="112">час 45</text><text x="235" y="112">час 48</text>
+      <text x="387" y="112">час 60</text><text x="542" y="112">час 72</text>
+      <text x="84" y="170">Публикация</text><text x="235" y="170">Выпуск A/2</text>
+      <text x="387" y="170">Поправка</text><text x="542" y="170">Выпуск A/3</text>
+      <text x="84" y="203">Цена 90</text><text x="235" y="203">Видит 90</text>
+      <text x="387" y="203">Цена 85</text><text x="542" y="203">Видит 85</text>
+    </g>
+  </g>
+</svg>
