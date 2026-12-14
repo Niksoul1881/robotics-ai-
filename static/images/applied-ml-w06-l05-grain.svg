@@ -1,1 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 220"><title>Ключ результата</title><rect width="100%" height="100%" rx="14" fill="#f3f6fa"/><g font-family="Arial, sans-serif" fill="#111827"><text x="35" y="52" font-size="29" font-weight="bold">Ключ результата</text><rect x="28" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="43" y="138" font-size="18">Заказы · много версий</text><rect x="348" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="363" y="138" font-size="18">Календарь · дни 1–8</text><rect x="668" y="91" width="300" height="76" rx="9" fill="#dceafe" stroke="#64748b"/><text x="683" y="138" font-size="18">Результат · товар и день</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 234">
+  <title>Одна строка на дневной выпуск</title>
+  <rect width="640" height="234" rx="14" fill="#f3f6fa"/>
+  <g font-family="Arial, sans-serif" fill="#111827">
+    <text x="24" y="42" font-size="25" font-weight="bold">Одна строка на дневной выпуск</text>
+    <rect x="22" y="73" width="596" height="43" rx="8" fill="#e0f2fe"/>
+    <text x="320" y="100" font-size="21" text-anchor="middle">8 ключей · SKU, день и час выпуска</text>
+    <path d="M321 119v24 M119 143h404 M119 143v18 M321 143v18 M523 143v18" stroke="#0369a1" fill="none" stroke-width="2"/>
+    <g fill="#e2e8f0"><rect x="22" y="159" width="194" height="49" rx="8"/><rect x="223" y="159" width="194" height="49" rx="8"/><rect x="424" y="159" width="194" height="49" rx="8"/></g>
+    <g text-anchor="middle" font-size="19"><text x="119" y="190">Цена и остаток</text><text x="320" y="190">Заказы к выпуску</text><text x="521" y="190">Продажи к отчёту</text></g>
+  </g>
+</svg>

@@ -1,1 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 220"><title>Оцениваем на одних днях</title><rect width="100%" height="100%" rx="14" fill="#f3f6fa"/><g font-family="Arial, sans-serif" fill="#111827"><text x="35" y="52" font-size="29" font-weight="bold">Оцениваем на одних днях</text><rect x="28" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="43" y="138" font-size="18">База · (3 + 5 + 5) / 3</text><rect x="348" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="363" y="138" font-size="18">Заказы · (0 + 2 + 5) / 3</text><rect x="668" y="91" width="300" height="76" rx="9" fill="#dceafe" stroke="#64748b"/><text x="683" y="138" font-size="18">Факты дней · 5, 6, 8</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 234">
+  <title>Ошибки до и после закрытия дня 7</title>
+  <rect width="640" height="234" rx="14" fill="#f3f6fa"/>
+  <g font-family="Arial, sans-serif" fill="#111827">
+    <text x="24" y="42" font-size="25" font-weight="bold">Ошибки до и после закрытия дня 7</text>
+    <rect x="22" y="73" width="596" height="42" rx="7" fill="#e2e8f0"/>
+    <path d="M22 155H618" stroke="#cbd5e1"/>
+    <g font-size="20" text-anchor="middle">
+      <text x="96" y="100">Отчёт</text><text x="238" y="100">Цели</text><text x="400" y="100">MAE базы</text><text x="552" y="100">MAE заказов</text>
+      <text x="96" y="141">91</text><text x="238" y="141">3 из 4</text><text x="400" y="141">4,13</text><text x="552" y="141">2,13</text>
+      <text x="96" y="181">96</text><text x="238" y="181">4 из 4</text><text x="400" y="181">4,70</text><text x="552" y="181">2,35</text>
+    </g>
+    <text x="23" y="216" font-size="18">Выпущенные прогнозы остались прежними.</text>
+  </g>
+</svg>

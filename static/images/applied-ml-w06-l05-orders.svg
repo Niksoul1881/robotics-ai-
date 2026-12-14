@@ -1,1 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 220"><title>Видимые доставки одного заказа</title><rect width="100%" height="100%" rx="14" fill="#f3f6fa"/><g font-family="Arial, sans-serif" fill="#111827"><text x="35" y="52" font-size="29" font-weight="bold">Видимые доставки одного заказа</text><rect x="28" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="43" y="138" font-size="18">X/1 · 8 штук</text><rect x="348" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="363" y="138" font-size="18">X/1 · повтор, 8 штук</text><rect x="668" y="91" width="300" height="76" rx="9" fill="#dceafe" stroke="#64748b"/><text x="683" y="138" font-size="18">На выпуске 5 · итог 8</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 236">
+  <title>Две доставки и поздняя отмена X</title>
+  <rect width="640" height="236" rx="14" fill="#f3f6fa"/>
+  <g font-family="Arial, sans-serif" fill="#111827">
+    <text x="24" y="42" font-size="25" font-weight="bold">Две доставки и поздняя отмена X</text>
+    <rect x="22" y="73" width="596" height="41" rx="8" fill="#e2e8f0"/>
+    <path d="M23 154H617 M23 190H617" stroke="#cbd5e1"/>
+    <g font-size="20" text-anchor="middle">
+      <text x="103" y="100">Доставка</text><text x="309" y="100">Содержание</text><text x="521" y="100">Видна к 50</text>
+      <text x="103" y="141">46</text><text x="309" y="141">X/1 · 8 штук</text><text x="521" y="141">да</text>
+      <text x="103" y="177">47</text><text x="309" y="177">X/1 · повтор</text><text x="521" y="177">да</text>
+      <text x="103" y="215">51</text><text x="309" y="215">X/2 · отмена</text><text x="521" y="215">нет</text>
+    </g>
+  </g>
+</svg>
