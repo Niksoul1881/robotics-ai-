@@ -1,1 +1,29 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 220"><title>Та же MAE, другая условная цена</title><rect width="100%" height="100%" rx="14" fill="#f3f6fa"/><g font-family="Arial, sans-serif" fill="#111827"><text x="35" y="52" font-size="29" font-weight="bold">Та же MAE, другая условная цена</text><rect x="28" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="43" y="138" font-size="21">MAE обеих: 1</text><rect x="348" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="363" y="138" font-size="21">Нулевое заполнение: 600 ₽</text><rect x="668" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="683" y="138" font-size="21">Запасной прогноз: 390 ₽</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 314" role="img" aria-labelledby="title description">
+  <title id="title">Условные затраты двух политик при пропущенном плане</title>
+  <desc id="description">Нулевая подстановка: 600 рублей за недопрогноз. Запасной прогноз: 300 за недопрогноз и 90 за перепрогноз, всего 390 рублей.</desc>
+  <rect width="640" height="314" rx="14" fill="#f3f6fa"/>
+  <g font-family="Arial, sans-serif" fill="#111827">
+    <text x="30" y="40" font-weight="bold" font-size="24">Условная стоимость ошибок, ₽</text>
+    <text x="30" y="72" font-size="18">Два выпуска с неизвестным промопланом</text>
+    <g stroke="#c4ceda">
+      <path d="M194 96V235 M255 96V235 M316 96V235 M377 96V235 M438 96V235 M499 96V235 M560 96V235"/>
+    </g>
+    <text x="30" y="132" font-size="17">Подстановка нуля</text>
+    <text x="30" y="204" font-size="17">Запасной прогноз</text>
+    <rect x="194" y="112" width="366" height="29" fill="#245e98"/>
+    <rect x="194" y="184" width="183" height="29" fill="#245e98"/>
+    <rect x="377" y="184" width="54.9" height="29" fill="#9e4719"/>
+    <text x="569" y="132" font-size="17">600</text>
+    <text x="442" y="204" font-size="17">390</text>
+    <g text-anchor="middle" font-size="15">
+      <text x="194" y="258">0</text>
+      <text x="316" y="258">200</text>
+      <text x="438" y="258">400</text>
+      <text x="560" y="258">600</text>
+    </g>
+    <rect x="194" y="280" width="14" height="14" fill="#245e98"/>
+    <text x="215" y="292" font-size="17">Недопрогноз</text>
+    <rect x="377" y="280" width="14" height="14" fill="#9e4719"/>
+    <text x="398" y="292" font-size="17">Перепрогноз</text>
+  </g>
+</svg>
