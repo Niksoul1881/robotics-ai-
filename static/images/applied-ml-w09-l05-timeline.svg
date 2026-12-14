@@ -1,1 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 220"><title>На выпуске видны не все поля</title><rect width="100%" height="100%" rx="14" fill="#f3f6fa"/><g font-family="Arial, sans-serif" fill="#111827"><text x="35" y="52" font-size="29" font-weight="bold">На выпуске видны не все поля</text><rect x="28" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="43" y="138" font-size="18">Флаг пика · минута −5</text><rect x="348" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="363" y="138" font-size="18">Километры · минута 0</text><rect x="668" y="91" width="300" height="76" rx="9" fill="#dceafe" stroke="#64748b"/><text x="683" y="138" font-size="18">Факт архива · минута 30</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 242">
+  <title>Входы на назначении</title>
+  <rect width="640" height="242" rx="16" fill="#eef4fa"/>
+  <g font-family="Arial, sans-serif">
+    <text x="30" y="47" font-size="29" font-weight="700" fill="#172b42">Входы на назначении</text>
+    <line x1="104" y1="121" x2="528" y2="121" stroke="#758da8" stroke-width="2"/>
+    <text x="36" y="98" font-size="21" font-weight="700" fill="#145ab2">−5 мин</text>
+    <circle cx="104" cy="121" r="7" fill="#145ab2"/>
+    <text x="33" y="164" font-size="20" font-weight="400" fill="#172b42">Опубликован пик</text>
+    <text x="250" y="98" font-size="21" font-weight="700" fill="#176950">Назначение</text>
+    <circle cx="318" cy="121" r="7" fill="#176950"/>
+    <text x="247" y="164" font-size="20" font-weight="400" fill="#172b42">Доступны км</text>
+    <text x="460" y="98" font-size="21" font-weight="700" fill="#a24224">Закрытие</text>
+    <circle cx="528" cy="121" r="7" fill="#a24224"/>
+    <text x="457" y="164" font-size="20" font-weight="400" fill="#172b42">Есть факт</text>
+    <text x="30" y="213" font-size="22" font-weight="400" fill="#172b42">Факт недоступен для решения на назначении.</text>
+  </g>
+</svg>

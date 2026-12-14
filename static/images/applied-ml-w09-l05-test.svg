@@ -1,1 +1,24 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 220"><title>Тест выбранного дерева</title><rect width="100%" height="100%" rx="14" fill="#f3f6fa"/><g font-family="Arial, sans-serif" fill="#111827"><text x="35" y="52" font-size="29" font-weight="bold">Тест выбранного дерева</text><rect x="28" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="43" y="138" font-size="18">Верных тревог · 1</text><rect x="348" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="363" y="138" font-size="18">Ложных тревог · 0</text><rect x="668" y="91" width="300" height="76" rx="9" fill="#dceafe" stroke="#64748b"/><text x="683" y="138" font-size="18">Пропусков · 2</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 287">
+  <title>Ранний и итоговый отчёт</title>
+  <rect width="640" height="287" rx="16" fill="#eef4fa"/>
+  <g font-family="Arial, sans-serif">
+    <text x="30" y="47" font-size="29" font-weight="700" fill="#172b42">Ранний и итоговый отчёт</text>
+    <rect x="31" y="74" width="578" height="168" rx="7" fill="#fff"/>
+    <text x="48" y="108" font-size="20" font-weight="400" fill="#172b42">Показатель</text>
+    <text x="304" y="108" font-size="21" font-weight="700" fill="#145ab2">Минута 350</text>
+    <text x="462" y="108" font-size="21" font-weight="700" fill="#176950">Минута 400</text>
+    <line x1="48" y1="124" x2="594" y2="124" stroke="#c9d8e8" stroke-width="1"/>
+    <text x="48" y="148" font-size="21" font-weight="400" fill="#172b42">Известны</text>
+    <text x="304" y="148" font-size="21" font-weight="400" fill="#145ab2">5 из 6</text>
+    <text x="462" y="148" font-size="21" font-weight="400" fill="#176950">6 из 6</text>
+    <line x1="48" y1="159" x2="594" y2="159" stroke="#c9d8e8" stroke-width="1"/>
+    <text x="48" y="183" font-size="21" font-weight="400" fill="#172b42">Пропущены</text>
+    <text x="304" y="183" font-size="21" font-weight="400" fill="#145ab2">1</text>
+    <text x="462" y="183" font-size="21" font-weight="400" fill="#176950">2</text>
+    <line x1="48" y1="194" x2="594" y2="194" stroke="#c9d8e8" stroke-width="1"/>
+    <text x="48" y="218" font-size="21" font-weight="400" fill="#172b42">Цена</text>
+    <text x="304" y="218" font-size="21" font-weight="400" fill="#145ab2">5</text>
+    <text x="462" y="218" font-size="21" font-weight="400" fill="#176950">10</text>
+    <text x="31" y="272" font-size="20" font-weight="400" fill="#172b42">За оба среза выдана одна и та же тревога.</text>
+  </g>
+</svg>

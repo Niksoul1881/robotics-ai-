@@ -1,1 +1,23 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 220"><title>Цена ошибок на отрезке выбора</title><rect width="100%" height="100%" rx="14" fill="#f3f6fa"/><g font-family="Arial, sans-serif" fill="#111827"><text x="35" y="52" font-size="29" font-weight="bold">Цена ошибок на отрезке выбора</text><rect x="28" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="43" y="138" font-size="18">Глубина 0 · 5</text><rect x="348" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="363" y="138" font-size="18">Глубина 1 · 2</text><rect x="668" y="91" width="300" height="76" rx="9" fill="#dceafe" stroke="#64748b"/><text x="683" y="138" font-size="18">Глубина 2 · 0</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 267">
+  <title>Выбор глубины по цене</title>
+  <rect width="640" height="267" rx="16" fill="#eef4fa"/>
+  <g font-family="Arial, sans-serif">
+    <text x="30" y="47" font-size="29" font-weight="700" fill="#172b42">Выбор глубины по цене</text>
+    <rect x="31" y="73" width="578" height="159" rx="7" fill="#fff"/>
+    <text x="48" y="106" font-size="20" font-weight="400" fill="#172b42">Глубина</text>
+    <text x="273" y="106" font-size="20" font-weight="400" fill="#172b42">FP / FN</text>
+    <text x="497" y="106" font-size="20" font-weight="400" fill="#172b42">Цена</text>
+    <line x1="48" y1="121" x2="594" y2="121" stroke="#c9d8e8" stroke-width="1"/>
+    <text x="48" y="144" font-size="21" font-weight="400" fill="#172b42">0</text>
+    <text x="273" y="144" font-size="21" font-weight="400" fill="#172b42">0 / 1</text>
+    <text x="497" y="144" font-size="22" font-weight="700" fill="#172b42">5</text>
+    <line x1="48" y1="156" x2="594" y2="156" stroke="#c9d8e8" stroke-width="1"/>
+    <text x="48" y="179" font-size="21" font-weight="400" fill="#172b42">1</text>
+    <text x="273" y="179" font-size="21" font-weight="400" fill="#172b42">2 / 0</text>
+    <text x="497" y="179" font-size="22" font-weight="700" fill="#172b42">2</text>
+    <line x1="48" y1="191" x2="594" y2="191" stroke="#c9d8e8" stroke-width="1"/>
+    <text x="48" y="214" font-size="21" font-weight="700" fill="#176950">2 · выбрана</text>
+    <text x="273" y="214" font-size="21" font-weight="400" fill="#172b42">0 / 0</text>
+    <text x="497" y="214" font-size="22" font-weight="700" fill="#176950">0</text>
+  </g>
+</svg>

@@ -1,1 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 220"><title>Проверка поздней правки</title><rect width="100%" height="100%" rx="14" fill="#f3f6fa"/><g font-family="Arial, sans-serif" fill="#111827"><text x="35" y="52" font-size="29" font-weight="bold">Проверка поздней правки</text><rect x="28" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="43" y="138" font-size="18">Меняем архивное поле</text><rect x="348" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="363" y="138" font-size="18">Метки оставляем</text><rect x="668" y="91" width="300" height="76" rx="9" fill="#dceafe" stroke="#64748b"/><text x="683" y="138" font-size="18">Рабочие входы совпадают</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 285">
+  <title>Поздняя правка заказа T4</title>
+  <rect width="640" height="285" rx="16" fill="#eef4fa"/>
+  <g font-family="Arial, sans-serif">
+    <text x="30" y="47" font-size="29" font-weight="700" fill="#172b42">Поздняя правка заказа T4</text>
+    <rect x="31" y="74" width="578" height="179" rx="7" fill="#fff"/>
+    <text x="48" y="110" font-size="23" font-weight="700" fill="#176950">На выпуске: 6 км и пик</text>
+    <text x="48" y="153" font-size="22" font-weight="400" fill="#a24224">Через 12 минут: ревизия 2 км, обычное время</text>
+    <text x="48" y="194" font-size="22" font-weight="700" fill="#176950">Повторяем снимок на выпуск: 6 км и пик</text>
+    <text x="48" y="233" font-size="21" font-weight="400" fill="#172b42">В обоих прогонах T4 получает тревогу.</text>
+  </g>
+</svg>
