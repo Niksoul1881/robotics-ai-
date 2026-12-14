@@ -1,1 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 220"><title>Метрика следует за решением</title><rect width="100%" height="100%" rx="14" fill="#f3f6fa"/><g font-family="Arial, sans-serif" fill="#111827"><text x="35" y="52" font-size="29" font-weight="bold">Метрика следует за решением</text><rect x="28" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="43" y="138" font-size="18">Весь список · AUC</text><rect x="348" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="363" y="138" font-size="18">Первые два · precision и recall</text><rect x="668" y="91" width="300" height="76" rx="9" fill="#dceafe" stroke="#64748b"/><text x="683" y="138" font-size="18">Действие · отдельная проверка</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 281">
+  <title>От оценки к проверке в смене</title>
+  <rect width="640" height="281" rx="16" fill="#eef4fa"/>
+  <g font-family="Arial, sans-serif">
+    <text x="30" y="47" font-size="29" font-weight="700" fill="#172b42">От оценки к проверке в смене</text>
+    <rect x="30" y="72" width="580" height="173" rx="9" fill="#fff"/>
+    <text x="50" y="108" font-size="22" font-weight="700" fill="#145ab2">Порядок по всему пакету → ROC AUC</text>
+    <text x="50" y="158" font-size="22" font-weight="400" fill="#172b42">Отбор в рамках лимита → попадания и пропуски</text>
+    <text x="50" y="208" font-size="22" font-weight="400" fill="#172b42">Результат звонка → учёт вмешательства</text>
+  </g>
+</svg>

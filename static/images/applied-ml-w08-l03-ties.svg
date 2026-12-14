@@ -1,1 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 220"><title>Равенства обрабатываем явно</title><rect width="100%" height="100%" rx="14" fill="#f3f6fa"/><g font-family="Arial, sans-serif" fill="#111827"><text x="35" y="52" font-size="29" font-weight="bold">Равенства обрабатываем явно</text><rect x="28" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="43" y="138" font-size="18">AUC · половина балла</text><rect x="348" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="363" y="138" font-size="18">Очередь · порядок ключей</text><rect x="668" y="91" width="300" height="76" rx="9" fill="#dceafe" stroke="#64748b"/><text x="683" y="138" font-size="18">Обе модели · те же заказы</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 267">
+  <title>Одинаковый балл у границы</title>
+  <rect width="640" height="267" rx="16" fill="#eef4fa"/>
+  <g font-family="Arial, sans-serif">
+    <text x="30" y="47" font-size="29" font-weight="700" fill="#172b42">Одинаковый балл у границы</text>
+    <rect x="30" y="74" width="580" height="65" rx="9" fill="#fff"/>
+    <text x="48" y="115" font-size="24" font-weight="400" fill="#172b42">Очередь A:  O01 · 99    O02 · 95    O03 · 95</text>
+    <text x="32" y="179" font-size="22" font-weight="400" fill="#145ab2">AUC: сравнение O03 с O02 даёт 0,5.</text>
+    <text x="32" y="221" font-size="22" font-weight="400" fill="#176950">Лимит 2: второй слот достаётся O02 по ключу.</text>
+  </g>
+</svg>

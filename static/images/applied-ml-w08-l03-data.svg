@@ -1,1 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 220"><title>Один пакет для обеих моделей</title><rect width="100%" height="100%" rx="14" fill="#f3f6fa"/><g font-family="Arial, sans-serif" fill="#111827"><text x="35" y="52" font-size="29" font-weight="bold">Один пакет для обеих моделей</text><rect x="28" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="43" y="138" font-size="18">8 заказов</text><rect x="348" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="363" y="138" font-size="18">3 поздних</text><rect x="668" y="91" width="300" height="76" rx="9" fill="#dceafe" stroke="#64748b"/><text x="683" y="138" font-size="18">5 своевременных</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 247">
+  <title>Один пакет для двух моделей</title>
+  <rect width="640" height="247" rx="16" fill="#eef4fa"/>
+  <g font-family="Arial, sans-serif">
+    <text x="30" y="47" font-size="29" font-weight="700" fill="#172b42">Один пакет для двух моделей</text>
+    <rect x="31" y="71" width="272" height="124" rx="9" fill="#fff"/>
+    <rect x="324" y="71" width="284" height="124" rx="9" fill="#fff"/>
+    <text x="48" y="108" font-size="23" font-weight="700" fill="#145ab2">При назначении</text>
+    <text x="48" y="148" font-size="24" font-weight="400" fill="#172b42">10 заказов</text>
+    <text x="48" y="178" font-size="22" font-weight="400" fill="#172b42">Баллы A и B</text>
+    <text x="345" y="108" font-size="23" font-weight="700" fill="#176950">После вручения</text>
+    <text x="345" y="148" font-size="24" font-weight="400" fill="#172b42">4 поздних</text>
+    <text x="345" y="178" font-size="22" font-weight="400" fill="#172b42">6 своевременных</text>
+    <text x="31" y="224" font-size="23" font-weight="400" fill="#172b42">Баллы записаны до появления фактов.</text>
+  </g>
+</svg>
