@@ -1,1 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 220"><title>Разброс — не ошибка прогноза</title><rect width="100%" height="100%" rx="14" fill="#f3f6fa"/><g font-family="Arial, sans-serif" fill="#111827"><text x="35" y="52" font-size="29" font-weight="bold">Разброс — не ошибка прогноза</text><rect x="28" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="43" y="138" font-size="18">История · описываем разброс</text><rect x="348" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="363" y="138" font-size="18">Новый день · прогноз 5</text><rect x="668" y="91" width="300" height="76" rx="9" fill="#dceafe" stroke="#64748b"/><text x="683" y="138" font-size="18">Факт 8 · ошибка 3</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 224">
+  <title>B: ошибка на пяти известных целях</title>
+  <rect width="640" height="224" rx="14" fill="#f3f6fa"/>
+  <g font-family="Arial, sans-serif" fill="#111827">
+    <text x="24" y="42" font-size="25" font-weight="bold">B: ошибка на пяти известных целях</text>
+    <rect x="22" y="73" width="596" height="43" rx="7" fill="#e2e8f0"/>
+    <path d="M22 157H618" stroke="#cbd5e1"/>
+    <g font-size="20">
+      <text x="36" y="101">Прогноз</text><text x="382" y="101">MAE</text><text x="526" y="101">RMSE</text>
+      <text x="36" y="144">Фиксированное среднее</text><text x="387" y="144">2,40</text><text x="536" y="144">2,68</text>
+      <text x="36" y="185">Среднее по календарю</text><text x="387" y="185" fill="#065f46">0,60</text><text x="536" y="185" fill="#065f46">1,34</text>
+    </g>
+  </g>
+</svg>
