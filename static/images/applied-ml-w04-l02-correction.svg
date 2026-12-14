@@ -1,1 +1,28 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 220"><title>Задняя правка не меняет старый выпуск</title><rect width="100%" height="100%" rx="14" fill="#f3f6fa"/><g font-family="Arial, sans-serif" fill="#111827"><text x="35" y="52" font-size="29" font-weight="bold">Задняя правка не меняет старый выпуск</text><rect x="28" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="43" y="138" font-size="21">Выпуск 4 → цена 90</text><rect x="348" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="363" y="138" font-size="21">Правка 85 известна с 5</text><rect x="668" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="683" y="138" font-size="21">Выпуск 5 → цена 85</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 655 337" role="img" aria-labelledby="title description">
+  <title id="title">Когда задняя правка становится допустимой</title>
+  <desc id="description">Версия 2 с ценой 90 известна с третьего дня. Версия 3 с ценой 85 известна с пятого дня. Обе действуют с четвёртого дня. Для выпуска на четвёртый день выбирается версия 2, на пятый — версия 3.</desc>
+  <rect width="655" height="337" rx="14" fill="#f3f6fa"/>
+  <g font-family="Arial, sans-serif" fill="#111827">
+    <text x="29" y="40" font-weight="bold" font-size="24">Что известно к каждому выпуску</text>
+    <text x="29" y="72" font-size="18">Обе версии действуют с дня 4</text>
+    <path d="M75 143H583" stroke="#64748b" stroke-width="2"/>
+    <g font-size="16" text-anchor="middle">
+      <text x="130" y="166">день 3</text>
+      <text x="315" y="166">день 4</text>
+      <text x="500" y="166">день 5</text>
+    </g>
+    <circle cx="130" cy="143" r="6" fill="#245e98"/>
+    <circle cx="315" cy="143" r="6" fill="#245e98"/>
+    <circle cx="500" cy="143" r="6" fill="#9e4719"/>
+    <text x="46" y="118" font-size="17">Опубликовано 90 ₽</text>
+    <text x="413" y="118" font-size="17">Опубликовано 85 ₽</text>
+    <rect x="28" y="201" width="291" height="103" rx="8" fill="#fff" stroke="#90a5bb"/>
+    <rect x="335" y="201" width="291" height="103" rx="8" fill="#fff" stroke="#90a5bb"/>
+    <text x="47" y="232" font-size="18" font-weight="bold">Выпуск в день 4</text>
+    <text x="354" y="232" font-size="18" font-weight="bold">Выпуск в день 5</text>
+    <text x="47" y="262" font-size="17">Цель 5 → версия 2, 90 ₽</text>
+    <text x="354" y="262" font-size="17">Цель 6 → версия 3, 85 ₽</text>
+    <text x="47" y="285" font-size="16" fill="#556477">Правка ещё неизвестна</text>
+    <text x="354" y="285" font-size="16" fill="#556477">Правка уже доступна</text>
+  </g>
+</svg>
