@@ -1,1 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 220"><title>Ограничение меняет выбор</title><rect width="100%" height="100%" rx="14" fill="#f3f6fa"/><g font-family="Arial, sans-serif" fill="#111827"><text x="35" y="52" font-size="29" font-weight="bold">Ограничение меняет выбор</text><rect x="28" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="43" y="138" font-size="18">Порог −2 · 5 тревог</text><rect x="348" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="363" y="138" font-size="18">Лимит выбора · 3 тревоги</text><rect x="668" y="91" width="300" height="76" rx="9" fill="#dceafe" stroke="#64748b"/><text x="683" y="138" font-size="18">Порог 0 · 3 тревоги</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 263">
+  <title>Порог на отрезке выбора</title>
+  <rect width="640" height="263" rx="14" fill="#f3f6fa"/>
+  <g font-family="Arial, sans-serif" fill="#111827">
+    <text x="24" y="42" font-size="25" font-weight="bold">Порог на отрезке выбора</text>
+    <rect x="22" y="73" width="596" height="41" rx="8" fill="#e2e8f0"/>
+    <path d="M22 150H618 M22 184H618 M22 218H618" stroke="#cbd5e1"/>
+    <g font-size="20" text-anchor="middle">
+      <text x="113" y="100">Порог</text><text x="300" y="100">Тревоги</text><text x="459" y="100">Цена</text><text x="570" y="100">Лимит</text>
+      <text x="113" y="139">−2</text><text x="300" y="139">5</text><text x="459" y="139">2</text><text x="570" y="139" fill="#92400e">нет</text>
+      <text x="113" y="173" fill="#065f46">0</text><text x="300" y="173">3</text><text x="459" y="173">6</text><text x="570" y="173" fill="#065f46">да</text>
+      <text x="113" y="207">3</text><text x="300" y="207">1</text><text x="459" y="207">10</text><text x="570" y="207">да</text>
+      <text x="113" y="241">Без тревог</text><text x="300" y="241">0</text><text x="459" y="241">15</text><text x="570" y="241">да</text>
+    </g>
+  </g>
+</svg>

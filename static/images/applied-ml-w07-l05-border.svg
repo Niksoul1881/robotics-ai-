@@ -1,1 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 220"><title>Две разные границы</title><rect width="100%" height="100%" rx="14" fill="#f3f6fa"/><g font-family="Arial, sans-serif" fill="#111827"><text x="35" y="52" font-size="29" font-weight="bold">Две разные границы</text><rect x="28" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="43" y="138" font-size="18">Факт > обещания · класс 1</text><rect x="348" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="363" y="138" font-size="18">Оценка ≥ порога · тревога</text><rect x="668" y="91" width="300" height="76" rx="9" fill="#dceafe" stroke="#64748b"/><text x="683" y="138" font-size="18">Равенство решается по-разному</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 233">
+  <title>Решения около границы 0</title>
+  <rect width="640" height="233" rx="14" fill="#f3f6fa"/>
+  <g font-family="Arial, sans-serif" fill="#111827">
+    <text x="24" y="42" font-size="25" font-weight="bold">Решения около границы 0</text>
+    <rect x="22" y="73" width="286" height="130" rx="8" fill="#e0f2fe"/><rect x="332" y="73" width="286" height="130" rx="8" fill="#fef3c7"/>
+    <g font-size="20">
+      <text x="39" y="111" font-weight="bold">C2 · балл 0</text><text x="39" y="146">Тревога, факт вовремя</text><text x="39" y="176">Ложная тревога · FP</text>
+      <text x="349" y="111" font-weight="bold">C3 · балл −2</text><text x="349" y="146">Нет тревоги, факт поздний</text><text x="349" y="176">Пропущен · FN</text>
+    </g>
+  </g>
+</svg>
