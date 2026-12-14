@@ -1,1 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 220"><title>Ноль переносится в лаг, пропуск — нет</title><rect width="100%" height="100%" rx="14" fill="#f3f6fa"/><g font-family="Arial, sans-serif" fill="#111827"><text x="35" y="52" font-size="29" font-weight="bold">Ноль переносится в лаг, пропуск — нет</text><rect x="28" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="43" y="138" font-size="19">A/3: лаг неизвестен</text><rect x="348" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="363" y="138" font-size="19">A/4: факт 0</text><rect x="668" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="683" y="138" font-size="19">A/5: лаг 0</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 263">
+  <title>Средняя абсолютная ошибка трёх прогнозов</title>
+  <rect width="640" height="263" rx="14" fill="#f3f6fa"/>
+  <g font-family="Arial, sans-serif" fill="#111827">
+    <text x="24" y="42" font-size="26" font-weight="bold">MAE на четырёх закрытых целях</text>
+    <path d="M210 65v144 M317 65v144 M424 65v144 M531 65v144" stroke="#cbd5e1" fill="none"/>
+    <g font-size="20">
+      <text x="24" y="102">База 3</text><text x="24" y="146">Вчерашний лаг</text><text x="24" y="190">Среднее пары</text>
+      <rect x="210" y="80" width="214" height="27" rx="3" fill="#475569"/>
+      <rect x="210" y="124" width="294.25" height="27" rx="3" fill="#0369a1"/>
+      <rect x="210" y="168" width="187.25" height="27" rx="3" fill="#047857"/>
+      <text x="434" y="102">2,00</text><text x="515" y="146">2,75</text><text x="407" y="190">1,75</text>
+      <text x="210" y="235" text-anchor="middle">0</text><text x="317" y="235" text-anchor="middle">1</text>
+      <text x="424" y="235" text-anchor="middle">2</text><text x="531" y="235" text-anchor="middle">3</text>
+      <text x="561" y="235">шт.</text>
+    </g>
+  </g>
+</svg>

@@ -1,1 +1,23 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 220"><title>Полная сетка учитывает активность</title><rect width="100%" height="100%" rx="14" fill="#f3f6fa"/><g font-family="Arial, sans-serif" fill="#111827"><text x="35" y="52" font-size="29" font-weight="bold">Полная сетка учитывает активность</text><rect x="28" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="43" y="138" font-size="19">A: дни 1–5</text><rect x="348" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="363" y="138" font-size="19">B: дни 2–4</text><rect x="668" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="683" y="138" font-size="19">У товара свой календарь</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 224">
+  <title>Ожидаемые дни двух товаров</title>
+  <rect width="640" height="224" rx="14" fill="#f3f6fa"/>
+  <g font-family="Arial, sans-serif" fill="#111827">
+    <text x="24" y="37" font-size="25" font-weight="bold">Календарь до присоединения продаж</text>
+    <g font-size="21" text-anchor="middle">
+      <text x="112" y="78">1</text><text x="179" y="78">2</text><text x="246" y="78">3</text><text x="313" y="78">4</text>
+      <text x="380" y="78">5</text><text x="447" y="78">6</text><text x="514" y="78">7</text><text x="581" y="78">8</text>
+      <text x="47" y="120">A</text><text x="47" y="164">B</text>
+      <text x="112" y="164" fill="#475569">—</text>
+    </g>
+    <g fill="#0369a1">
+      <circle cx="112" cy="113" r="13"/><circle cx="246" cy="113" r="13"/><circle cx="313" cy="113" r="13"/><circle cx="380" cy="113" r="13"/>
+      <circle cx="447" cy="113" r="13"/><circle cx="514" cy="113" r="13"/><circle cx="581" cy="113" r="13"/>
+      <circle cx="179" cy="157" r="13"/><circle cx="313" cy="157" r="13"/><circle cx="380" cy="157" r="13"/>
+      <circle cx="447" cy="157" r="13"/><circle cx="514" cy="157" r="13"/><circle cx="581" cy="157" r="13"/>
+    </g>
+    <g fill="white" stroke="#0369a1" stroke-width="3">
+      <circle cx="179" cy="113" r="12"/><circle cx="246" cy="157" r="12"/><circle cx="39" cy="196" r="9"/>
+    </g>
+    <text x="59" y="203" font-size="20">Выпуск есть, закрытых продаж в архиве нет</text>
+  </g>
+</svg>
