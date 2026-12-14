@@ -1,1 +1,25 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 220"><title>Джини показывает смешение классов</title><rect width="100%" height="100%" rx="14" fill="#f3f6fa"/><g font-family="Arial, sans-serif" fill="#111827"><text x="35" y="52" font-size="29" font-weight="bold">Джини показывает смешение классов</text><rect x="28" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="43" y="138" font-size="18">Доля 0 · Джини 0</text><rect x="348" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="363" y="138" font-size="18">Доля 0,5 · Джини 0,5</text><rect x="668" y="91" width="300" height="76" rx="9" fill="#dceafe" stroke="#64748b"/><text x="683" y="138" font-size="18">Доля 1 · Джини 0</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 355">
+  <title>Нечистота Джини</title>
+  <rect width="640" height="355" rx="16" fill="#eef4fa"/>
+  <g font-family="Arial, sans-serif">
+    <text x="30" y="47" font-size="29" font-weight="700" fill="#172b42">Нечистота Джини</text>
+    <line x1="95" y1="267" x2="554" y2="267" stroke="#758da8" stroke-width="2"/>
+    <line x1="95" y1="267" x2="95" y2="112.5" stroke="#758da8" stroke-width="2"/>
+    <line x1="95" y1="112.5" x2="554" y2="112.5" stroke="#c9d8e8" stroke-width="1" stroke-dasharray="6 4"/>
+    <text x="37" y="119.5" font-size="19" font-weight="400" fill="#172b42">0,50</text>
+    <text x="48" y="274" font-size="19" font-weight="400" fill="#172b42">0</text>
+    <text x="32" y="85" font-size="21" font-weight="400" fill="#172b42">G(p) = 2p(1 − p)</text>
+    <polyline points="95.00,267.00 106.47,251.94 117.95,237.65 129.43,224.13 140.90,211.38 152.38,199.41 163.85,188.20 175.32,177.78 186.80,168.12 198.28,159.24 209.75,151.13 221.23,143.79 232.70,137.22 244.18,131.43 255.65,126.41 267.13,122.16 278.60,118.68 290.07,115.98 301.55,114.04 313.02,112.89 324.50,112.50 335.98,112.89 347.45,114.04 358.92,115.98 370.40,118.68 381.88,122.16 393.35,126.41 404.83,131.43 416.30,137.22 427.77,143.79 439.25,151.13 450.73,159.24 462.20,168.12 473.67,177.78 485.15,188.20 496.63,199.41 508.10,211.38 519.58,224.13 531.05,237.64 542.52,251.94 554.00,267.00" fill="none" stroke="#145ab2" stroke-width="4"/>
+    <circle cx="95" cy="267" r="5" fill="#145ab2"/>
+    <text x="85" y="298" font-size="18" font-weight="400" fill="#172b42">0</text>
+    <circle cx="209.75" cy="151.125" r="5" fill="#145ab2"/>
+    <text x="199.75" y="298" font-size="18" font-weight="400" fill="#172b42">0,25</text>
+    <circle cx="324.5" cy="112.5" r="5" fill="#145ab2"/>
+    <text x="314.5" y="298" font-size="18" font-weight="400" fill="#172b42">0,5</text>
+    <circle cx="439.25" cy="151.125" r="5" fill="#145ab2"/>
+    <text x="429.25" y="298" font-size="18" font-weight="400" fill="#172b42">0,75</text>
+    <circle cx="554" cy="267" r="5" fill="#145ab2"/>
+    <text x="544" y="298" font-size="18" font-weight="400" fill="#172b42">1</text>
+    <text x="315" y="330" font-size="21" font-weight="400" fill="#172b42">p · доля поздних заказов</text>
+  </g>
+</svg>

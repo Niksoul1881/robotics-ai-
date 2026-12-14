@@ -1,1 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 220"><title>Внутри листа прогноз постоянен</title><rect width="100%" height="100%" rx="14" fill="#f3f6fa"/><g font-family="Arial, sans-serif" fill="#111827"><text x="35" y="52" font-size="29" font-weight="bold">Внутри листа прогноз постоянен</text><rect x="28" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="43" y="138" font-size="18">3 км · правый лист</text><rect x="348" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="363" y="138" font-size="18">30 км · правый лист</text><rect x="668" y="91" width="300" height="76" rx="9" fill="#dceafe" stroke="#64748b"/><text x="683" y="138" font-size="18">Одна оценка · 0,75</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 339">
+  <title>Ступень прогноза по расстоянию</title>
+  <rect width="640" height="339" rx="16" fill="#eef4fa"/>
+  <g font-family="Arial, sans-serif" fill="#172b42">
+    <text x="30" y="47" font-size="29" font-weight="700">Ступень прогноза по расстоянию</text>
+    <text x="32" y="83" font-size="21">Риск</text>
+    <path d="M90 95V220H568" fill="none" stroke="#758da8" stroke-width="2"/>
+    <path d="M90 220H129 M129 128H555" fill="none" stroke="#145ab2" stroke-width="4"/>
+    <path d="M129 134V215" stroke="#145ab2" stroke-width="2" stroke-dasharray="5 5"/>
+    <path d="M183 98V227" stroke="#a24224" stroke-width="2" stroke-dasharray="4 4"/>
+    <circle cx="129" cy="220" r="5" fill="#145ab2"/>
+    <circle cx="129" cy="128" r="5" fill="#eef4fa" stroke="#145ab2" stroke-width="2"/>
+    <text x="37" y="136" font-size="20">0,75</text>
+    <text x="54" y="225" font-size="20">0</text>
+    <text x="86" y="264" font-size="20">0</text>
+    <text x="115" y="264" font-size="20">2,5</text>
+    <text x="177" y="264" font-size="20">6</text>
+    <text x="543" y="264" font-size="20">30</text>
+    <text x="218" y="180" font-size="21" fill="#a24224">Дальше 6 км нет учебных наблюдений</text>
+    <text x="390" y="306" font-size="21">Расстояние, км</text>
+  </g>
+</svg>
