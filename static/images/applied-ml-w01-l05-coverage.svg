@@ -1,1 +1,56 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 220"><title>Покрытие лага и итоговое покрытие</title><rect width="100%" height="100%" rx="14" fill="#f3f6fa"/><g font-family="Arial, sans-serif" fill="#111827"><text x="35" y="52" font-size="29" font-weight="bold">Покрытие лага и итоговое покрытие</text><rect x="28" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="43" y="138" font-size="21">14 целевых выпусков</text><rect x="348" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="363" y="138" font-size="21">Лаг доступен в 13</text><rect x="668" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="683" y="138" font-size="21">Получено 14 прогнозов</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 274" role="img" aria-labelledby="title description">
+  <title id="title">Покрытие лага и итоговое покрытие</title>
+  <desc id="description">На 14 выпусках с 28-го по 41-й день прогноз есть везде. На 38-й день недельный лаг недоступен.</desc>
+  <rect width="620" height="274" rx="14" fill="#f3f6fa"/>
+  <g font-family="Arial, sans-serif" fill="#111827">
+    <text x="34" y="41" font-size="24" font-weight="bold">Два вида покрытия</text>
+    <text x="52" y="81" font-size="19" font-weight="bold">Прогноз выдан · 14 из 14</text>
+    <rect x="52" y="93" width="28" height="28" rx="4" fill="#d1fae5" stroke="#3f7d65"/>
+    <rect x="89" y="93" width="28" height="28" rx="4" fill="#d1fae5" stroke="#3f7d65"/>
+    <rect x="126" y="93" width="28" height="28" rx="4" fill="#d1fae5" stroke="#3f7d65"/>
+    <rect x="163" y="93" width="28" height="28" rx="4" fill="#d1fae5" stroke="#3f7d65"/>
+    <rect x="200" y="93" width="28" height="28" rx="4" fill="#d1fae5" stroke="#3f7d65"/>
+    <rect x="237" y="93" width="28" height="28" rx="4" fill="#d1fae5" stroke="#3f7d65"/>
+    <rect x="274" y="93" width="28" height="28" rx="4" fill="#d1fae5" stroke="#3f7d65"/>
+    <rect x="311" y="93" width="28" height="28" rx="4" fill="#d1fae5" stroke="#3f7d65"/>
+    <rect x="348" y="93" width="28" height="28" rx="4" fill="#d1fae5" stroke="#3f7d65"/>
+    <rect x="385" y="93" width="28" height="28" rx="4" fill="#d1fae5" stroke="#3f7d65"/>
+    <rect x="422" y="93" width="28" height="28" rx="4" fill="#d1fae5" stroke="#3f7d65"/>
+    <rect x="459" y="93" width="28" height="28" rx="4" fill="#d1fae5" stroke="#3f7d65"/>
+    <rect x="496" y="93" width="28" height="28" rx="4" fill="#d1fae5" stroke="#3f7d65"/>
+    <rect x="533" y="93" width="28" height="28" rx="4" fill="#d1fae5" stroke="#3f7d65"/>
+    <text x="52" y="160" font-size="19" font-weight="bold">Лаг доступен · 13 из 14</text>
+    <rect x="52" y="172" width="28" height="28" rx="4" fill="#d1fae5" stroke="#3f7d65"/>
+    <rect x="89" y="172" width="28" height="28" rx="4" fill="#d1fae5" stroke="#3f7d65"/>
+    <rect x="126" y="172" width="28" height="28" rx="4" fill="#d1fae5" stroke="#3f7d65"/>
+    <rect x="163" y="172" width="28" height="28" rx="4" fill="#d1fae5" stroke="#3f7d65"/>
+    <rect x="200" y="172" width="28" height="28" rx="4" fill="#d1fae5" stroke="#3f7d65"/>
+    <rect x="237" y="172" width="28" height="28" rx="4" fill="#d1fae5" stroke="#3f7d65"/>
+    <rect x="274" y="172" width="28" height="28" rx="4" fill="#d1fae5" stroke="#3f7d65"/>
+    <rect x="311" y="172" width="28" height="28" rx="4" fill="#d1fae5" stroke="#3f7d65"/>
+    <rect x="348" y="172" width="28" height="28" rx="4" fill="#d1fae5" stroke="#3f7d65"/>
+    <rect x="385" y="172" width="28" height="28" rx="4" fill="#d1fae5" stroke="#3f7d65"/>
+    <rect x="422" y="172" width="28" height="28" rx="4" fill="#ffedd5" stroke="#a85417"/>
+    <path d="M429 186h14" stroke="#a85417" stroke-width="2.5"/>
+    <rect x="459" y="172" width="28" height="28" rx="4" fill="#d1fae5" stroke="#3f7d65"/>
+    <rect x="496" y="172" width="28" height="28" rx="4" fill="#d1fae5" stroke="#3f7d65"/>
+    <rect x="533" y="172" width="28" height="28" rx="4" fill="#d1fae5" stroke="#3f7d65"/>
+    <g font-size="15" text-anchor="middle">
+      <text x="66" y="224">28</text>
+      <text x="103" y="224">29</text>
+      <text x="140" y="224">30</text>
+      <text x="177" y="224">31</text>
+      <text x="214" y="224">32</text>
+      <text x="251" y="224">33</text>
+      <text x="288" y="224">34</text>
+      <text x="325" y="224">35</text>
+      <text x="362" y="224">36</text>
+      <text x="399" y="224">37</text>
+      <text x="436" y="224" fill="#8f3c11" font-weight="bold">38</text>
+      <text x="473" y="224">39</text>
+      <text x="510" y="224">40</text>
+      <text x="547" y="224">41</text>
+    </g>
+    <text x="52" y="252" font-size="17">День 38 закрывает запасной прогноз.</text>
+  </g>
+</svg>
