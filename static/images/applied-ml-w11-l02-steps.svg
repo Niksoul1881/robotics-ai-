@@ -1,1 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 220"><title>Почему меняется вопрос</title><rect width="100%" height="100%" rx="14" fill="#f3f6fa"/><g font-family="Arial, sans-serif" fill="#111827"><text x="35" y="52" font-size="29" font-weight="bold">Почему меняется вопрос</text><rect x="28" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="43" y="138" font-size="18">Шаг 1 · порог 2,5</text><rect x="348" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="363" y="138" font-size="18">Пересчитываем y−p</text><rect x="668" y="91" width="300" height="76" rx="9" fill="#dceafe" stroke="#64748b"/><text x="683" y="138" font-size="18">Шаг 2 · порог 4,5</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 265">
+  <title>Два последовательно выбранных вопроса</title>
+  <rect width="640" height="265" rx="16" fill="#eef4fa"/>
+  <g font-family="Arial, sans-serif">
+    <text x="30" y="47" font-size="29" font-weight="700" fill="#172b42">Два последовательно выбранных вопроса</text>
+    <rect x="31" y="74" width="578" height="157" rx="7" fill="#fff"/>
+    <text x="48" y="112" font-size="23" font-weight="700" fill="#145ab2">Шаг 1 · порог 2,5 км</text>
+    <text x="48" y="145" font-size="22" font-weight="400" fill="#172b42">Листья: −0,5000 и +0,2500</text>
+    <text x="48" y="185" font-size="23" font-weight="700" fill="#176950">Шаг 2 · порог 4,5 км</text>
+    <text x="48" y="217" font-size="22" font-weight="400" fill="#172b42">Листья: −0,2199 и +0,4378</text>
+    <text x="31" y="254" font-size="20" font-weight="400" fill="#172b42">Между шагами пересчитываем y − p.</text>
+  </g>
+</svg>
