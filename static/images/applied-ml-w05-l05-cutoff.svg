@@ -1,1 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 220"><title>События видны не сразу</title><rect width="100%" height="100%" rx="14" fill="#f3f6fa"/><g font-family="Arial, sans-serif" fill="#111827"><text x="35" y="52" font-size="29" font-weight="bold">События видны не сразу</text><rect x="28" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="43" y="138" font-size="18">День 2 · выпуск 20</text><rect x="348" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="363" y="138" font-size="18">Отмена X · получена 25</text><rect x="668" y="91" width="300" height="76" rx="9" fill="#dceafe" stroke="#64748b"/><text x="683" y="138" font-size="18">День 3 · выпуск 30</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 229">
+  <title>Поздняя отмена заказа X</title>
+  <rect width="640" height="229" rx="14" fill="#f3f6fa"/>
+  <g font-family="Arial, sans-serif" fill="#111827">
+    <text x="24" y="42" font-size="25" font-weight="bold">Поздняя отмена заказа X</text>
+    <text x="24" y="75" font-size="20">X/1 виден с 7, X/2 с отменой появляется в 25.</text>
+    <path d="M84 136H550" stroke="#475569" stroke-width="3"/><g fill="#0369a1"><circle cx="89" cy="136" r="7"/><circle cx="546" cy="136" r="7"/></g><circle cx="317" cy="136" r="7" fill="#b45309"/>
+    <g font-size="20" text-anchor="middle"><text x="89" y="117">час 20</text><text x="317" y="117">час 25</text><text x="546" y="117">час 30</text>
+    <text x="89" y="175">Выпуск A/2</text><text x="317" y="175">Отмена</text><text x="546" y="175">Выпуск A/3</text>
+    <text x="89" y="204">Видит X/1</text><text x="546" y="204">Видит X/2</text></g>
+  </g>
+</svg>
