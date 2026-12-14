@@ -1,1 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 220"><title>Двухдневный выпуск фиксирован</title><rect width="100%" height="100%" rx="14" fill="#f3f6fa"/><g font-family="Arial, sans-serif" fill="#111827"><text x="35" y="52" font-size="29" font-weight="bold">Двухдневный выпуск фиксирован</text><rect x="28" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="43" y="138" font-size="18">Перед днём 7 · прогноз 5</text><rect x="348" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="363" y="138" font-size="18">День 7 · факт 12</text><rect x="668" y="91" width="300" height="76" rx="9" fill="#dceafe" stroke="#64748b"/><text x="683" y="138" font-size="18">День 8 · прогноз всё ещё 5</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 235">
+  <title>Прогноз дня 8 фиксируется утром 7</title>
+  <rect width="640" height="235" rx="14" fill="#f3f6fa"/>
+  <g font-family="Arial, sans-serif" fill="#111827">
+    <text x="24" y="42" font-size="25" font-weight="bold">Прогноз дня 8 фиксируется утром 7</text>
+    <path d="M88 127H550" stroke="#475569" stroke-width="3"/><g fill="#0369a1"><circle cx="92" cy="127" r="7"/><circle cx="546" cy="127" r="7"/></g><circle cx="319" cy="127" r="7" fill="#b45309"/>
+    <g font-size="20" text-anchor="middle">
+      <text x="92" y="104">Утро 7</text><text x="319" y="104">Утро 8</text><text x="546" y="104">Цель дня 8</text>
+      <text x="92" y="163">План 5 и 5</text><text x="319" y="163">День 7 закрылся</text><text x="546" y="163">Факт 14</text>
+      <text x="319" y="191">Факт 12</text><text x="546" y="191" fill="#075985">Прогноз всё ещё 5</text>
+    </g>
+  </g>
+</svg>

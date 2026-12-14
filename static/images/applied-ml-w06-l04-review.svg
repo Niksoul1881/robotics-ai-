@@ -1,1 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 220"><title>Не проверяй выбор на тех же окнах</title><rect width="100%" height="100%" rx="14" fill="#f3f6fa"/><g font-family="Arial, sans-serif" fill="#111827"><text x="35" y="52" font-size="29" font-weight="bold">Не проверяй выбор на тех же окнах</text><rect x="28" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="43" y="138" font-size="18">Окна · сравниваем правила</text><rect x="348" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="363" y="138" font-size="18">Фиксируем выбор</text><rect x="668" y="91" width="300" height="76" rx="9" fill="#dceafe" stroke="#64748b"/><text x="683" y="138" font-size="18">Новые даты · подтверждаем</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 225">
+  <title>От разбора к подтверждению</title>
+  <rect width="640" height="225" rx="14" fill="#f3f6fa"/>
+  <g font-family="Arial, sans-serif" fill="#111827">
+    <text x="24" y="42" font-size="25" font-weight="bold">От разбора к подтверждению</text>
+    <rect x="22" y="72" width="184" height="122" rx="8" fill="#e0f2fe"/><rect x="228" y="72" width="184" height="122" rx="8" fill="#e2e8f0"/><rect x="434" y="72" width="184" height="122" rx="8" fill="#dcfce7"/>
+    <g text-anchor="middle" font-size="20">
+      <text x="114" y="106" font-weight="bold">Дни 5–10</text><text x="114" y="145">Сравниваем</text><text x="114" y="172">три выпуска</text>
+      <text x="320" y="106" font-weight="bold">Решение</text><text x="320" y="145">Фиксируем</text><text x="320" y="172">правило</text>
+      <text x="526" y="106" font-weight="bold">Новые выпуски</text><text x="526" y="145">Проверяем</text><text x="526" y="172">на новых датах</text>
+    </g>
+  </g>
+</svg>

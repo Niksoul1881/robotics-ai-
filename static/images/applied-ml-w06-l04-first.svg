@@ -1,1 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 220"><title>Первое окно: выигрывает среднее</title><rect width="100%" height="100%" rx="14" fill="#f3f6fa"/><g font-family="Arial, sans-serif" fill="#111827"><text x="35" y="52" font-size="29" font-weight="bold">Первое окно: выигрывает среднее</text><rect x="28" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="43" y="138" font-size="18">Факты · 5 и 5</text><rect x="348" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="363" y="138" font-size="18">Среднее · 5, ошибка 0</text><rect x="668" y="91" width="300" height="76" rx="9" fill="#dceafe" stroke="#64748b"/><text x="683" y="138" font-size="18">Последнее · 8, ошибка 3</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 226">
+  <title>Первый выпуск: прогнозы и факты</title>
+  <rect width="640" height="226" rx="14" fill="#f3f6fa"/>
+  <g font-family="Arial, sans-serif" fill="#111827">
+    <text x="24" y="42" font-size="25" font-weight="bold">Первый выпуск: прогнозы и факты</text>
+    <rect x="22" y="73" width="596" height="44" rx="7" fill="#e2e8f0"/>
+    <path d="M23 154H617" stroke="#cbd5e1"/>
+    <g font-size="20" text-anchor="middle">
+      <text x="75" y="101">День</text><text x="190" y="101">Факт</text><text x="336" y="101">Среднее</text><text x="524" y="101">Последнее число</text>
+      <text x="75" y="141">5</text><text x="190" y="141">5</text><text x="336" y="141" fill="#065f46">5 · ошибка 0</text><text x="524" y="141">8 · ошибка 3</text>
+      <text x="75" y="181">6</text><text x="190" y="181">5</text><text x="336" y="181" fill="#065f46">5 · ошибка 0</text><text x="524" y="181">8 · ошибка 3</text>
+    </g>
+  </g>
+</svg>

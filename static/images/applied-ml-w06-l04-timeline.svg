@@ -1,1 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 220"><title>Три выпуска без пересечения тестовых окон</title><rect width="100%" height="100%" rx="14" fill="#f3f6fa"/><g font-family="Arial, sans-serif" fill="#111827"><text x="35" y="52" font-size="29" font-weight="bold">Три выпуска без пересечения тестовых окон</text><rect x="28" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="43" y="138" font-size="18">История 1–4 → тест 5–6</text><rect x="348" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="363" y="138" font-size="18">История 1–6 → тест 7–8</text><rect x="668" y="91" width="300" height="76" rx="9" fill="#dceafe" stroke="#64748b"/><text x="683" y="138" font-size="18">История 1–8 → тест 9–10</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 258">
+  <title>Три выпуска по два целевых дня</title>
+  <rect width="640" height="258" rx="14" fill="#f3f6fa"/>
+  <g font-family="Arial, sans-serif" fill="#111827">
+    <text x="24" y="42" font-size="25" font-weight="bold">Три выпуска по два целевых дня</text>
+    <rect x="22" y="71" width="596" height="41" rx="8" fill="#e2e8f0"/>
+    <path d="M22 150H618 M22 189H618" stroke="#cbd5e1"/>
+    <g font-size="21">
+      <text x="34" y="98">Выпуск</text><text x="230" y="98">Дни истории</text><text x="447" y="98">Целевые дни</text>
+      <text x="34" y="137">Утро 5</text><text x="230" y="137">1–4</text><text x="447" y="137" fill="#075985">5–6</text>
+      <text x="34" y="176">Утро 7</text><text x="230" y="176">1–6</text><text x="447" y="176" fill="#075985">7–8</text>
+      <text x="34" y="215">Утро 9</text><text x="230" y="215">1–8</text><text x="447" y="215" fill="#075985">9–10</text>
+    </g>
+    <text x="23" y="242" font-size="17">Дни истории ещё фильтруем по доступности факта.</text>
+  </g>
+</svg>
