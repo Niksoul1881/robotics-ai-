@@ -1,1 +1,43 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 220"><title>Сетка из двенадцати кандидатов</title><rect width="100%" height="100%" rx="14" fill="#f3f6fa"/><g font-family="Arial, sans-serif" fill="#111827"><text x="35" y="49" font-size="29" font-weight="bold">Сетка из двенадцати кандидатов</text><rect x="28" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="43" y="138" font-size="21">Наклон: 0,5 · 1 · 1,5</text><rect x="348" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="363" y="138" font-size="21">Сдвиг: −2 · 0 · 2 · 4</text><rect x="668" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="683" y="138" font-size="21">Победитель: (1; 2)</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 710 294" role="img" aria-labelledby="title description">
+  <title id="title">Тренировочная MSE для двенадцати пар</title>
+  <desc id="description">Минимум 1,5 достигается при наклоне 1 и сдвигах 2 и 4.</desc>
+  <rect width="710" height="294" rx="14" fill="#f3f6fa"/>
+  <g font-family="Arial, sans-serif" fill="#111827">
+    <text x="28" y="37" font-size="25" font-weight="bold">Ошибка MSE на обучении</text>
+    <g font-size="18" text-anchor="middle">
+      <text x="109" y="81" font-weight="bold">Наклон</text>
+      <text x="242" y="81" font-weight="bold">Сдвиг −2</text>
+      <text x="365" y="81" font-weight="bold">Сдвиг 0</text>
+      <text x="488" y="81" font-weight="bold">Сдвиг 2</text>
+      <text x="611" y="81" font-weight="bold">Сдвиг 4</text>
+      <text x="130" y="125">0,5</text>
+      <rect x="186" y="97" width="113" height="43" rx="6" fill="#fff" stroke="#c4ceda"/>
+      <text x="242" y="125">274,5</text>
+      <rect x="309" y="97" width="113" height="43" rx="6" fill="#fff" stroke="#c4ceda"/>
+      <text x="365" y="125">212,5</text>
+      <rect x="432" y="97" width="113" height="43" rx="6" fill="#fff" stroke="#c4ceda"/>
+      <text x="488" y="125">158,5</text>
+      <rect x="555" y="97" width="113" height="43" rx="6" fill="#fff" stroke="#c4ceda"/>
+      <text x="611" y="125">112,5</text>
+      <text x="130" y="177">1</text>
+      <rect x="186" y="149" width="113" height="43" rx="6" fill="#fff" stroke="#c4ceda"/>
+      <text x="242" y="177">25,5</text>
+      <rect x="309" y="149" width="113" height="43" rx="6" fill="#fff" stroke="#c4ceda"/>
+      <text x="365" y="177">9,5</text>
+      <rect x="432" y="149" width="113" height="43" rx="6" fill="#cce8dd" stroke="#307660"/>
+      <text x="488" y="177" font-weight="bold">1,5</text>
+      <rect x="555" y="149" width="113" height="43" rx="6" fill="#cce8dd" stroke="#307660"/>
+      <text x="611" y="177" font-weight="bold">1,5</text>
+      <text x="130" y="229">1,5</text>
+      <rect x="186" y="201" width="113" height="43" rx="6" fill="#fff" stroke="#c4ceda"/>
+      <text x="242" y="229">43,5</text>
+      <rect x="309" y="201" width="113" height="43" rx="6" fill="#fff" stroke="#c4ceda"/>
+      <text x="365" y="229">73,5</text>
+      <rect x="432" y="201" width="113" height="43" rx="6" fill="#fff" stroke="#c4ceda"/>
+      <text x="488" y="229">111,5</text>
+      <rect x="555" y="201" width="113" height="43" rx="6" fill="#fff" stroke="#c4ceda"/>
+      <text x="611" y="229">157,5</text>
+    </g>
+    <text x="28" y="269" font-size="18">Два минимума: при наклоне 1 и сдвигах 2 и 4.</text>
+  </g>
+</svg>
