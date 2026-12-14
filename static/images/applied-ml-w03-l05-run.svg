@@ -1,1 +1,27 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 220"><title>Скрипт, параметры и повторная проверка</title><rect width="100%" height="100%" rx="14" fill="#f3f6fa"/><g font-family="Arial, sans-serif" fill="#111827"><text x="35" y="52" font-size="29" font-weight="bold">Скрипт, параметры и повторная проверка</text><rect x="28" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="43" y="138" font-size="21">Обучаем по ранним дням</text><rect x="348" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="363" y="138" font-size="21">Сохраняем JSON</text><rect x="668" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="683" y="138" font-size="21">Загружаем без обучения</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 341" role="img" aria-labelledby="title description">
+  <title id="title">Три команды и четыре файла прогноза</title>
+  <desc id="description">Обучение сохраняет model.json. Выпуск читает model.json и inputs.json и создаёт issued.json. Оценка читает issued.json и facts.json, затем выводит отчёт.</desc>
+  <rect width="640" height="341" rx="14" fill="#f3f6fa"/>
+  <g font-family="Arial, sans-serif" fill="#111827">
+    <text x="29" y="40" font-weight="bold" font-size="24">Три команды и четыре файла</text>
+    <g fill="#fff" stroke="#90a5bb">
+      <rect x="30" y="65" width="580" height="72" rx="8"/>
+      <rect x="30" y="156" width="580" height="72" rx="8"/>
+      <rect x="30" y="247" width="580" height="72" rx="8"/>
+    </g>
+    <g font-weight="bold" font-size="20">
+      <text x="49" y="94">Обучение</text>
+      <text x="49" y="185">Выпуск</text>
+      <text x="49" y="276">Оценка</text>
+    </g>
+    <g font-size="17">
+      <text x="49" y="119">Ранние пары → model.json</text>
+      <text x="49" y="210">model.json + inputs.json → issued.json</text>
+      <text x="49" y="301">issued.json + facts.json → отчёт</text>
+    </g>
+    <g stroke="#52647a" stroke-width="2" fill="none">
+      <path d="M58 139v13m-4-4 4 4 4-4"/>
+      <path d="M58 230v13m-4-4 4 4 4-4"/>
+    </g>
+  </g>
+</svg>
