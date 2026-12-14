@@ -1,1 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 220"><title>Учитываем только известные факты</title><rect width="100%" height="100%" rx="14" fill="#f3f6fa"/><g font-family="Arial, sans-serif" fill="#111827"><text x="35" y="52" font-size="29" font-weight="bold">Учитываем только известные факты</text><rect x="28" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="43" y="138" font-size="18">Ожидали · 5 дней</text><rect x="348" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="363" y="138" font-size="18">Известны · 4 дня</text><rect x="668" y="91" width="300" height="76" rx="9" fill="#dceafe" stroke="#64748b"/><text x="683" y="138" font-size="18">Запас 7 покрыл · 2 дня</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 251">
+  <title>Три доли по будущему периоду</title>
+  <rect width="640" height="251" rx="14" fill="#f3f6fa"/>
+  <g font-family="Arial, sans-serif" fill="#111827">
+    <text x="24" y="42" font-size="25" font-weight="bold">Три доли по будущему периоду</text>
+    <text x="25" y="79" font-size="20">Запас 7, один день пока неизвестен.</text>
+    <path d="M23 130H617 M23 176H617" stroke="#cbd5e1"/>
+    <g font-size="22">
+      <text x="31" y="114">Есть подтверждённый факт</text><text x="538" y="114" fill="#075985">4 / 5</text>
+      <text x="31" y="160">Дни обслужены полностью</text><text x="538" y="160" fill="#075985">2 / 4</text>
+      <text x="31" y="206">Обслуженные единицы</text><text x="527" y="206" fill="#075985">25 / 31</text>
+    </g>
+    <text x="25" y="236" font-size="18">В знаменателях ожидаемые дни, известные дни и штуки.</text>
+  </g>
+</svg>

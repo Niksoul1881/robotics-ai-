@@ -1,1 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 220"><title>Что меняет максимум</title><rect width="100%" height="100%" rx="14" fill="#f3f6fa"/><g font-family="Arial, sans-serif" fill="#111827"><text x="35" y="52" font-size="29" font-weight="bold">Что меняет максимум</text><rect x="28" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="43" y="138" font-size="18">30 → 100</text><rect x="348" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="363" y="138" font-size="18">Среднее · 6,9 → 13,9</text><rect x="668" y="91" width="300" height="76" rx="9" fill="#dceafe" stroke="#64748b"/><text x="683" y="138" font-size="18">P90 · 7 → 7</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 233">
+  <title>Один максимум растёт с 30 до 100</title>
+  <rect width="640" height="233" rx="14" fill="#f3f6fa"/>
+  <g font-family="Arial, sans-serif" fill="#111827">
+    <text x="24" y="42" font-size="25" font-weight="bold">Один максимум растёт с 30 до 100</text>
+    <rect x="22" y="74" width="596" height="39" rx="7" fill="#e2e8f0"/>
+    <path d="M22 149H618 M22 184H618" stroke="#cbd5e1"/>
+    <g font-size="21">
+      <text x="38" y="100">Показатель</text><text x="355" y="100">Было</text><text x="524" y="100">Стало</text>
+      <text x="38" y="136">Среднее</text><text x="355" y="136">6,9</text><text x="524" y="136" fill="#92400e">13,9</text>
+      <text x="38" y="171">P90</text><text x="355" y="171">7</text><text x="524" y="171">7</text>
+      <text x="38" y="207">IQR</text><text x="355" y="207">3</text><text x="524" y="207">3</text>
+    </g>
+  </g>
+</svg>
