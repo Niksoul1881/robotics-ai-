@@ -1,1 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 220"><title>Четыре исхода предупреждения</title><rect width="100%" height="100%" rx="14" fill="#f3f6fa"/><g font-family="Arial, sans-serif" fill="#111827"><text x="35" y="52" font-size="29" font-weight="bold">Четыре исхода предупреждения</text><rect x="28" y="72" width="300" height="42" fill="#fff" stroke="#64748b"/><text x="43" y="99" font-size="18"></text><rect x="348" y="72" width="300" height="42" fill="#fff" stroke="#64748b"/><text x="363" y="99" font-size="18">Факт: вовремя</text><rect x="668" y="72" width="300" height="42" fill="#fff" stroke="#64748b"/><text x="683" y="99" font-size="18">Факт: поздно</text><rect x="28" y="115" width="300" height="42" fill="#fff" stroke="#64748b"/><text x="43" y="142" font-size="18">Нет тревоги</text><rect x="348" y="115" width="300" height="42" fill="#fff" stroke="#64748b"/><text x="363" y="142" font-size="18">TN</text><rect x="668" y="115" width="300" height="42" fill="#fff" stroke="#64748b"/><text x="683" y="142" font-size="18">FN</text><rect x="28" y="158" width="300" height="42" fill="#fff" stroke="#64748b"/><text x="43" y="185" font-size="18">Тревога</text><rect x="348" y="158" width="300" height="42" fill="#fff" stroke="#64748b"/><text x="363" y="185" font-size="18">FP</text><rect x="668" y="158" width="300" height="42" fill="#dceafe" stroke="#64748b"/><text x="683" y="185" font-size="18">TP</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 243">
+  <title>Четыре исхода в матрице ошибок</title>
+  <rect width="640" height="243" rx="14" fill="#f3f6fa"/>
+  <g font-family="Arial, sans-serif" fill="#111827">
+    <text x="24" y="42" font-size="25" font-weight="bold">Четыре исхода в матрице ошибок</text>
+    <rect x="22" y="73" width="596" height="42" rx="7" fill="#e2e8f0"/>
+    <path d="M22 161H618 M207 115v97 M406 115v97" stroke="#cbd5e1"/>
+    <g font-size="20" text-anchor="middle">
+      <text x="106" y="101">Решение</text><text x="314" y="101">Факт: поздно</text><text x="513" y="101">Факт: вовремя</text>
+      <text x="106" y="145">Тревога</text><text x="314" y="145" fill="#065f46">TP · замечено</text><text x="513" y="145" fill="#92400e">FP · ложная</text>
+      <text x="106" y="192">Молчание</text><text x="314" y="192" fill="#92400e">FN · пропущено</text><text x="513" y="192" fill="#065f46">TN · верное</text>
+    </g>
+  </g>
+</svg>

@@ -1,1 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 220"><title>Почему шестой заказ пропущен</title><rect width="100%" height="100%" rx="14" fill="#f3f6fa"/><g font-family="Arial, sans-serif" fill="#111827"><text x="35" y="52" font-size="29" font-weight="bold">Почему шестой заказ пропущен</text><rect x="28" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="43" y="138" font-size="18">Оценка на выпуске · 29</text><rect x="348" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="363" y="138" font-size="18">Обещание · 30</text><rect x="668" y="91" width="300" height="76" rx="9" fill="#dceafe" stroke="#64748b"/><text x="683" y="138" font-size="18">Поздний факт · 33</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 237">
+  <title>Что добавляет ранний порог</title>
+  <rect width="640" height="237" rx="14" fill="#f3f6fa"/>
+  <g font-family="Arial, sans-serif" fill="#111827">
+    <text x="24" y="42" font-size="25" font-weight="bold">Что добавляет ранний порог</text>
+    <rect x="22" y="74" width="286" height="134" rx="8" fill="#dcfce7"/><rect x="332" y="74" width="286" height="134" rx="8" fill="#fef3c7"/>
+    <g font-size="20" text-anchor="middle">
+      <text x="165" y="109" font-weight="bold">D06 · факт 33</text><text x="165" y="145">Оценка 29 при обещании 30</text><text x="165" y="178">Из FN превращается в TP</text>
+      <text x="475" y="109" font-weight="bold">D07 · факт 30</text><text x="475" y="145">Оценка 30 при обещании 30</text><text x="475" y="178">Из TN превращается в FP</text>
+    </g>
+  </g>
+</svg>

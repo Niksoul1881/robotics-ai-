@@ -1,1 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 220"><title>Цена ошибки меняет выбор</title><rect width="100%" height="100%" rx="14" fill="#f3f6fa"/><g font-family="Arial, sans-serif" fill="#111827"><text x="35" y="52" font-size="29" font-weight="bold">Цена ошибки меняет выбор</text><rect x="28" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="43" y="138" font-size="18">FP · ложная тревога</text><rect x="348" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="363" y="138" font-size="18">FN · пропуск опоздания</text><rect x="668" y="91" width="300" height="76" rx="9" fill="#dceafe" stroke="#64748b"/><text x="683" y="138" font-size="18">Сравни стоимость двух правил</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 249">
+  <title>Стоимость ошибок и лимит очереди</title>
+  <rect width="640" height="249" rx="14" fill="#f3f6fa"/>
+  <g font-family="Arial, sans-serif" fill="#111827">
+    <text x="24" y="42" font-size="25" font-weight="bold">Стоимость ошибок и лимит очереди</text>
+    <rect x="22" y="73" width="596" height="42" rx="7" fill="#e2e8f0"/>
+    <path d="M22 153H618 M22 193H618" stroke="#cbd5e1"/>
+    <g font-size="20" text-anchor="middle">
+      <text x="111" y="100">Правило</text><text x="335" y="100">Цена по закрытым</text><text x="537" y="100">Выдано тревог</text>
+      <text x="111" y="139">База</text><text x="335" y="139">240</text><text x="537" y="139">0 из 4</text>
+      <text x="111" y="179">Строгое</text><text x="335" y="179">180</text><text x="537" y="179" fill="#065f46">4 из 4</text>
+      <text x="111" y="219">Раннее</text><text x="335" y="219">100</text><text x="537" y="219" fill="#92400e">6 при лимите 4</text>
+    </g>
+  </g>
+</svg>
