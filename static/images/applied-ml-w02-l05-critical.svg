@@ -1,1 +1,30 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 220"><title>Критический срез меняет вывод</title><rect width="100%" height="100%" rx="14" fill="#f3f6fa"/><g font-family="Arial, sans-serif" fill="#111827"><text x="35" y="52" font-size="29" font-weight="bold">Критический срез меняет вывод</text><rect x="28" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="43" y="138" font-size="21">База: 1 штука</text><rect x="348" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="363" y="138" font-size="21">Кандидат: 6,5 штуки</text><rect x="668" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="683" y="138" font-size="21">Допустимый максимум: 2</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 299" role="img" aria-labelledby="title description">
+  <title id="title">MAE малого товара на промо</title>
+  <desc id="description">База: одна штука. Допустимый максимум: две штуки. Кандидат: шесть с половиной штук, выше допуска.</desc>
+  <rect width="640" height="299" rx="14" fill="#f3f6fa"/>
+  <g font-family="Arial, sans-serif" fill="#111827">
+    <text x="29" y="41" font-size="24" font-weight="bold">Малый товар в промо</text>
+    <text x="29" y="70" font-size="18">MAE в штуках, два выпуска</text>
+    <g stroke="#c4ceda">
+      <path d="M170 100V225 M230 100V225 M290 100V225 M350 100V225 M410 100V225 M470 100V225 M530 100V225 M590 100V225"/>
+    </g>
+    <rect x="170" y="130" width="60" height="29" fill="#245e98"/>
+    <rect x="170" y="184" width="390" height="29" fill="#9e4719"/>
+    <path d="M290 101V225" stroke="#111827" stroke-width="2.5" stroke-dasharray="6 4"/>
+    <text x="302" y="107" font-size="17">Допустимый максимум: 2</text>
+    <text x="29" y="151" font-size="19">База</text>
+    <text x="29" y="205" font-size="19">Кандидат</text>
+    <text x="240" y="151" font-size="17">1</text>
+    <text x="568" y="205" font-size="17">6,5</text>
+    <g text-anchor="middle" font-size="15">
+      <text x="170" y="253">0</text>
+      <text x="230" y="253">1</text>
+      <text x="290" y="253">2</text>
+      <text x="350" y="253">3</text>
+      <text x="410" y="253">4</text>
+      <text x="470" y="253">5</text>
+      <text x="530" y="253">6</text>
+      <text x="590" y="253">7</text>
+    </g>
+  </g>
+</svg>
