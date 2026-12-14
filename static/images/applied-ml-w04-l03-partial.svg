@@ -1,1 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 220"><title>Наблюдаемая сумма не равна итогу</title><rect width="100%" height="100%" rx="14" fill="#f3f6fa"/><g font-family="Arial, sans-serif" fill="#111827"><text x="35" y="52" font-size="29" font-weight="bold">Наблюдаемая сумма не равна итогу</text><rect x="28" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="43" y="138" font-size="19">A, день 3</text><rect x="348" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="363" y="138" font-size="19">Пришло: 5 штук</text><rect x="668" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="683" y="138" font-size="19">Финальная цель: NULL</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 655 285" role="img" aria-labelledby="title description">
+  <title id="title">День 3 до и после закрытия отчёта</title>
+  <desc id="description">К концу дня 4 у A видны 5 штук, у B заказов не видно, обе цели неизвестны. К концу дня 5 цели 9 и 2.</desc>
+  <rect width="655" height="285" rx="14" fill="#f3f6fa"/>
+  <g font-family="Arial, sans-serif" fill="#111827">
+    <text x="29" y="40" font-weight="bold" font-size="24">Один день продаж, два снимка</text>
+    <rect x="28" y="63" width="598" height="163" rx="9" fill="#fff" stroke="#90a5bb"/>
+    <path d="M92 64V226 M347 64V226 M28 114H626 M28 169H626" stroke="#d3dce6"/>
+    <g font-size="18">
+      <text x="42" y="97" font-weight="bold">SKU</text>
+      <text x="108" y="97" font-weight="bold">На конец дня 4</text>
+      <text x="362" y="97" font-weight="bold">На конец дня 5</text>
+      <text x="49" y="148">A</text>
+      <text x="108" y="148">Пришло 5, цель NULL</text>
+      <text x="362" y="148">Пришло 9, цель 9</text>
+      <text x="49" y="204">B</text>
+      <text x="108" y="204">Нет строк, цель NULL</text>
+      <text x="362" y="204">Пришло 2, цель 2</text>
+    </g>
+    <text x="29" y="258" font-size="18">В день 5 загрузку продаж за день 3 закрыли.</text>
+  </g>
+</svg>
