@@ -1,1 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 220"><title>Получение и версия задают разный порядок</title><rect width="100%" height="100%" rx="14" fill="#f3f6fa"/><g font-family="Arial, sans-serif" fill="#111827"><text x="35" y="52" font-size="29" font-weight="bold">Получение и версия задают разный порядок</text><rect x="28" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="43" y="138" font-size="19">B/2 · получен в 20</text><rect x="348" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="363" y="138" font-size="19">B/1 · повтор в 20</text><rect x="668" y="91" width="300" height="76" rx="9" fill="#dceafe" stroke="#64748b"/><text x="683" y="138" font-size="19">Версия 2 побеждает 1</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 267">
+  <title>B: номер версии важнее номера доставки</title>
+  <rect width="640" height="267" rx="14" fill="#f3f6fa"/>
+  <g font-family="Arial, sans-serif" fill="#111827">
+    <text x="24" y="42" font-size="25" font-weight="bold">B: номер версии важнее номера доставки</text>
+    <path d="M23 92H618 M23 136H618 M23 182H618" stroke="#cbd5e1"/>
+    <g font-size="20" text-anchor="middle"><text x="92" y="82">Доставка</text><text x="252" y="82">Версия</text><text x="399" y="82">Минуты</text><text x="552" y="82">Единицы</text><text x="92" y="121">4</text><text x="252" y="121">B/1</text><text x="399" y="121">12</text><text x="552" y="121">1</text><text x="92" y="167" fill="#065f46">5</text><text x="252" y="167" fill="#065f46">B/2</text><text x="399" y="167" fill="#065f46">20</text><text x="552" y="167" fill="#065f46">2</text><text x="92" y="211">6</text><text x="252" y="211">B/1</text><text x="399" y="211">20</text><text x="552" y="211">1</text></g>
+    <text x="24" y="248" font-size="20" fill="#065f46">Последняя известная версия: B/2.</text>
+  </g>
+</svg>
