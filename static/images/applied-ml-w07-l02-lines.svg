@@ -1,1 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 220"><title>Один наклон, два уровня</title><rect width="100%" height="100%" rx="14" fill="#f3f6fa"/><g font-family="Arial, sans-serif" fill="#111827"><text x="35" y="52" font-size="29" font-weight="bold">Один наклон, два уровня</text><rect x="28" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="43" y="138" font-size="18">Обычно · 10 + 2 × км</text><rect x="348" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="363" y="138" font-size="18">В пик · 18 + 2 × км</text><rect x="668" y="91" width="300" height="76" rx="9" fill="#dceafe" stroke="#64748b"/><text x="683" y="138" font-size="18">Разница · 8 минут</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 280">
+  <title>Две параллельные линии</title>
+  <rect width="640" height="280" rx="14" fill="#f3f6fa"/>
+  <g font-family="Arial, sans-serif" fill="#111827">
+    <text x="24" y="42" font-size="25" font-weight="bold">Две параллельные линии</text>
+    <path d="M75 77v143h526 M75 200H601 M75 136H601 M75 72H601" stroke="#cbd5e1" fill="none"/>
+    <g font-size="18" text-anchor="end"><text x="64" y="206">12</text><text x="64" y="142">18</text><text x="64" y="78">24</text></g>
+    <path d="M133 200L543 157.33" stroke="#0369a1" stroke-width="4"/>
+    <path d="M133 114.67L543 72" stroke="#b45309" stroke-width="4"/>
+    <g fill="#0369a1"><circle cx="133" cy="200" r="6"/><circle cx="543" cy="157.33" r="6"/></g>
+    <g fill="#b45309"><circle cx="133" cy="114.67" r="6"/><circle cx="543" cy="72" r="6"/></g>
+    <path d="M338 96v80 M332 101l6-6 6 6 M332 171l6 6 6-6" fill="none" stroke="#475569" stroke-width="2"/>
+    <g font-size="20"><text x="353" y="132">8 мин</text><text x="130" y="95" fill="#92400e">Пик</text><text x="400" y="198" fill="#075985">Обычное время</text>
+      <text x="127" y="249">1</text><text x="332" y="249">2</text><text x="537" y="249">3</text>
+    </g>
+    <text x="22" y="68" font-size="17">мин</text><text x="580" y="249" font-size="17">км</text>
+  </g>
+</svg>
