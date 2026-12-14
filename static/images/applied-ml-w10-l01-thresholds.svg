@@ -1,1 +1,34 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 220"><title>Разное обучение — разные вопросы</title><rect width="100%" height="100%" rx="14" fill="#f3f6fa"/><g font-family="Arial, sans-serif" fill="#111827"><text x="35" y="52" font-size="29" font-weight="bold">Разное обучение — разные вопросы</text><rect x="28" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="43" y="138" font-size="18">Дерево 1 · 2,5 км</text><rect x="348" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="363" y="138" font-size="18">Дерево 2 · 4,5 км</text><rect x="668" y="91" width="300" height="76" rx="9" fill="#dceafe" stroke="#64748b"/><text x="683" y="138" font-size="18">Дерево 3 · 5 км</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 321">
+  <title>Три разных порога</title>
+  <rect width="640" height="321" rx="16" fill="#eef4fa"/>
+  <g font-family="Arial, sans-serif">
+    <text x="30" y="47" font-size="29" font-weight="700" fill="#172b42">Три разных порога</text>
+    <text x="42" y="109" font-size="25" font-weight="700" fill="#172b42">A</text>
+    <line x1="104" y1="103" x2="294" y2="103" stroke="#145ab2" stroke-width="5"/>
+    <line x1="294" y1="103" x2="582.8" y2="103" stroke="#a24224" stroke-width="5"/>
+    <circle cx="294" cy="103" r="7" fill="#145ab2"/>
+    <text x="280" y="89" font-size="21" font-weight="700" fill="#172b42">2,5</text>
+    <text x="42" y="166" font-size="25" font-weight="700" fill="#172b42">B</text>
+    <line x1="104" y1="160" x2="446" y2="160" stroke="#145ab2" stroke-width="5"/>
+    <line x1="446" y1="160" x2="582.8" y2="160" stroke="#a24224" stroke-width="5"/>
+    <circle cx="446" cy="160" r="7" fill="#145ab2"/>
+    <text x="432" y="146" font-size="21" font-weight="700" fill="#172b42">4,5</text>
+    <text x="42" y="223" font-size="25" font-weight="700" fill="#172b42">C</text>
+    <line x1="104" y1="217" x2="484" y2="217" stroke="#145ab2" stroke-width="5"/>
+    <line x1="484" y1="217" x2="582.8" y2="217" stroke="#a24224" stroke-width="5"/>
+    <circle cx="484" cy="217" r="7" fill="#145ab2"/>
+    <text x="470" y="203" font-size="21" font-weight="700" fill="#172b42">5</text>
+    <text x="99" y="262" font-size="17" font-weight="400" fill="#172b42">0</text>
+    <text x="175" y="262" font-size="17" font-weight="400" fill="#172b42">1</text>
+    <text x="251" y="262" font-size="17" font-weight="400" fill="#172b42">2</text>
+    <text x="327" y="262" font-size="17" font-weight="400" fill="#172b42">3</text>
+    <text x="403" y="262" font-size="17" font-weight="400" fill="#172b42">4</text>
+    <text x="479" y="262" font-size="17" font-weight="400" fill="#172b42">5</text>
+    <text x="555" y="262" font-size="17" font-weight="400" fill="#172b42">6</text>
+    <line x1="32" y1="292" x2="66" y2="292" stroke="#145ab2" stroke-width="4"/>
+    <text x="76" y="299" font-size="21" font-weight="400" fill="#172b42">Класс 0</text>
+    <line x1="250" y1="292" x2="284" y2="292" stroke="#a24224" stroke-width="4"/>
+    <text x="294" y="299" font-size="21" font-weight="400" fill="#172b42">Класс 1</text>
+    <text x="483" y="299" font-size="20" font-weight="400" fill="#172b42">Километры</text>
+  </g>
+</svg>
