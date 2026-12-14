@@ -1,1 +1,40 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 220"><title>Оценка на всех строках и по срезам</title><rect width="100%" height="100%" rx="14" fill="#f3f6fa"/><g font-family="Arial, sans-serif" fill="#111827"><text x="35" y="49" font-size="29" font-weight="bold">Оценка на всех строках и по срезам</text><rect x="28" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="43" y="138" font-size="21">Внутри: 0,50 у обеих</text><rect x="348" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="363" y="138" font-size="21">Снаружи: 17,50 → 0,50</text><rect x="668" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="683" y="138" font-size="21">Все строки: 9,00 → 0,50</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 370" role="img" aria-labelledby="title description">
+  <title id="title">Общая MAE при двух вариантах позднего факта</title>
+  <desc id="description">При факте 51 выигрывает запас с MAE 0,50. При факте 80 выигрывает прямая с MAE 1,75.</desc>
+  <rect width="640" height="370" rx="14" fill="#f3f6fa"/>
+  <g font-family="Arial, sans-serif" fill="#111827">
+    <text x="29" y="40" font-weight="bold" font-size="24">Один новый факт меняет общий рейтинг</text>
+    <g stroke="#c4ceda">
+      <path d="M176 85V316 M257 85V316 M338 85V316 M419 85V316 M500 85V316 M581 85V316"/>
+    </g>
+    <text x="29" y="74" font-size="19" font-weight="bold">Факт 51 при лаге 50</text>
+    <text x="29" y="103" font-size="16">Прямая</text>
+    <rect x="176" y="87" width="243" height="22" fill="#245e98"/>
+    <text x="428" y="103" font-size="16">9</text>
+    <text x="29" y="134" font-size="16">Запас</text>
+    <rect x="176" y="118" width="13.5" height="22" fill="#217963"/>
+    <text x="198.5" y="134" font-size="16">0,5</text>
+    <text x="29" y="165" font-size="16">Ограничение</text>
+    <rect x="176" y="149" width="175.5" height="22" fill="#9e4719"/>
+    <text x="360.5" y="165" font-size="16">6,5</text>
+    <text x="29" y="216" font-size="19" font-weight="bold">Факт 80 при лаге 50</text>
+    <text x="29" y="245" font-size="16">Прямая</text>
+    <rect x="176" y="229" width="47.25" height="22" fill="#245e98"/>
+    <text x="232.25" y="245" font-size="16">1,75</text>
+    <text x="29" y="276" font-size="16">Запас</text>
+    <rect x="176" y="260" width="209.25" height="22" fill="#217963"/>
+    <text x="394.25" y="276" font-size="16">7,75</text>
+    <text x="29" y="307" font-size="16">Ограничение</text>
+    <rect x="176" y="291" width="371.25" height="22" fill="#9e4719"/>
+    <text x="556.25" y="307" font-size="16">13,75</text>
+    <g text-anchor="middle" font-size="15">
+      <text x="176" y="338">0</text>
+      <text x="257" y="338">3</text>
+      <text x="338" y="338">6</text>
+      <text x="419" y="338">9</text>
+      <text x="500" y="338">12</text>
+      <text x="581" y="338">15</text>
+    </g>
+    <text x="451" y="359" font-size="15">MAE, шт.</text>
+  </g>
+</svg>
