@@ -1,1 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 220"><title>Ниже порог — больше тревог</title><rect width="100%" height="100%" rx="14" fill="#f3f6fa"/><g font-family="Arial, sans-serif" fill="#111827"><text x="35" y="52" font-size="29" font-weight="bold">Ниже порог — больше тревог</text><rect x="28" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="43" y="138" font-size="18">Порог 5 · 1 тревога</text><rect x="348" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="363" y="138" font-size="18">Порог 3 · 3 тревоги</text><rect x="668" y="91" width="300" height="76" rx="9" fill="#dceafe" stroke="#64748b"/><text x="683" y="138" font-size="18">Порог 0 · 5 тревог</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 244">
+  <title>Ниже порог, шире очередь</title>
+  <rect width="640" height="244" rx="14" fill="#f3f6fa"/>
+  <g font-family="Arial, sans-serif" fill="#111827">
+    <text x="24" y="42" font-size="25" font-weight="bold">Ниже порог, шире очередь</text>
+    <rect x="22" y="71" width="596" height="40" rx="7" fill="#e2e8f0"/>
+    <path d="M22 149H618 M22 188H618" stroke="#cbd5e1"/>
+    <g font-size="21">
+      <text x="35" y="98">Порог</text><text x="213" y="98">Баллы тревог</text><text x="524" y="98">Число</text>
+      <text x="35" y="135">5</text><text x="213" y="135">6</text><text x="545" y="135">1</text>
+      <text x="35" y="174">3</text><text x="213" y="174">6, 4, 3</text><text x="545" y="174">3</text>
+      <text x="35" y="213">0</text><text x="213" y="213">6, 4, 3, 2, 0</text><text x="545" y="213">5</text>
+    </g>
+  </g>
+</svg>

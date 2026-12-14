@@ -1,1 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 220"><title>Условная цена ошибок на выборе</title><rect width="100%" height="100%" rx="14" fill="#f3f6fa"/><g font-family="Arial, sans-serif" fill="#111827"><text x="35" y="52" font-size="29" font-weight="bold">Условная цена ошибок на выборе</text><rect x="28" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="43" y="138" font-size="18">Порог 5 · потери 10</text><rect x="348" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="363" y="138" font-size="18">Порог 3 · потери 6</text><rect x="668" y="91" width="300" height="76" rx="9" fill="#dceafe" stroke="#64748b"/><text x="683" y="138" font-size="18">Порог 0 · потери 2</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 269">
+  <title>Сравнение на отрезке выбора</title>
+  <rect width="640" height="269" rx="14" fill="#f3f6fa"/>
+  <g font-family="Arial, sans-serif" fill="#111827">
+    <text x="24" y="42" font-size="25" font-weight="bold">Сравнение на отрезке выбора</text>
+    <rect x="22" y="74" width="596" height="42" rx="8" fill="#e2e8f0"/>
+    <path d="M23 151H617 M23 185H617 M23 219H617" stroke="#cbd5e1"/>
+    <g font-size="20" text-anchor="middle">
+      <text x="108" y="101">Порог</text><text x="281" y="101">FP</text><text x="385" y="101">FN</text><text x="526" y="101">Цена</text>
+      <text x="108" y="139">5</text><text x="281" y="139">0</text><text x="385" y="139">2</text><text x="526" y="139">10</text>
+      <text x="108" y="174">3</text><text x="281" y="174">1</text><text x="385" y="174">1</text><text x="526" y="174">6</text>
+      <text x="108" y="207">0</text><text x="281" y="207">2</text><text x="385" y="207">0</text><text x="526" y="207" fill="#065f46">2</text>
+      <text x="108" y="242">Без тревог</text><text x="281" y="242">0</text><text x="385" y="242">3</text><text x="526" y="242">15</text>
+    </g>
+  </g>
+</svg>
