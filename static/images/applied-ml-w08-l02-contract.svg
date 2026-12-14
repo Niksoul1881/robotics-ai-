@@ -1,1 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 220"><title>Прогноз до факта</title><rect width="100%" height="100%" rx="14" fill="#f3f6fa"/><g font-family="Arial, sans-serif" fill="#111827"><text x="35" y="52" font-size="29" font-weight="bold">Прогноз до факта</text><rect x="28" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="43" y="138" font-size="18">На назначении · p</text><rect x="348" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="363" y="138" font-size="18">После вручения · метка</text><rect x="668" y="91" width="300" height="76" rx="9" fill="#dceafe" stroke="#64748b"/><text x="683" y="138" font-size="18">Тест · 12 известных фактов</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 278">
+  <title>Три последовательных окна</title>
+  <rect width="640" height="278" rx="16" fill="#eef4fa"/>
+  <g font-family="Arial, sans-serif">
+    <text x="30" y="47" font-size="29" font-weight="700" fill="#172b42">Три последовательных окна</text>
+    <line x1="82" y1="110" x2="550" y2="110" stroke="#758da8" stroke-width="2"/>
+    <circle cx="82" cy="110" r="6" fill="#145ab2"/>
+    <text x="33" y="92" font-size="21" font-weight="700" fill="#145ab2">День 12</text>
+    <text x="17" y="154" font-size="20" font-weight="400" fill="#172b42">Заморозить</text>
+    <text x="32" y="184" font-size="20" font-weight="400" fill="#172b42">30 фактов</text>
+    <circle cx="316" cy="110" r="6" fill="#145ab2"/>
+    <text x="267" y="92" font-size="21" font-weight="700" fill="#145ab2">День 25</text>
+    <text x="251" y="154" font-size="20" font-weight="400" fill="#172b42">Первый тест</text>
+    <text x="266" y="184" font-size="20" font-weight="400" fill="#172b42">12 из 13</text>
+    <circle cx="550" cy="110" r="6" fill="#145ab2"/>
+    <text x="501" y="92" font-size="21" font-weight="700" fill="#145ab2">День 45</text>
+    <text x="485" y="154" font-size="20" font-weight="400" fill="#172b42">Поздний тест</text>
+    <text x="500" y="184" font-size="20" font-weight="400" fill="#172b42">12 из 12</text>
+    <text x="31" y="237" font-size="22" font-weight="400" fill="#172b42">Прогноз на дне 23 входит в нагрузку дня 25.</text>
+    <text x="31" y="263" font-size="22" font-weight="400" fill="#172b42">Его метка становится доступна на дне 31.</text>
+  </g>
+</svg>

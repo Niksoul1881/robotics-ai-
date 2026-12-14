@@ -1,1 +1,41 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 395"><title>Диаграмма калибровки</title><rect width="100%" height="100%" rx="14" fill="#f3f6fa"/><g font-family="Arial, sans-serif" fill="#111827"><text x="35" y="29" font-size="23" font-weight="bold">Диаграмма калибровки</text><path d="M75 328H355M75 328V48" fill="none" stroke="#1f2937"/><path d="M75 328L355 48" stroke="#64748b" stroke-dasharray="7 5"/><g fill="#215db5"><circle cx="131" cy="258" r="6"/><circle cx="271" cy="188" r="6"/><circle cx="327" cy="118" r="6"/></g><g font-size="15"><text x="144" y="255">0,20 → 0,25</text><text x="284" y="188">0,70 → 0,50</text><text x="340" y="118">0,90 → 0,75</text><text x="75" y="350">0</text><text x="347" y="350">1</text><text x="56" y="54">1</text><text x="125" y="378">Средняя вероятность</text><text x="20" y="265" transform="rotate(-90 20 265)">Наблюдаемая доля</text></g></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 435">
+  <title>Прогноз и частота на первом тесте</title>
+  <rect width="640" height="435" rx="16" fill="#eef4fa"/>
+  <g font-family="Arial, sans-serif">
+    <text x="30" y="47" font-size="29" font-weight="700" fill="#172b42">Прогноз и частота на первом тесте</text>
+    <line x1="100" y1="332" x2="532" y2="332" stroke="#c9d8e8" stroke-width="1"/>
+    <text x="47" y="338" font-size="18" font-weight="400" fill="#172b42">0</text>
+    <text x="90" y="356" font-size="18" font-weight="400" fill="#172b42">0</text>
+    <line x1="100" y1="276.25" x2="532" y2="276.25" stroke="#c9d8e8" stroke-width="1"/>
+    <text x="47" y="282.25" font-size="18" font-weight="400" fill="#172b42">0,25</text>
+    <text x="198" y="356" font-size="18" font-weight="400" fill="#172b42">0,25</text>
+    <line x1="100" y1="220.5" x2="532" y2="220.5" stroke="#c9d8e8" stroke-width="1"/>
+    <text x="47" y="226.5" font-size="18" font-weight="400" fill="#172b42">0,5</text>
+    <text x="306" y="356" font-size="18" font-weight="400" fill="#172b42">0,5</text>
+    <line x1="100" y1="164.75" x2="532" y2="164.75" stroke="#c9d8e8" stroke-width="1"/>
+    <text x="47" y="170.75" font-size="18" font-weight="400" fill="#172b42">0,75</text>
+    <text x="414" y="356" font-size="18" font-weight="400" fill="#172b42">0,75</text>
+    <line x1="100" y1="109" x2="532" y2="109" stroke="#c9d8e8" stroke-width="1"/>
+    <text x="47" y="115" font-size="18" font-weight="400" fill="#172b42">1</text>
+    <text x="522" y="356" font-size="18" font-weight="400" fill="#172b42">1</text>
+    <line x1="100" y1="332" x2="532" y2="109" stroke="#77889b" stroke-width="2" stroke-dasharray="8 5"/>
+    <line x1="100" y1="109" x2="100" y2="332" stroke="#758da8" stroke-width="2"/>
+    <line x1="100" y1="332" x2="532" y2="332" stroke="#758da8" stroke-width="2"/>
+    <text x="30" y="81" font-size="21" font-weight="400" fill="#172b42">Доля опозданий</text>
+    <text x="371" y="385" font-size="21" font-weight="400" fill="#172b42">Средний прогноз</text>
+    <line x1="186.4" y1="276.25" x2="186.4" y2="276.25" stroke="#176950" stroke-width="2"/>
+    <circle cx="186.4" cy="276.25" r="8" fill="#145ab2"/>
+    <circle cx="186.4" cy="276.25" r="5" fill="#176950"/>
+    <line x1="316" y1="220.5" x2="402.4" y2="220.5" stroke="#176950" stroke-width="2"/>
+    <circle cx="402.4" cy="220.5" r="8" fill="#145ab2"/>
+    <circle cx="316" cy="220.5" r="5" fill="#176950"/>
+    <line x1="445.6" y1="164.75" x2="488.8" y2="164.75" stroke="#176950" stroke-width="2"/>
+    <circle cx="488.8" cy="164.75" r="8" fill="#145ab2"/>
+    <circle cx="445.6" cy="164.75" r="5" fill="#176950"/>
+    <circle cx="39" cy="406" r="7" fill="#145ab2"/>
+    <text x="54" y="412" font-size="20" font-weight="400" fill="#172b42">Исходный</text>
+    <circle cx="212" cy="406" r="5" fill="#176950"/>
+    <text x="227" y="412" font-size="20" font-weight="400" fill="#172b42">С поправкой</text>
+    <text x="398" y="412" font-size="19" font-weight="400" fill="#172b42">По 4 заказа на точку</text>
+  </g>
+</svg>

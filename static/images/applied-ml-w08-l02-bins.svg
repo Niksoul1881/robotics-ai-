@@ -1,1 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 220"><title>Границы заданы заранее</title><rect width="100%" height="100%" rx="14" fill="#f3f6fa"/><g font-family="Arial, sans-serif" fill="#111827"><text x="35" y="52" font-size="29" font-weight="bold">Границы заданы заранее</text><rect x="28" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="43" y="138" font-size="18">Низкий · p &lt; 0,4</text><rect x="348" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="363" y="138" font-size="18">Средний · от 0,4 до 0,8</text><rect x="668" y="91" width="300" height="76" rx="9" fill="#dceafe" stroke="#64748b"/><text x="683" y="138" font-size="18">Высокий · p ≥ 0,8</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 200">
+  <title>Интервалы исходного риска</title>
+  <rect width="640" height="200" rx="16" fill="#eef4fa"/>
+  <g font-family="Arial, sans-serif">
+    <text x="30" y="47" font-size="29" font-weight="700" fill="#172b42">Интервалы исходного риска</text>
+    <rect x="32" y="82" width="230" height="36" rx="9" fill="#dbeaf8"/>
+    <rect x="262" y="82" width="230" height="36" rx="9" fill="#b7d5f3"/>
+    <rect x="492" y="82" width="116" height="36" rx="9" fill="#77aee6"/>
+    <text x="59" y="108" font-size="21" font-weight="400" fill="#172b42">Низкая</text>
+    <text x="329" y="108" font-size="21" font-weight="400" fill="#172b42">Средняя</text>
+    <text x="500" y="108" font-size="21" font-weight="400" fill="#172b42">Высокая</text>
+    <text x="32" y="152" font-size="20" font-weight="400" fill="#172b42">0</text>
+    <text x="241" y="152" font-size="20" font-weight="400" fill="#172b42">0,40</text>
+    <text x="470" y="152" font-size="20" font-weight="400" fill="#172b42">0,80</text>
+    <text x="597" y="152" font-size="20" font-weight="400" fill="#172b42">1</text>
+    <text x="32" y="182" font-size="22" font-weight="400" fill="#172b42">На общей границе выбираем интервал справа.</text>
+  </g>
+</svg>
