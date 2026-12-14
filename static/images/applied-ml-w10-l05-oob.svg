@@ -1,1 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 220"><title>Голос зависит от членства</title><rect width="100%" height="100%" rx="14" fill="#f3f6fa"/><g font-family="Arial, sans-serif" fill="#111827"><text x="35" y="52" font-size="29" font-weight="bold">Голос зависит от членства</text><rect x="28" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="43" y="138" font-size="18">Строка попала · исключаем</text><rect x="348" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="363" y="138" font-size="18">Строки не было · голос</text><rect x="668" y="91" width="300" height="76" rx="9" fill="#dceafe" stroke="#64748b"/><text x="683" y="138" font-size="18">Покрытие · есть хотя бы один</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 277">
+  <title>Покрытие OOB и ошибки</title>
+  <rect width="640" height="277" rx="16" fill="#eef4fa"/>
+  <g font-family="Arial, sans-serif">
+    <text x="30" y="47" font-size="29" font-weight="700" fill="#172b42">Покрытие OOB и ошибки</text>
+    <rect x="31" y="73" width="578" height="155" rx="7" fill="#fff"/>
+    <text x="47" y="108" font-size="20" font-weight="400" fill="#172b42">Минимум</text>
+    <text x="183" y="108" font-size="20" font-weight="400" fill="#172b42">Покрытие</text>
+    <text x="354" y="108" font-size="20" font-weight="400" fill="#172b42">Ошибки: бэггинг / лес</text>
+    <line x1="48" y1="125" x2="595" y2="125" stroke="#c9d8e8" stroke-width="1"/>
+    <text x="48" y="152" font-size="22" font-weight="400" fill="#172b42">1 голос</text>
+    <text x="183" y="152" font-size="22" font-weight="400" fill="#145ab2">10 из 10</text>
+    <text x="354" y="152" font-size="22" font-weight="400" fill="#a24224">1 / 10     2 / 10</text>
+    <line x1="48" y1="168" x2="595" y2="168" stroke="#c9d8e8" stroke-width="1"/>
+    <text x="48" y="195" font-size="22" font-weight="400" fill="#172b42">3 голоса</text>
+    <text x="183" y="195" font-size="22" font-weight="400" fill="#145ab2">5 из 10</text>
+    <text x="354" y="195" font-size="22" font-weight="400" fill="#a24224">1 / 5       2 / 5</text>
+    <text x="31" y="255" font-size="22" font-weight="400" fill="#172b42">Меняется знаменатель, а не деревья.</text>
+  </g>
+</svg>

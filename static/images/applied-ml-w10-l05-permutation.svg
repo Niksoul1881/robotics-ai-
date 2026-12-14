@@ -1,1 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 220"><title>Перестановки дают разброс</title><rect width="100%" height="100%" rx="14" fill="#f3f6fa"/><g font-family="Arial, sans-serif" fill="#111827"><text x="35" y="52" font-size="29" font-weight="bold">Перестановки дают разброс</text><rect x="28" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="43" y="138" font-size="18">Километры · 0, 2, 2</text><rect x="348" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="363" y="138" font-size="18">Пик · 0, 0, 0</text><rect x="668" y="91" width="300" height="76" rx="9" fill="#dceafe" stroke="#64748b"/><text x="683" y="138" font-size="18">Считаем добавочные ошибки</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 284">
+  <title>Изменили прогнозы или ошибки?</title>
+  <rect width="640" height="284" rx="16" fill="#eef4fa"/>
+  <g font-family="Arial, sans-serif">
+    <text x="30" y="47" font-size="29" font-weight="700" fill="#172b42">Изменили прогнозы или ошибки?</text>
+    <rect x="31" y="74" width="578" height="177" rx="7" fill="#fff"/>
+    <text x="48" y="108" font-size="20" font-weight="400" fill="#172b42">Признак</text>
+    <text x="247" y="108" font-size="20" font-weight="400" fill="#172b42">Добавили ошибок</text>
+    <text x="444" y="108" font-size="20" font-weight="400" fill="#172b42">Сменили класс</text>
+    <line x1="48" y1="125" x2="595" y2="125" stroke="#c9d8e8" stroke-width="1"/>
+    <text x="48" y="152" font-size="22" font-weight="400" fill="#172b42">Км</text>
+    <text x="247" y="152" font-size="22" font-weight="400" fill="#a24224">0, 2, 2</text>
+    <text x="444" y="152" font-size="22" font-weight="400" fill="#145ab2">2, 2, 2</text>
+    <line x1="48" y1="169" x2="595" y2="169" stroke="#c9d8e8" stroke-width="1"/>
+    <text x="48" y="196" font-size="22" font-weight="400" fill="#172b42">Пик</text>
+    <text x="247" y="196" font-size="22" font-weight="400" fill="#a24224">0, 0, 0</text>
+    <text x="444" y="196" font-size="22" font-weight="400" fill="#145ab2">0, 0, 0</text>
+    <text x="31" y="271" font-size="20" font-weight="400" fill="#172b42">Ноль новых ошибок может скрывать обмен тревог.</text>
+  </g>
+</svg>
