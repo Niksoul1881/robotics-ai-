@@ -1,1 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 220"><title>Не подгоняемся под тест</title><rect width="100%" height="100%" rx="14" fill="#f3f6fa"/><g font-family="Arial, sans-serif" fill="#111827"><text x="35" y="52" font-size="29" font-weight="bold">Не подгоняемся под тест</text><rect x="28" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="43" y="138" font-size="18">Обучение · остатки</text><rect x="348" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="363" y="138" font-size="18">Разработка · число шагов</text><rect x="668" y="91" width="300" height="76" rx="9" fill="#dceafe" stroke="#64748b"/><text x="683" y="138" font-size="18">Будущий тест · проверка</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 269">
+  <title>Как выбрать число шагов</title>
+  <rect width="640" height="269" rx="16" fill="#eef4fa"/>
+  <g font-family="Arial, sans-serif">
+    <text x="30" y="47" font-size="29" font-weight="700" fill="#172b42">Как выбрать число шагов</text>
+    <rect x="31" y="74" width="578" height="149" rx="7" fill="#fff"/>
+    <text x="48" y="110" font-size="23" font-weight="700" fill="#145ab2">Обучение · строим поправки</text>
+    <text x="48" y="152" font-size="23" font-weight="400" fill="#172b42">Разработка · выбираем число шагов</text>
+    <text x="48" y="194" font-size="23" font-weight="700" fill="#176950">Тест · проверяем выбранный прогноз</text>
+    <text x="31" y="251" font-size="20" font-weight="400" fill="#172b42">Скорость и глубину также фиксируем до теста.</text>
+  </g>
+</svg>
