@@ -1,1 +1,28 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 220"><title>Фиксируем глубину до теста</title><rect width="100%" height="100%" rx="14" fill="#f3f6fa"/><g font-family="Arial, sans-serif" fill="#111827"><text x="35" y="52" font-size="29" font-weight="bold">Фиксируем глубину до теста</text><rect x="28" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="43" y="138" font-size="18">Глубина 1 · 0 ошибок</text><rect x="348" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="363" y="138" font-size="18">Глубина 2 · 0 ошибок</text><rect x="668" y="91" width="300" height="76" rx="9" fill="#dceafe" stroke="#64748b"/><text x="683" y="138" font-size="18">Выбрана 1 · проще</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 326">
+  <title>Ошибки при выборе глубины</title>
+  <rect width="640" height="326" rx="16" fill="#eef4fa"/>
+  <g font-family="Arial, sans-serif">
+    <text x="30" y="47" font-size="29" font-weight="700" fill="#172b42">Ошибки при выборе глубины</text>
+    <rect x="31" y="76" width="577" height="196" rx="7" fill="#fff"/>
+    <text x="51" y="106" font-size="20" font-weight="400" fill="#172b42">Глубина</text>
+    <text x="245" y="106" font-size="20" font-weight="400" fill="#172b42">Обучение</text>
+    <text x="449" y="106" font-size="20" font-weight="400" fill="#172b42">Выбор</text>
+    <line x1="48" y1="118" x2="595" y2="118" stroke="#c9d8e8" stroke-width="1"/>
+    <text x="51" y="143" font-size="21" font-weight="400" fill="#172b42">0</text>
+    <text x="245" y="143" font-size="21" font-weight="400" fill="#172b42">3/6</text>
+    <text x="449" y="143" font-size="21" font-weight="400" fill="#172b42">1/4</text>
+    <line x1="48" y1="152" x2="595" y2="152" stroke="#c9d8e8" stroke-width="1"/>
+    <text x="51" y="177" font-size="21" font-weight="700" fill="#176950">1 · выбрана</text>
+    <text x="245" y="177" font-size="21" font-weight="400" fill="#172b42">1/6</text>
+    <text x="449" y="177" font-size="21" font-weight="400" fill="#176950">0/4</text>
+    <line x1="48" y1="186" x2="595" y2="186" stroke="#c9d8e8" stroke-width="1"/>
+    <text x="51" y="211" font-size="21" font-weight="400" fill="#172b42">2</text>
+    <text x="245" y="211" font-size="21" font-weight="400" fill="#172b42">1/6</text>
+    <text x="449" y="211" font-size="21" font-weight="400" fill="#176950">0/4</text>
+    <line x1="48" y1="220" x2="595" y2="220" stroke="#c9d8e8" stroke-width="1"/>
+    <text x="51" y="245" font-size="21" font-weight="400" fill="#172b42">3</text>
+    <text x="245" y="245" font-size="21" font-weight="400" fill="#172b42">0/6</text>
+    <text x="449" y="245" font-size="21" font-weight="400" fill="#172b42">1/4</text>
+    <text x="31" y="306" font-size="22" font-weight="400" fill="#172b42">При равенстве на выборе берём меньшую глубину.</text>
+  </g>
+</svg>
