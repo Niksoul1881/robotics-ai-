@@ -1,1 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 220"><title>Средние совпали</title><rect width="100%" height="100%" rx="14" fill="#f3f6fa"/><g font-family="Arial, sans-serif" fill="#111827"><text x="35" y="52" font-size="29" font-weight="bold">Средние совпали</text><rect x="28" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="43" y="138" font-size="18">Период 1 · 40 / 8 = 5</text><rect x="348" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="363" y="138" font-size="18">Период 2 · 35 / 7 = 5</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 345">
+  <title>Продажи по дням при среднем 5</title>
+  <rect width="640" height="345" rx="14" fill="#f3f6fa"/>
+  <g font-family="Arial, sans-serif" fill="#111827">
+    <text x="24" y="42" font-size="25" font-weight="bold">Продажи по дням при среднем 5</text>
+    <text x="76" y="65" font-size="20" font-weight="bold">Дни 1–8</text>
+     <path d="M66 154H596" stroke="#64748b"/>
+     <path d="M66 122.5H596" stroke="#64748b" stroke-dasharray="6 5"/>
+     <g font-size="17" text-anchor="end">
+     <text x="60" y="84.4">12</text><text x="60" y="128.5">5</text><text x="60" y="160">0</text>
+     </g>
+     <polyline points="76,135.1 149,128.8 222,128.8 295,122.5 368,122.5 441,116.2 514,116.2 587,109.9" fill="none" stroke="#0369a1" stroke-width="3"/>
+     <g fill="#0369a1"><circle cx="76" cy="135.1" r="5"/><circle cx="149" cy="128.8" r="5"/><circle cx="222" cy="128.8" r="5"/><circle cx="295" cy="122.5" r="5"/><circle cx="368" cy="122.5" r="5"/><circle cx="441" cy="116.2" r="5"/><circle cx="514" cy="116.2" r="5"/><circle cx="587" cy="109.9" r="5"/></g>
+
+ <text x="76" y="200" font-size="20" font-weight="bold">Дни 9–16</text>
+     <path d="M66 295H596" stroke="#64748b"/>
+     <path d="M66 263.5H596" stroke="#64748b" stroke-dasharray="6 5"/>
+     <g font-size="17" text-anchor="end">
+     <text x="60" y="225.4">12</text><text x="60" y="269.5">5</text><text x="60" y="301">0</text>
+     </g>
+     <polyline points="76,295.0 149,219.4 222,288.7 295,244.6 368,282.4 441,219.4 514,295.0" fill="none" stroke="#0369a1" stroke-width="3"/>
+     <g fill="#0369a1"><circle cx="76" cy="295.0" r="5"/><circle cx="149" cy="219.4" r="5"/><circle cx="222" cy="288.7" r="5"/><circle cx="295" cy="244.6" r="5"/><circle cx="368" cy="282.4" r="5"/><circle cx="441" cy="219.4" r="5"/><circle cx="514" cy="295.0" r="5"/></g>
+     <text x="590" y="236" text-anchor="end" font-size="17" fill="#92400e">день 16 открыт</text><path d="M587 244v42" stroke="#b45309" stroke-dasharray="4 4"/>
+     <text x="24" y="326" font-size="19">Пунктир: среднее 5. По оси Y — проданные штуки.</text>
+  </g>
+</svg>

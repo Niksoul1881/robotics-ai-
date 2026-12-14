@@ -1,1 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 220"><title>Распределение по общим интервалам</title><rect width="100%" height="100%" rx="14" fill="#f3f6fa"/><g font-family="Arial, sans-serif" fill="#111827"><text x="35" y="52" font-size="29" font-weight="bold">Распределение по общим интервалам</text><text x="35" y="81" font-size="16">Синий — первый период. Зелёный — второй.</text><text x="38" y="116" font-size="20">0–2 · 0 и 4</text><rect x="38" y="132" width="0" height="15" fill="#215db5"/><rect x="38" y="156" width="108" height="15" fill="#137758"/><text x="358" y="116" font-size="20">3–7 · 8 и 0</text><rect x="358" y="132" width="216" height="15" fill="#215db5"/><rect x="358" y="156" width="0" height="15" fill="#137758"/><text x="678" y="116" font-size="20">8+ · 0 и 3</text><rect x="678" y="132" width="0" height="15" fill="#215db5"/><rect x="678" y="156" width="81" height="15" fill="#137758"/></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 318">
+  <title>Одинаковые границы · разные частоты</title>
+  <rect width="640" height="318" rx="14" fill="#f3f6fa"/>
+  <g font-family="Arial, sans-serif" fill="#111827">
+    <text x="24" y="42" font-size="25" font-weight="bold">Одинаковые границы · разные частоты</text>
+    <rect x="24" y="61" width="19" height="19" rx="3" fill="#475569"/><text x="53" y="77" font-size="19">Дни 1–8</text>
+    <rect x="166" y="61" width="19" height="19" rx="3" fill="#0369a1"/><text x="195" y="77" font-size="19">Дни 9–16</text>
+    <path d="M72 249H606 M72 175H606 M72 101H606" stroke="#cbd5e1"/>
+    <g font-size="19" text-anchor="end"><text x="60" y="256">0</text><text x="60" y="182">4</text><text x="60" y="108">8</text></g>
+    <rect x="294" y="101" width="38" height="148" fill="#475569"/>
+    <rect x="169" y="175" width="38" height="74" fill="#0369a1"/>
+    <rect x="501" y="193.5" width="38" height="55.5" fill="#0369a1"/>
+    <g font-size="21" text-anchor="middle"><text x="165" y="282">0–2</text><text x="331" y="282">3–7</text><text x="497" y="282">8+</text></g>
+    <text x="604" y="282" font-size="18" text-anchor="end">штук</text>
+    <text x="24" y="307" font-size="17">Высота столбца — число закрытых дней.</text>
+  </g>
+</svg>

@@ -1,1 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 220"><title>Медианы различаются</title><rect width="100%" height="100%" rx="14" fill="#f3f6fa"/><g font-family="Arial, sans-serif" fill="#111827"><text x="35" y="52" font-size="29" font-weight="bold">Медианы различаются</text><rect x="28" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="43" y="138" font-size="18">Период 1 · (5 + 5) / 2</text><rect x="348" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="363" y="138" font-size="18">Период 2 · 2</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 232">
+  <title>Значения по возрастанию</title>
+  <rect width="640" height="232" rx="14" fill="#f3f6fa"/>
+  <g font-family="Arial, sans-serif" fill="#111827">
+    <text x="24" y="42" font-size="25" font-weight="bold">Значения по возрастанию</text>
+    <rect x="315" y="78" width="104" height="45" rx="8" fill="#dcfce7"/>
+    <rect x="315" y="137" width="47" height="45" rx="8" fill="#dcfce7"/>
+    <g font-size="21" text-anchor="middle">
+      <text x="105" y="106">Дни 1–8</text><text x="177" y="106">3</text><text x="230" y="106">4</text>
+      <text x="284" y="106">4</text><text x="338" y="106">5</text><text x="392" y="106">5</text><text x="446" y="106">6</text><text x="500" y="106">6</text><text x="554" y="106">7</text>
+      <text x="105" y="165">Дни 9–16</text><text x="177" y="165">0</text><text x="230" y="165">0</text>
+      <text x="284" y="165">1</text><text x="338" y="165">2</text><text x="392" y="165">8</text><text x="446" y="165">12</text><text x="500" y="165">12</text>
+    </g>
+    <text x="24" y="210" font-size="20">Выделены числа, по которым считаем медиану.</text>
+  </g>
+</svg>

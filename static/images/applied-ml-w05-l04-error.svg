@@ -1,1 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 220"><title>Один прогноз, две ошибки</title><rect width="100%" height="100%" rx="14" fill="#f3f6fa"/><g font-family="Arial, sans-serif" fill="#111827"><text x="35" y="52" font-size="29" font-weight="bold">Один прогноз, две ошибки</text><rect x="28" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="43" y="138" font-size="18">Прогноз · 5</text><rect x="348" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="363" y="138" font-size="18">Факт 0 · ошибка 5</text><rect x="668" y="91" width="300" height="76" rx="9" fill="#dceafe" stroke="#64748b"/><text x="683" y="138" font-size="18">Факт 12 · ошибка 7</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 230">
+  <title>Ошибка на одинаковых семи фактах</title>
+  <rect width="640" height="230" rx="14" fill="#f3f6fa"/>
+  <g font-family="Arial, sans-serif" fill="#111827">
+    <text x="24" y="42" font-size="25" font-weight="bold">Ошибка на одинаковых семи фактах</text>
+    <path d="M214 66v107 M344 66v107 M474 66v107 M604 66v107" stroke="#cbd5e1"/>
+    <g font-size="20"><text x="24" y="106">Старая медиана 5</text><text x="24" y="151">Новая медиана 2</text>
+    <rect x="214" y="83" width="306.43" height="30" rx="4" fill="#047857"/>
+    <rect x="214" y="129" width="334.29" height="30" rx="4" fill="#0369a1"/>
+    <text x="529" y="106">4,71</text><text x="556" y="152">5,14</text>
+    <text x="214" y="202" text-anchor="middle">0</text><text x="344" y="202" text-anchor="middle">2</text>
+    <text x="474" y="202" text-anchor="middle">4</text><text x="604" y="202" text-anchor="middle">6</text></g>
+  </g>
+</svg>
