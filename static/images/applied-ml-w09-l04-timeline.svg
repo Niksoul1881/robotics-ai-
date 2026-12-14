@@ -1,1 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 220"><title>События одного заказа</title><rect width="100%" height="100%" rx="14" fill="#f3f6fa"/><g font-family="Arial, sans-serif" fill="#111827"><text x="35" y="52" font-size="29" font-weight="bold">События одного заказа</text><rect x="28" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="43" y="138" font-size="18">Назначение · 0</text><rect x="348" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="363" y="138" font-size="18">Прогноз · только план</text><rect x="668" y="91" width="300" height="76" rx="9" fill="#dceafe" stroke="#64748b"/><text x="683" y="138" font-size="18">Вручение · появился факт</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 265">
+  <title>Три момента одного заказа</title>
+  <rect width="640" height="265" rx="16" fill="#eef4fa"/>
+  <g font-family="Arial, sans-serif">
+    <text x="30" y="47" font-size="29" font-weight="700" fill="#172b42">Три момента одного заказа</text>
+    <line x1="106" y1="122" x2="537" y2="122" stroke="#758da8" stroke-width="2"/>
+    <text x="42" y="99" font-size="21" font-weight="700" fill="#145ab2">Назначение</text>
+    <circle cx="106" cy="122" r="7" fill="#145ab2"/>
+    <text x="38" y="168" font-size="21" font-weight="400" fill="#172b42">Первый план</text>
+    <text x="32" y="205" font-size="19" font-weight="400" fill="#172b42">Прогноз выдан</text>
+    <text x="239" y="99" font-size="21" font-weight="700" fill="#a24224">+12 минут</text>
+    <circle cx="303" cy="122" r="7" fill="#a24224"/>
+    <text x="235" y="168" font-size="21" font-weight="400" fill="#172b42">Поздний план</text>
+    <text x="229" y="205" font-size="19" font-weight="400" fill="#172b42">Новая версия</text>
+    <text x="473" y="99" font-size="21" font-weight="700" fill="#176950">Вручение</text>
+    <circle cx="537" cy="122" r="7" fill="#176950"/>
+    <text x="469" y="168" font-size="21" font-weight="400" fill="#172b42">Факт</text>
+    <text x="463" y="205" font-size="19" font-weight="400" fill="#172b42">Метка известна</text>
+  </g>
+</svg>

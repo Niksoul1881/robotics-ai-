@@ -1,1 +1,23 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 220"><title>Что поменялось на тех же заказах</title><rect width="100%" height="100%" rx="14" fill="#f3f6fa"/><g font-family="Arial, sans-serif" fill="#111827"><text x="35" y="52" font-size="29" font-weight="bold">Что поменялось на тех же заказах</text><rect x="28" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="43" y="138" font-size="18">База · 2/4</text><rect x="348" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="363" y="138" font-size="18">Архив · 4/4 с утечкой</text><rect x="668" y="91" width="300" height="76" rx="9" fill="#dceafe" stroke="#64748b"/><text x="683" y="138" font-size="18">На выпуске · 2/4</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 322">
+  <title>Точность на четырёх тестовых</title>
+  <rect width="640" height="322" rx="16" fill="#eef4fa"/>
+  <g font-family="Arial, sans-serif">
+    <text x="30" y="47" font-size="29" font-weight="700" fill="#172b42">Точность на четырёх тестовых</text>
+    <rect x="31" y="75" width="578" height="206" rx="7" fill="#fff"/>
+    <text x="49" y="109" font-size="20" font-weight="400" fill="#172b42">Вариант</text>
+    <text x="503" y="109" font-size="20" font-weight="400" fill="#172b42">Верно</text>
+    <line x1="48" y1="124" x2="595" y2="124" stroke="#c9d8e8" stroke-width="1"/>
+    <text x="49" y="149" font-size="22" font-weight="400" fill="#172b42">База</text>
+    <text x="503" y="149" font-size="23" font-weight="700" fill="#172b42">2/4</text>
+    <line x1="48" y1="162" x2="595" y2="162" stroke="#c9d8e8" stroke-width="1"/>
+    <text x="49" y="187" font-size="22" font-weight="400" fill="#a24224">Архив с фактом</text>
+    <text x="503" y="187" font-size="23" font-weight="700" fill="#a24224">4/4</text>
+    <line x1="48" y1="200" x2="595" y2="200" stroke="#c9d8e8" stroke-width="1"/>
+    <text x="49" y="225" font-size="22" font-weight="400" fill="#a24224">Архив: только поздний план</text>
+    <text x="503" y="225" font-size="23" font-weight="700" fill="#a24224">4/4</text>
+    <line x1="48" y1="238" x2="595" y2="238" stroke="#c9d8e8" stroke-width="1"/>
+    <text x="49" y="263" font-size="22" font-weight="400" fill="#176950">Версия плана на выпуске</text>
+    <text x="503" y="263" font-size="23" font-weight="700" fill="#176950">2/4</text>
+    <text x="31" y="308" font-size="20" font-weight="400" fill="#172b42">Одинаковый тестовый период во всех строках.</text>
+  </g>
+</svg>
