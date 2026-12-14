@@ -1,1 +1,37 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 450 370"><title>Две точки PR на сценарий</title><rect width="100%" height="100%" rx="14" fill="#f3f6fa"/><g font-family="Arial, sans-serif" fill="#111827"><text x="35" y="29" font-size="23" font-weight="bold">Две точки PR на сценарий</text><path d="M75 310H375M75 310V50" stroke="#1f2937" fill="none"/><g fill="#215db5"><circle cx="225" cy="119" r="6"/><circle cx="315" cy="188" r="6"/></g><g fill="#137758"><rect x="219" y="251" width="12" height="12"/><rect x="309" y="284" width="12" height="12"/></g><g font-size="16"><text x="64" y="330">0</text><text x="216" y="330">0,5</text><text x="305" y="330">0,8</text><text x="372" y="330">1</text><text x="57" y="56">1</text><text x="207" y="355">Recall</text><text x="19" y="200" transform="rotate(-90 19 200)">Precision</text><text x="100" y="85" fill="#215db5">Круги · 10% поздних</text><text x="100" y="211" fill="#137758">Квадраты · 1% поздних</text></g></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 435">
+  <title>Рабочие точки precision–recall</title>
+  <rect width="640" height="435" rx="16" fill="#eef4fa"/>
+  <g font-family="Arial, sans-serif">
+    <text x="30" y="47" font-size="29" font-weight="700" fill="#172b42">Рабочие точки precision–recall</text>
+    <line x1="104" y1="335" x2="548" y2="335" stroke="#c9d8e8" stroke-width="1"/>
+    <text x="42" y="341" font-size="18" font-weight="400" fill="#172b42">0</text>
+    <line x1="104" y1="279" x2="548" y2="279" stroke="#c9d8e8" stroke-width="1"/>
+    <text x="42" y="285" font-size="18" font-weight="400" fill="#172b42">0,25</text>
+    <line x1="104" y1="223" x2="548" y2="223" stroke="#c9d8e8" stroke-width="1"/>
+    <text x="42" y="229" font-size="18" font-weight="400" fill="#172b42">0,5</text>
+    <line x1="104" y1="167" x2="548" y2="167" stroke="#c9d8e8" stroke-width="1"/>
+    <text x="42" y="173" font-size="18" font-weight="400" fill="#172b42">0,75</text>
+    <line x1="104" y1="111" x2="548" y2="111" stroke="#c9d8e8" stroke-width="1"/>
+    <text x="42" y="117" font-size="18" font-weight="400" fill="#172b42">1</text>
+    <text x="94" y="360" font-size="18" font-weight="400" fill="#172b42">0</text>
+    <text x="316" y="360" font-size="18" font-weight="400" fill="#172b42">0,5</text>
+    <text x="449.20000000000005" y="360" font-size="18" font-weight="400" fill="#172b42">0,8</text>
+    <text x="538" y="360" font-size="18" font-weight="400" fill="#172b42">1</text>
+    <line x1="104" y1="111" x2="104" y2="335" stroke="#758da8" stroke-width="2"/>
+    <line x1="104" y1="335" x2="548" y2="335" stroke="#758da8" stroke-width="2"/>
+    <text x="30" y="84" font-size="22" font-weight="400" fill="#172b42">Precision</text>
+    <text x="476" y="388" font-size="22" font-weight="400" fill="#172b42">Recall</text>
+    <circle cx="326" cy="170.2941176470588" r="7" fill="#145ab2"/>
+    <text x="308" y="157.2941176470588" font-size="20" font-weight="700" fill="#145ab2">73,5%</text>
+    <circle cx="459.20000000000005" cy="229.58823529411765" r="7" fill="#145ab2"/>
+    <text x="441.20000000000005" y="216.58823529411765" font-size="20" font-weight="700" fill="#145ab2">47,1%</text>
+    <circle cx="326" cy="289.8387096774194" r="7" fill="#a24224"/>
+    <text x="308" y="276.8387096774194" font-size="20" font-weight="700" fill="#a24224">20,2%</text>
+    <circle cx="459.20000000000005" cy="318.25233644859816" r="7" fill="#a24224"/>
+    <text x="441.20000000000005" y="305.25233644859816" font-size="20" font-weight="700" fill="#a24224">7,5%</text>
+    <circle cx="39" cy="406" r="7" fill="#145ab2"/>
+    <text x="56" y="413" font-size="21" font-weight="400" fill="#172b42">10% опозданий</text>
+    <circle cx="287" cy="406" r="7" fill="#a24224"/>
+    <text x="304" y="413" font-size="21" font-weight="400" fill="#172b42">1% опозданий</text>
+  </g>
+</svg>
