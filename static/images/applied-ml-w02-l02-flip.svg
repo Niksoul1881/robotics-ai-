@@ -1,1 +1,32 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 220"><title>Рейтинг меняется на новых днях</title><rect width="100%" height="100%" rx="14" fill="#f3f6fa"/><g font-family="Arial, sans-serif" fill="#111827"><text x="35" y="52" font-size="29" font-weight="bold">Рейтинг меняется на новых днях</text><rect x="30" y="91" width="299.3333333333333" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="43" y="138" font-size="21">Валидация: правило 4</text><rect x="343.3333333333333" y="91" width="299.3333333333333" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="356.3333333333333" y="138" font-size="21">Валидация: модель 2</text><rect x="656.6666666666666" y="91" width="299.3333333333333" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="669.6666666666666" y="138" font-size="21">Тест: правило 1, модель 3</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 325" role="img" aria-labelledby="title description">
+  <title id="title">Рейтинг меняется на финальном тесте</title>
+  <desc id="description">На валидации MAE копирования 4, поправки 2. На тесте MAE копирования 1, поправки 3.</desc>
+  <rect width="640" height="325" rx="14" fill="#f3f6fa"/>
+  <g font-family="Arial, sans-serif" fill="#111827">
+    <text x="29" y="39" font-size="24" font-weight="bold">Средняя абсолютная ошибка, шт.</text>
+    <g stroke="#c4ceda">
+      <path d="M225 63V264 M305 63V264 M385 63V264 M465 63V264 M545 63V264"/>
+    </g>
+    <text x="29" y="83" font-size="19" font-weight="bold">Валидация</text>
+    <text x="29" y="116" font-size="17">Копирование</text>
+    <text x="29" y="149" font-size="17">Поправка +2</text>
+    <rect x="225" y="98" width="320" height="23" fill="#245e98"/>
+    <rect x="225" y="131" width="160" height="23" fill="#9e4719"/>
+    <text x="557" y="116" font-size="17">4</text>
+    <text x="397" y="149" font-size="17">2</text>
+    <text x="29" y="190" font-size="19" font-weight="bold">Финальный тест</text>
+    <text x="29" y="223" font-size="17">Копирование</text>
+    <text x="29" y="256" font-size="17">Поправка +2</text>
+    <rect x="225" y="205" width="80" height="23" fill="#245e98"/>
+    <rect x="225" y="238" width="240" height="23" fill="#9e4719"/>
+    <text x="317" y="223" font-size="17">1</text>
+    <text x="477" y="256" font-size="17">3</text>
+    <g font-size="15" text-anchor="middle">
+      <text x="225" y="287">0</text>
+      <text x="305" y="287">1</text>
+      <text x="385" y="287">2</text>
+      <text x="465" y="287">3</text>
+      <text x="545" y="287">4</text>
+    </g>
+  </g>
+</svg>
