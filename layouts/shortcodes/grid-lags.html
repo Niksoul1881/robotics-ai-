@@ -1,0 +1,28 @@
+<section class="grid-lab" data-lags hidden>
+  <h3>Передвинь момент решения</h3>
+  <p>Начни с полуночи 26 февраля. До сдвига на час предскажи, какой факт станет доступен первым. Проверь также сдвиг на сутки и на неделю.</p>
+  <label>Сдвиг в часах <select>
+    <option value="0">0</option><option value="1">1</option>
+    <option value="24">24</option><option value="168">168</option>
+  </select></label>
+  <output style="display:block;margin:1rem 0" aria-live="polite"></output>
+  <button type="button">Сбросить</button>
+</section>
+<script>
+(() => {
+  const box = document.currentScript.previousElementSibling;
+  const select = box.querySelector('select');
+  const start = Date.UTC(2024,1,26);
+  const fmt = new Intl.DateTimeFormat('ru-RU',{timeZone:'UTC',day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit'});
+  function show() {
+    const delta = Number(select.value);
+    const date = lag => fmt.format(start+(delta-lag)*3600000);
+    const text = ['Решение '+date(0)+' UTC', ...[1,24,168].map(k=>'Лаг '+k+' ч ← '+date(k)+(k===delta?' · первый проверочный факт':'') )];
+    box.querySelector('output').replaceChildren(...text.map(t=>{const p=document.createElement('div');p.textContent=t;return p;}));
+  }
+  select.addEventListener('change',show);
+  box.querySelector('button').onclick=()=>{select.value='0';show();};
+  box.hidden=false;
+  show();
+})();
+</script>

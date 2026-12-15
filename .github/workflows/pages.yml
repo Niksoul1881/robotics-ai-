@@ -50,6 +50,7 @@ jobs:
           python -m pip install --only-binary=:all: -r practice/grid-index/requirements.txt
           python scripts/grid_index_bundle.py
           python scripts/grid_charts_bundle.py
+          python scripts/grid_lags_bundle.py
       - name: Сборка
         run: hugo --baseURL "https://niksoul1881.github.io/robotics-ai-/"
       - name: Ссылки под подпапку
