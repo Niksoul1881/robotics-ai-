@@ -1,1 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 220"><title>Где теряется смысл метрики</title><rect width="760" height="220" rx="14" fill="#eef5fb"/><g font-family="Arial,sans-serif" fill="#172944"><text x="30" y="46" font-size="25" font-weight="bold">Где теряется смысл метрики</text><rect x="30" y="65" width="700" height="35" rx="7" fill="#fff"/><text x="46" y="89" font-size="19">Ровный кадр: логит +0,973</text><rect x="30" y="109" width="700" height="35" rx="7" fill="#fff"/><text x="46" y="133" font-size="19">При нулевом пороге это ложная тревога</text><rect x="30" y="153" width="700" height="35" rx="7" fill="#cce2fb"/><text x="46" y="177" font-size="19">На проверке сеть не отклонила ни одного кадра</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 306" role="img">
+  <title>Почему одного порога недостаточно</title>
+  <rect x="0" y="0" width="640" height="306" fill="#f3f6fa" rx="14"/>
+  <g font-family="Arial, sans-serif" fill="#111827" font-size="21">
+    <text x="24" y="46" font-size="28" font-weight="700">Почему одного порога недостаточно</text>
+    <rect x="332" y="79" width="265" height="160" fill="#fef3c7" rx="4"/><path d="M332 78L332 245" fill="none" stroke="#92400e" stroke-width="2"/><text x="332" y="73" text-anchor="middle" font-size="17" fill="#92400e">Порог 1</text><text x="24" y="119" font-size="18">E · ровная</text><path d="M199 112L596 112" fill="none" stroke="#cbd5e1" stroke-width="2"/><circle cx="295.89183" cy="112" r="7" fill="#475569"/><text x="309.89183" y="119" font-size="17">0,972851</text>
+<text x="24" y="171" font-size="18">I · царапина</text><path d="M199 164L596 164" fill="none" stroke="#cbd5e1" stroke-width="2"/><circle cx="497.48525" cy="164" r="7" fill="#1d4ed8"/><text x="511.48525" y="171" font-size="17">1,124425</text>
+<text x="24" y="223" font-size="18">K · тень</text><path d="M199 216L596 216" fill="none" stroke="#cbd5e1" stroke-width="2"/><circle cx="537.89996" cy="216" r="7" fill="#9a3412"/><text x="551.89996" y="223" font-size="17">1,154812</text><text x="320" y="277" text-anchor="middle" font-size="19">У тени K логит выше, чем у царапины I</text>
+  </g>
+</svg>

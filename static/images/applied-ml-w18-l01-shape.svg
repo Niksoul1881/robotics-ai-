@@ -1,1 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 220"><title>Путь одного кадра</title><rect width="760" height="220" rx="14" fill="#eef5fb"/><g font-family="Arial,sans-serif" fill="#172944"><text x="30" y="46" font-size="25" font-weight="bold">Путь одного кадра</text><rect x="30" y="65" width="700" height="35" rx="7" fill="#fff"/><text x="46" y="89" font-size="19">4×4 → 16 чисел</text><rect x="30" y="109" width="700" height="35" rx="7" fill="#fff"/><text x="46" y="133" font-size="19">Linear(16, 8) → ReLU → 8 чисел</text><rect x="30" y="153" width="700" height="35" rx="7" fill="#cce2fb"/><text x="46" y="177" font-size="19">Linear(8, 1) → один логит</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 262" role="img">
+  <title>Формы тензоров в сети</title>
+  <rect x="0" y="0" width="640" height="262" fill="#f3f6fa" rx="14"/>
+  <g font-family="Arial, sans-serif" fill="#111827" font-size="21">
+    <text x="24" y="46" font-size="28" font-weight="700">Формы тензоров в сети</text>
+    <rect x="24" y="103" width="139" height="92" fill="#dbeafe" rx="7" stroke="#64748b"/><text x="93" y="132" text-anchor="middle" font-size="18" font-weight="700">Кадры</text><text x="93" y="170" text-anchor="middle" >(5, 4, 4)</text>
+<rect x="174" y="103" width="139" height="92" fill="#dbeafe" rx="7" stroke="#64748b"/><text x="243" y="132" text-anchor="middle" font-size="18" font-weight="700">Flatten</text><text x="243" y="170" text-anchor="middle" >(5, 16)</text>
+<rect x="324" y="103" width="139" height="92" fill="#dbeafe" rx="7" stroke="#64748b"/><text x="393" y="132" text-anchor="middle" font-size="18" font-weight="700">Linear + ReLU</text><text x="393" y="170" text-anchor="middle" >(5, 8)</text>
+<rect x="474" y="103" width="139" height="92" fill="#dcfce7" rx="7" stroke="#64748b"/><text x="543" y="132" text-anchor="middle" font-size="18" font-weight="700">Linear</text><text x="543" y="170" text-anchor="middle" >(5, 1)</text><text x="320" y="237" text-anchor="middle" font-size="18">В конце squeeze(−1) даёт форму (5,)</text>
+  </g>
+</svg>

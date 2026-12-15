@@ -1,1 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 220"><title>Два набора поверхностей</title><rect width="760" height="220" rx="14" fill="#eef5fb"/><g font-family="Arial,sans-serif" fill="#172944"><text x="30" y="46" font-size="25" font-weight="bold">Два набора поверхностей</text><rect x="30" y="65" width="700" height="35" rx="7" fill="#fff"/><text x="46" y="89" font-size="19">Train: 4 кадра, фон 6/8</text><rect x="30" y="109" width="700" height="35" rx="7" fill="#fff"/><text x="46" y="133" font-size="19">Проверка: 5 кадров, фон 5/8</text><rect x="30" y="153" width="700" height="35" rx="7" fill="#cce2fb"/><text x="46" y="177" font-size="19">Горизонтальный дефект только в проверке</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 283" role="img">
+  <title>Какие поверхности отложены</title>
+  <rect x="0" y="0" width="640" height="283" fill="#f3f6fa" rx="14"/>
+  <g font-family="Arial, sans-serif" fill="#111827" font-size="21">
+    <text x="24" y="46" font-size="28" font-weight="700">Какие поверхности отложены</text>
+    <rect x="24" y="77" width="190" height="166" fill="#dbeafe" rx="7" stroke="#64748b"/><text x="119" y="109" text-anchor="middle" font-weight="700">Train</text><text x="119" y="146" text-anchor="middle" >A–D · 4 кадра</text><text x="119" y="181" text-anchor="middle" font-size="17">Градиент</text><text x="119" y="216" text-anchor="middle" font-size="17">Фон 6/8</text>
+<rect x="222" y="77" width="190" height="166" fill="#dcfce7" rx="7" stroke="#64748b"/><text x="317" y="109" text-anchor="middle" font-weight="700">Проверка</text><text x="317" y="146" text-anchor="middle" >E–I · 5 кадров</text><text x="317" y="181" text-anchor="middle" font-size="17">Сравнение правил</text><text x="317" y="216" text-anchor="middle" font-size="17">Фон 5/8</text>
+<rect x="420" y="77" width="190" height="166" fill="#fef3c7" rx="7" stroke="#64748b"/><text x="515" y="109" text-anchor="middle" font-weight="700">Контроль</text><text x="515" y="146" text-anchor="middle" >J–L · 3 кадра</text><text x="515" y="181" text-anchor="middle" font-size="17">Проверка порога</text><text x="515" y="216" text-anchor="middle" font-size="17">Фон и тень</text>
+  </g>
+</svg>
