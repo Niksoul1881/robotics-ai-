@@ -1,1 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 220"><title>Оцениваем уже обновлённый вес</title><rect width="760" height="220" rx="14" fill="#eef5fb"/><g font-family="Arial,sans-serif" fill="#172944"><text x="30" y="46" font-size="25" font-weight="bold">Оцениваем уже обновлённый вес</text><rect x="30" y="65" width="700" height="35" rx="7" fill="#fff"/><text x="46" y="89" font-size="19">Один и тот же w для train и validation</text><rect x="30" y="109" width="700" height="35" rx="7" fill="#fff"/><text x="46" y="133" font-size="19">no_grad: считаем loss и правильные решения</text><rect x="30" y="153" width="700" height="35" rx="7" fill="#cce2fb"/><text x="46" y="177" font-size="19">Без backward и step</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 271" role="img">
+  <title>Какому весу принадлежит отчёт</title>
+  <rect x="0" y="0" width="640" height="271" fill="#f3f6fa" rx="14"/>
+  <g font-family="Arial, sans-serif" fill="#111827" font-size="21">
+    <text x="24" y="46" font-size="28" font-weight="700">Какому весу принадлежит отчёт</text>
+    <rect x="24" y="79" width="249" height="154" fill="#e2e8f0" rx="7" stroke="#64748b"/><rect x="342" y="79" width="274" height="154" fill="#dcfce7" rx="7" stroke="#64748b"/><text x="148" y="117" text-anchor="middle" font-weight="700">До обновления</text><text x="479" y="117" text-anchor="middle" font-weight="700">После обновления</text><text x="40" y="152" >w = 0,000</text><text x="359" y="152" >w = 0,250</text><text x="40" y="187" >Train: 0,693147</text><text x="359" y="187" >Train: 0,662873</text><text x="359" y="215" >Validation: 0,725373</text><text x="307" y="153" text-anchor="middle" font-size="28">→</text>
+  </g>
+</svg>

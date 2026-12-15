@@ -1,1 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 220"><title>Положительный вес различает стороны</title><rect width="760" height="220" rx="14" fill="#eef5fb"/><g font-family="Arial,sans-serif" fill="#172944"><text x="30" y="46" font-size="25" font-weight="bold">Положительный вес различает стороны</text><rect x="30" y="65" width="700" height="35" rx="7" fill="#fff"/><text x="46" y="89" font-size="19">царапина справа: x = +0,5 → логит положительный</text><rect x="30" y="109" width="700" height="35" rx="7" fill="#fff"/><text x="46" y="133" font-size="19">царапина слева: x = −0,5 → логит отрицательный</text><rect x="30" y="153" width="700" height="35" rx="7" fill="#cce2fb"/><text x="46" y="177" font-size="19">при w = 0,704: +0,352 и −0,352</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 280" role="img">
+  <title>Что скрывает модуль контраста</title>
+  <rect x="0" y="0" width="640" height="280" fill="#f3f6fa" rx="14"/>
+  <g font-family="Arial, sans-serif" fill="#111827" font-size="21">
+    <text x="24" y="46" font-size="28" font-weight="700">Что скрывает модуль контраста</text>
+    <text x="33" y="90" font-size="18" font-weight="700">Кадр</text><text x="323" y="90" text-anchor="middle" >x</text><text x="426" y="90" text-anchor="middle" >|x|</text><text x="540" y="90" text-anchor="middle" font-size="18" font-weight="700">Тревога</text><rect x="24" y="107" width="592" height="45" fill="#dcfce7" rx="7" stroke="#64748b"/><text x="37" y="137" >Царапина слева</text><text x="323" y="137" text-anchor="middle" >−0,50</text><text x="426" y="137" text-anchor="middle" >+0,50</text><text x="540" y="137" text-anchor="middle" font-weight="700">1</text>
+<rect x="24" y="164" width="592" height="45" fill="#fee2e2" rx="7" stroke="#64748b"/><text x="37" y="194" >Допустимый след</text><text x="323" y="194" text-anchor="middle" >−0,50</text><text x="426" y="194" text-anchor="middle" >+0,50</text><text x="540" y="194" text-anchor="middle" font-weight="700">1</text><text x="320" y="245" text-anchor="middle" font-size="19">Одинаковый признак даёт одинаковое решение.</text>
+  </g>
+</svg>
