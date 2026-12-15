@@ -15,12 +15,18 @@ STAGES = {
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--stage", choices=STAGES, help="run only one stage")
+    parser.add_argument("--contract", help="use this OpenAPI file for http-contract, or - for stdin")
     args = parser.parse_args()
     stages = (args.stage,) if args.stage else tuple(STAGES)
+    if args.contract is not None and "http-contract" not in stages:
+        parser.error("--contract requires the http-contract stage")
     passed = 0
 
     for name in stages:
         command = [sys.executable, "-B", str(ROOT / STAGES[name])]
+        if name == "http-contract" and args.contract is not None:
+            contract = "-" if args.contract == "-" else str(Path(args.contract).resolve())
+            command.extend(("--contract", contract))
         try:
             result = subprocess.run(command, cwd=ROOT, timeout=30,
                                     capture_output=True, text=True, encoding="utf-8")
@@ -32,7 +38,7 @@ def main():
             sys.stderr.write(result.stdout)
             sys.stderr.write(result.stderr)
             return 1
-        print(f"PASS {name}")
+        print(f"PASS {name}", flush=True)
         passed += 1
         if args.stage:
             sys.stdout.write(result.stdout)
