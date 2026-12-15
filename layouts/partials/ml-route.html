@@ -5,7 +5,11 @@
     <div class="ml-kicker">ML Engineer · 3 года · 1 320 часов</div>
     <h2 id="route-title">От первого прогноза до своего ML-сервиса</h2>
     <p>Начни с показаний электросети. Затем попробуй предсказать отказ оборудования, найти дефект на снимке и собрать поиск по документам. После трёх проектов выберешь специализацию.</p>
-    <div class="ml-actions">{{ with site.GetPage "/applied-ml/engineer/grid-linear" }}<a href="{{ .RelPermalink }}">Открыть первый урок →</a>{{ end }}<a href="#praktika-01">Диагностика</a><a href="#month-one">Первые 4 недели</a><a href="#year-1">Все 11 этапов</a></div>
+    <div class="ml-actions">
+      {{ with site.GetPage "/applied-ml/engineer/grid-linear" }}<a href="{{ .RelPermalink }}">Открыть первый урок →</a>{{ end }}
+      <a class="ml-python-lab" href="{{ "python-lab/" | relURL }}"><svg width="20" height="22" viewBox="0 0 32 34" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M16 2 29 10V24L16 32 3 24V10Z"/><path d="m3 10 13 8 13-8M16 18v14M10 6l13 8v7"/></svg>3D-лаборатория Python</a>
+      <div class="ml-route-links"><a href="#praktika-01">Диагностика</a><a href="#month-one">Первые 4 недели</a><a href="#year-1">Все 11 этапов</a></div>
+    </div>
   </header>
   <p class="ml-status">Планируй 10 часов в неделю с учётом практики. {{ if $pages }}Опубликовано материалов в новом маршруте — {{ len $pages }}.{{ else }}Сейчас доступна входная практика. Главы будут появляться по мере проверки.{{ end }}</p>
   {{ partial "ml-summary.html" $pages }}

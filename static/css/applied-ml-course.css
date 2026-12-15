@@ -17,7 +17,10 @@
 .ml-kicker { color: #8de5ce; font-size: .9rem; font-weight: 700; }
 .ml-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; margin-top: 22px; }
 .ml-actions a { color: white; font-size: .93rem; }
-.ml-actions a:first-child { padding: 12px 16px; background: #a4efd8; border-radius: 10px; text-decoration: none; color: #102f37; }
+.ml-actions > a:first-child { padding: 12px 16px; background: #a4efd8; border-radius: 10px; text-decoration: none; color: #102f37; }
+.ml-actions .ml-python-lab { display:inline-flex; align-items:center; gap:9px; padding:11px 15px; border:1px solid #a4efd8; border-radius:10px; color:#c1fae9; text-decoration:none; }
+.ml-actions .ml-python-lab:hover, .ml-actions .ml-python-lab:focus-visible { background:#a4efd8; color:#102f37; }
+.ml-route-links { flex-basis:100%; display:flex; flex-wrap:wrap; gap:8px 20px; }
 .ml-status { margin-top: 14px; color: #485969; font-size: .94rem; }
 .ml-unit { background: white; border: 1px solid #d5e0e5; border-radius: 12px; margin: 9px 0; }
 .ml-unit summary { cursor: pointer; font-weight: 700; padding: 16px; }
