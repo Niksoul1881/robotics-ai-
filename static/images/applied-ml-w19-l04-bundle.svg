@@ -1,1 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 220"><title>Что храним рядом с детектором</title><rect width="760" height="220" rx="14" fill="#eef5fb"/><g font-family="Arial,sans-serif" fill="#172944"><text x="30" y="46" font-size="25" font-weight="bold">Что храним рядом с детектором</text><rect x="30" y="65" width="700" height="35" rx="7" fill="#fff"/><text x="46" y="89" font-size="19">размер входа и шкала в коде</text><rect x="30" y="109" width="700" height="35" rx="7" fill="#fff"/><text x="46" y="133" font-size="19">model и порог в конфигурации</text><rect x="30" y="153" width="700" height="35" rx="7" fill="#cce2fb"/><text x="46" y="177" font-size="19">эталонный кадр и ожидаемый ответ</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 281" role="img">
+  <title>Что нужно для повторного расчёта</title>
+  <rect x="0" y="0" width="640" height="281" fill="#f3f6fa" rx="14"/>
+  <g font-family="Arial, sans-serif" fill="#111827" font-size="21">
+    <text x="24" y="46" font-size="28" font-weight="700">Что нужно для повторного расчёта</text>
+    <rect x="24" y="85" width="190" height="145" fill="#dbeafe" rx="7" stroke="#64748b"/><text x="119" y="119" text-anchor="middle" font-size="20" font-weight="700">Код</text><text x="119" y="163" text-anchor="middle" font-size="17">Подготовка</text><text x="119" y="204" text-anchor="middle" font-size="17">Ядра и агрегация</text>
+<rect x="222" y="85" width="190" height="145" fill="#fef3c7" rx="7" stroke="#64748b"/><text x="317" y="119" text-anchor="middle" font-size="20" font-weight="700">Конфигурация</text><text x="317" y="163" text-anchor="middle" font-size="17">Модель и порог</text><text x="317" y="204" text-anchor="middle" font-size="17">Схема JSON</text>
+<rect x="420" y="85" width="190" height="145" fill="#dbeafe" rx="7" stroke="#64748b"/><text x="515" y="119" text-anchor="middle" font-size="20" font-weight="700">Эталоны</text><text x="515" y="163" text-anchor="middle" font-size="17">Кадры</text><text x="515" y="204" text-anchor="middle" font-size="17">Баллы и классы</text><text x="320" y="259" text-anchor="middle" font-size="17">Сохраняем вместе для проверки версии и отката</text>
+  </g>
+</svg>

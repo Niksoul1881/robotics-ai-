@@ -1,1 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 220"><title>Две версии отвечают на разные вопросы</title><rect width="760" height="220" rx="14" fill="#eef5fb"/><g font-family="Arial,sans-serif" fill="#172944"><text x="30" y="46" font-size="25" font-weight="bold">Две версии отвечают на разные вопросы</text><rect x="30" y="65" width="700" height="35" rx="7" fill="#fff"/><text x="46" y="89" font-size="19">schema 1: как читать JSON</text><rect x="30" y="109" width="700" height="35" rx="7" fill="#fff"/><text x="46" y="133" font-size="19">model contrast-a: какое поведение запущено</text><rect x="30" y="153" width="700" height="35" rx="7" fill="#cce2fb"/><text x="46" y="177" font-size="19">смена порога меняет model, но не формат JSON</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 276" role="img">
+  <title>Две версии одной схемы</title>
+  <rect x="0" y="0" width="640" height="276" fill="#f3f6fa" rx="14"/>
+  <g font-family="Arial, sans-serif" fill="#111827" font-size="21">
+    <text x="24" y="46" font-size="28" font-weight="700">Две версии одной схемы</text>
+    <rect x="24" y="79" width="186" height="159" fill="#e2e8f0" rx="7" stroke="#64748b"/><text x="117" y="117" text-anchor="middle" font-weight="700">Схема 1</text><text x="117" y="153" text-anchor="middle" font-size="18">schema</text><text x="117" y="182" text-anchor="middle" font-size="18">model</text><text x="117" y="211" text-anchor="middle" font-size="18">threshold</text><rect x="224" y="79" width="190" height="159" fill="#dbeafe" rx="7" stroke="#64748b"/><text x="319" y="117" text-anchor="middle" font-weight="700">contrast-a</text><text x="319" y="166" text-anchor="middle" font-size="19">Порог 0,25</text><text x="319" y="211" text-anchor="middle" font-size="17">Схема 1</text>
+<rect x="422" y="79" width="190" height="159" fill="#fef3c7" rx="7" stroke="#64748b"/><text x="517" y="117" text-anchor="middle" font-weight="700">contrast-b</text><text x="517" y="166" text-anchor="middle" font-size="19">Порог 0,55</text><text x="517" y="211" text-anchor="middle" font-size="17">Схема 1</text>
+  </g>
+</svg>
