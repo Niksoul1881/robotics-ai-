@@ -1,4 +1,4 @@
-"""Reproduce the 8-week exercise or the 10-week development series. No test rows."""
+"""Reproduce each teaching split separately. Only --final writes the holdout."""
 from datetime import datetime, timedelta
 from pathlib import Path
 import csv
@@ -12,8 +12,8 @@ START = datetime(2024, 1, 1)
 
 
 def extract(path, weeks=8):
-    if weeks not in (8, 10):
-        raise ValueError("Only training or development data")
+    if weeks not in (8, 10, 12):
+        raise ValueError("Only course splits are supported")
     if hashlib.sha256(path.read_bytes()).hexdigest() != SHA:
         raise ValueError("Check NESO source revision")
     with path.open(encoding="utf-8-sig", newline="") as src:
@@ -31,6 +31,15 @@ def extract(path, weeks=8):
 
 
 if __name__ == "__main__":
+    if sys.argv[2:] == ["--final"]:
+        rows = list(extract(Path(sys.argv[1]), 12))[1680:]
+        assert len(rows) == 336 and rows[0][0] == "2024-03-11T00:00Z"
+        assert rows[-1][0] == "2024-03-24T23:00Z"
+        with (ROOT / "practice/grid-project/holdout.csv").open("w", encoding="utf8", newline="") as f:
+            out = csv.writer(f, lineterminator="\n")
+            out.writerow(["ts", "mw"])
+            out.writerows(rows)
+        sys.exit(0)
     if sys.argv[2:] == ["--development"]:
         rows = list(extract(Path(sys.argv[1]), 10))
         assert len(rows) == 1680 and rows[-1][0] == "2024-03-10T23:00Z"
@@ -39,6 +48,8 @@ if __name__ == "__main__":
             out.writerow(["ts", "mw"])
             out.writerows(rows)
         sys.exit(0)
+    if sys.argv[2:]:
+        raise ValueError("Use --development, --final or no flag")
     clean = list(extract(Path(sys.argv[1])))
     assert len(clean) == 1344 and clean[0][1] == 22152
     with (ROOT / "practice/grid-sql/readings.csv").open("w", encoding="utf8", newline="") as f:
