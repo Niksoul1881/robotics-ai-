@@ -1,1 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 220"><title>Два восстановленных дефекта</title><rect width="760" height="220" rx="14" fill="#eef5fb"/><g font-family="Arial,sans-serif" fill="#172944"><text x="30" y="46" font-size="25" font-weight="bold">Два восстановленных дефекта</text><rect x="30" y="65" width="700" height="35" rx="7" fill="#fff"/><text x="46" y="89" font-size="19">левый край: 0 → 0,375</text><rect x="30" y="109" width="700" height="35" rx="7" fill="#fff"/><text x="46" y="133" font-size="19">правый край: 0 → 0,375</text><rect x="30" y="153" width="700" height="35" rx="7" fill="#cce2fb"/><text x="46" y="177" font-size="19">оба проходят неизменный порог</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 295" role="img">
+  <title>Что вернуло покрытие края</title>
+  <rect x="0" y="0" width="640" height="295" fill="#f3f6fa" rx="14"/>
+  <g font-family="Arial, sans-serif" fill="#111827" font-size="21">
+    <text x="24" y="46" font-size="28" font-weight="700">Что вернуло покрытие края</text>
+    <text x="24" y="120" font-size="18">Яркий левый</text><path d="M232 114L538 114" fill="none" stroke="#cbd5e1" stroke-width="2"/><circle cx="232" cy="114" r="6" fill="#475569"/><circle cx="502" cy="114" r="8" fill="#15803d"/><text x="515" y="120" font-size="17">0,3750</text>
+<text x="24" y="172" font-size="18">Яркий правый</text><path d="M232 166L538 166" fill="none" stroke="#cbd5e1" stroke-width="2"/><circle cx="232" cy="166" r="6" fill="#475569"/><circle cx="502" cy="166" r="8" fill="#15803d"/><text x="515" y="172" font-size="17">0,3750</text>
+<text x="24" y="224" font-size="18">Тусклый левый</text><path d="M232 218L538 218" fill="none" stroke="#cbd5e1" stroke-width="2"/><circle cx="232" cy="218" r="6" fill="#475569"/><circle cx="367" cy="218" r="8" fill="#1d4ed8"/><text x="380" y="224" font-size="17">0,1875</text><path d="M412 83L412 244" fill="none" stroke="#b45309" stroke-width="2"/><text x="412" y="75" text-anchor="middle" font-size="17" fill="#92400e">Порог 0,25</text><text x="24" y="273" font-size="17">База: все три балла равны 0</text>
+  </g>
+</svg>
