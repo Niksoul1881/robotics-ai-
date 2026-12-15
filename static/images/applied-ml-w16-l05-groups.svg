@@ -1,1 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 220"><title>Считываем только данные кадра</title><rect width="100%" height="100%" rx="14" fill="#f3f6fa"/><g font-family="Arial, sans-serif" fill="#111827"><text x="35" y="52" font-size="29" font-weight="bold">Считываем только данные кадра</text><rect x="28" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="43" y="138" font-size="18">Пиксели · модель</text><rect x="348" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="363" y="138" font-size="18">Метка · обучение и оценка</text><rect x="668" y="91" width="300" height="76" rx="9" fill="#dceafe" stroke="#64748b"/><text x="683" y="138" font-size="18">ID · разделение</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 285" role="img">
+  <title>Как парный кадр меняет счёт</title>
+  <rect x="0" y="0" width="640" height="285" fill="#f3f6fa" rx="14"/>
+  <g font-family="Arial, sans-serif" fill="#111827" font-size="21">
+    <text x="24" y="46" font-size="29" font-weight="700">Как парный кадр меняет счёт</text>
+    <text x="24" y="82" >Один и тот же запрос: тусклые E01–E04</text><rect x="24" y="108" width="592" height="64" fill="#dbeafe" rx="7"/><text x="37" y="133" font-size="19" font-weight="700">Парные эталоны E01–E04</text><text x="38" y="161" font-size="21">✓   ✓   ✓   ✓</text><text x="544" y="152" font-size="29" font-weight="700">4/4</text>
+<rect x="24" y="184" width="592" height="64" fill="#fef3c7" rx="7"/><text x="37" y="209" font-size="19" font-weight="700">Новые эталоны T01, T02, V01, V02</text><text x="38" y="237" font-size="21">✓   ×   ×   ✓</text><text x="544" y="228" font-size="29" font-weight="700">2/4</text>
+  </g>
+</svg>

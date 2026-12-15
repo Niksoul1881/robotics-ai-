@@ -54,15 +54,43 @@ def outcomes(frames, predict):
     return tuple(pairs.count(item) for item in [(1,1),(0,1),(1,0),(0,0)])
 
 
+def nearest(frame, references):
+    features = contrast(frame.grid)
+
+    def distance(reference):
+        return sum((a - b) ** 2 for a, b in zip(features, contrast(reference.grid)))
+
+    match = min(references, key=distance)
+    return match.surface, match.label, distance(match)
+
+
+def leakage_demo(parts):
+    queries = [frame for frame in parts["test"] if frame.lighting == "dim"]
+    twins = [frame for frame in parts["test"] if frame.lighting == "bright"]
+    independent = [
+        frame for split in ("train", "validation") for frame in parts[split]
+        if frame.lighting == "bright" and frame.surface != "T03"
+    ]
+    for label, references in (("paired", twins), ("disjoint", independent)):
+        correct = 0
+        for frame in queries:
+            match, predicted, distance = nearest(frame, references)
+            correct += predicted == frame.label
+            print(f"probe {label} {frame.surface}: match={match} d2={distance:.4f} "
+                  f"actual={frame.label} predicted={predicted}")
+        print(f"probe {label}: correct={correct}/{len(queries)}")
+
+
 def main():
     parts = fixture()
     print(f"disjoint surfaces={validate_groups(parts)}")
     for name, frames in parts.items():
         print(f"{name}: surfaces={len({f.surface for f in frames})} frames={len(frames)}")
     try:
-        validate_groups({**parts,"test": parts["test"]+[parts["train"][0]]})
-    except ValueError:
-        print("cross-split surface rejected")
+        sibling = parts["train"][1]
+        validate_groups({"train": parts["train"][:1], "test": [sibling]})
+    except ValueError as error:
+        print(f"cross-split surface rejected: {error}")
     else:
         raise AssertionError("Overlapping surface accepted")
 
@@ -71,16 +99,29 @@ def main():
     options = []
     for rate in (.2,2):
         weights,bias,_ = fit(training,rate,15)
-        options.append((loss(validation,weights,bias),rate,weights,bias))
+        score = loss(validation, weights, bias)
+        options.append((score, rate, weights, bias))
+        print(f"validation rate={rate:g}: loss={score:.6f}")
     _,rate,weights,bias = min(options)
-    print(f"frozen rate={rate:g}")
-    predict = lambda frame: int(dot(weights,contrast(frame.grid))+bias > 0)
+    print(f"frozen rate={rate:g} bias={bias:+.6f} "
+          f"w5={weights[5]:+.6f} w6={weights[6]:+.6f} w9={weights[9]:+.6f}")
+
+    def logit(frame):
+        return dot(weights, contrast(frame.grid)) + bias
+
+    def predict(frame):
+        return int(logit(frame) > 0)
+
     for name, policy in [("neighbors",lambda f: int(neighbors(f.grid)>0)),("learned",predict)]:
         tp,fp,fn,tn = outcomes(parts["test"],policy)
         print(f"{name}: TP={tp} FP={fp} FN={fn} TN={tn}")
-    for key in ("E01","E02"):
-        matching = [f for f in parts["test"] if f.surface == key]
-        print(f"{key}: learned hits={sum(map(predict,matching))}/{len(matching)}")
+    for frame in parts["test"]:
+        print(f"{frame.surface} {frame.lighting}: actual={frame.label} "
+              f"pairs={neighbors(frame.grid)} logit={logit(frame):+.6f} "
+              f"learned={predict(frame)}")
+
+    # This separate diagnostic runs after the main model and metrics are fixed.
+    leakage_demo(parts)
 
 
 if __name__ == "__main__":

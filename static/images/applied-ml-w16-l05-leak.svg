@@ -1,1 +1,55 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 220"><title>Одна поверхность, два кадра</title><rect width="100%" height="100%" rx="14" fill="#f3f6fa"/><g font-family="Arial, sans-serif" fill="#111827"><text x="35" y="52" font-size="29" font-weight="bold">Одна поверхность, два кадра</text><rect x="28" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="43" y="138" font-size="18">Светлый фон</text><rect x="348" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="363" y="138" font-size="18">Тусклый фон</text><rect x="668" y="91" width="300" height="76" rx="9" fill="#dceafe" stroke="#64748b"/><text x="683" y="138" font-size="18">Оба в одном наборе</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 324" role="img">
+  <title>Два кадра T01 дают один вектор</title>
+  <rect x="0" y="0" width="640" height="324" fill="#f3f6fa" rx="14"/>
+  <g font-family="Arial, sans-serif" fill="#111827" font-size="21">
+    <text x="24" y="46" font-size="29" font-weight="700">Два кадра T01 дают один вектор</text>
+    <text x="24" y="92" font-weight="700">Светлый кадр</text><rect x="40" y="110" width="34" height="34" fill="#d9d9d9" stroke="#64748b"/>
+<rect x="74" y="110" width="34" height="34" fill="#d9d9d9" stroke="#64748b"/>
+<rect x="108" y="110" width="34" height="34" fill="#d9d9d9" stroke="#64748b"/>
+<rect x="142" y="110" width="34" height="34" fill="#d9d9d9" stroke="#64748b"/>
+<rect x="40" y="144" width="34" height="34" fill="#d9d9d9" stroke="#64748b"/>
+<rect x="74" y="144" width="34" height="34" fill="#6b6b6b" stroke="#64748b"/>
+<rect x="108" y="144" width="34" height="34" fill="#6b6b6b" stroke="#64748b"/>
+<rect x="142" y="144" width="34" height="34" fill="#d9d9d9" stroke="#64748b"/>
+<rect x="40" y="178" width="34" height="34" fill="#d9d9d9" stroke="#64748b"/>
+<rect x="74" y="178" width="34" height="34" fill="#d9d9d9" stroke="#64748b"/>
+<rect x="108" y="178" width="34" height="34" fill="#d9d9d9" stroke="#64748b"/>
+<rect x="142" y="178" width="34" height="34" fill="#d9d9d9" stroke="#64748b"/>
+<rect x="40" y="212" width="34" height="34" fill="#d9d9d9" stroke="#64748b"/>
+<rect x="74" y="212" width="34" height="34" fill="#d9d9d9" stroke="#64748b"/>
+<rect x="108" y="212" width="34" height="34" fill="#d9d9d9" stroke="#64748b"/>
+<rect x="142" y="212" width="34" height="34" fill="#d9d9d9" stroke="#64748b"/><text x="24" y="288" >0,85 − 0,42</text>
+<text x="225" y="92" font-weight="700">Тусклый кадр</text><rect x="241" y="110" width="34" height="34" fill="#8c8c8c" stroke="#64748b"/>
+<rect x="275" y="110" width="34" height="34" fill="#8c8c8c" stroke="#64748b"/>
+<rect x="309" y="110" width="34" height="34" fill="#8c8c8c" stroke="#64748b"/>
+<rect x="343" y="110" width="34" height="34" fill="#8c8c8c" stroke="#64748b"/>
+<rect x="241" y="144" width="34" height="34" fill="#8c8c8c" stroke="#64748b"/>
+<rect x="275" y="144" width="34" height="34" fill="#1f1f1f" stroke="#64748b"/>
+<rect x="309" y="144" width="34" height="34" fill="#1f1f1f" stroke="#64748b"/>
+<rect x="343" y="144" width="34" height="34" fill="#8c8c8c" stroke="#64748b"/>
+<rect x="241" y="178" width="34" height="34" fill="#8c8c8c" stroke="#64748b"/>
+<rect x="275" y="178" width="34" height="34" fill="#8c8c8c" stroke="#64748b"/>
+<rect x="309" y="178" width="34" height="34" fill="#8c8c8c" stroke="#64748b"/>
+<rect x="343" y="178" width="34" height="34" fill="#8c8c8c" stroke="#64748b"/>
+<rect x="241" y="212" width="34" height="34" fill="#8c8c8c" stroke="#64748b"/>
+<rect x="275" y="212" width="34" height="34" fill="#8c8c8c" stroke="#64748b"/>
+<rect x="309" y="212" width="34" height="34" fill="#8c8c8c" stroke="#64748b"/>
+<rect x="343" y="212" width="34" height="34" fill="#8c8c8c" stroke="#64748b"/><text x="225" y="288" >0,55 − 0,12</text>
+<text x="426" y="92" font-weight="700">Карта контраста</text><rect x="442" y="110" width="34" height="34" fill="#ffffff" stroke="#64748b"/>
+<rect x="476" y="110" width="34" height="34" fill="#ffffff" stroke="#64748b"/>
+<rect x="510" y="110" width="34" height="34" fill="#ffffff" stroke="#64748b"/>
+<rect x="544" y="110" width="34" height="34" fill="#ffffff" stroke="#64748b"/>
+<rect x="442" y="144" width="34" height="34" fill="#ffffff" stroke="#64748b"/>
+<rect x="476" y="144" width="34" height="34" fill="#3b82f6" stroke="#64748b"/>
+<rect x="510" y="144" width="34" height="34" fill="#3b82f6" stroke="#64748b"/>
+<rect x="544" y="144" width="34" height="34" fill="#ffffff" stroke="#64748b"/>
+<rect x="442" y="178" width="34" height="34" fill="#ffffff" stroke="#64748b"/>
+<rect x="476" y="178" width="34" height="34" fill="#ffffff" stroke="#64748b"/>
+<rect x="510" y="178" width="34" height="34" fill="#ffffff" stroke="#64748b"/>
+<rect x="544" y="178" width="34" height="34" fill="#ffffff" stroke="#64748b"/>
+<rect x="442" y="212" width="34" height="34" fill="#ffffff" stroke="#64748b"/>
+<rect x="476" y="212" width="34" height="34" fill="#ffffff" stroke="#64748b"/>
+<rect x="510" y="212" width="34" height="34" fill="#ffffff" stroke="#64748b"/>
+<rect x="544" y="212" width="34" height="34" fill="#ffffff" stroke="#64748b"/><text x="426" y="288" >0,43 у двух клеток</text>
+  </g>
+</svg>

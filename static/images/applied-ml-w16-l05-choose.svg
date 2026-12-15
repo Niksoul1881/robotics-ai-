@@ -1,1 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 220"><title>Порядок опыта</title><rect width="100%" height="100%" rx="14" fill="#f3f6fa"/><g font-family="Arial, sans-serif" fill="#111827"><text x="35" y="52" font-size="29" font-weight="bold">Порядок опыта</text><rect x="28" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="43" y="138" font-size="18">Обучаем веса</text><rect x="348" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="363" y="138" font-size="18">Выбираем шаг</text><rect x="668" y="91" width="300" height="76" rx="9" fill="#dceafe" stroke="#64748b"/><text x="683" y="138" font-size="18">Проверяем новые кадры</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 280" role="img">
+  <title>Потери на валидации</title>
+  <rect x="0" y="0" width="640" height="280" fill="#f3f6fa" rx="14"/>
+  <g font-family="Arial, sans-serif" fill="#111827" font-size="21">
+    <text x="24" y="46" font-size="29" font-weight="700">Потери на валидации</text>
+    <text x="24" y="80" >Log loss на четырёх кадрах</text><text x="40" y="136" font-weight="700">0,2</text><rect x="105" y="110" width="349.51751" height="35" fill="#64748b" rx="4"/><text x="466.51751" y="136" >0,659467</text>
+<text x="40" y="197" font-weight="700">2</text><rect x="105" y="171" width="204.67487" height="35" fill="#1d4ed8" rx="4"/><text x="321.67487" y="197" >0,386179</text><path d="M105 235H476V235" fill="none" stroke="#64748b" stroke-width="2"/><text x="101" y="260" >0</text><text x="272" y="260" >0,35</text><text x="450" y="260" >0,70</text>
+  </g>
+</svg>

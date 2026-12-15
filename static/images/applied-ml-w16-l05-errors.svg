@@ -1,1 +1,71 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 220"><title>Где модель ошиблась</title><rect width="100%" height="100%" rx="14" fill="#f3f6fa"/><g font-family="Arial, sans-serif" fill="#111827"><text x="35" y="52" font-size="29" font-weight="bold">Где модель ошиблась</text><rect x="28" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="43" y="138" font-size="18">E01 · 2 попадания</text><rect x="348" y="91" width="300" height="76" rx="9" fill="#fff" stroke="#64748b"/><text x="363" y="138" font-size="18">E02 · 2 пропуска</text><rect x="668" y="91" width="300" height="76" rx="9" fill="#dceafe" stroke="#64748b"/><text x="683" y="138" font-size="18">E03 · 2 ложные тревоги</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 319" role="img">
+  <title>Что оказалось на четырёх поверхностях</title>
+  <rect x="0" y="0" width="640" height="319" fill="#f3f6fa" rx="14"/>
+  <g font-family="Arial, sans-serif" fill="#111827" font-size="21">
+    <text x="24" y="46" font-size="29" font-weight="700">Что оказалось на четырёх поверхностях</text>
+    <text x="25" y="92" font-weight="700">E01</text><rect x="25" y="111" width="29" height="29" fill="#ffffff" stroke="#64748b"/>
+<rect x="54" y="111" width="29" height="29" fill="#ffffff" stroke="#64748b"/>
+<rect x="83" y="111" width="29" height="29" fill="#ffffff" stroke="#64748b"/>
+<rect x="112" y="111" width="29" height="29" fill="#ffffff" stroke="#64748b"/>
+<rect x="25" y="140" width="29" height="29" fill="#ffffff" stroke="#64748b"/>
+<rect x="54" y="140" width="29" height="29" fill="#a5b4fc" stroke="#64748b"/>
+<rect x="83" y="140" width="29" height="29" fill="#a5b4fc" stroke="#64748b"/>
+<rect x="112" y="140" width="29" height="29" fill="#ffffff" stroke="#64748b"/>
+<rect x="25" y="169" width="29" height="29" fill="#ffffff" stroke="#64748b"/>
+<rect x="54" y="169" width="29" height="29" fill="#ffffff" stroke="#64748b"/>
+<rect x="83" y="169" width="29" height="29" fill="#ffffff" stroke="#64748b"/>
+<rect x="112" y="169" width="29" height="29" fill="#ffffff" stroke="#64748b"/>
+<rect x="25" y="198" width="29" height="29" fill="#ffffff" stroke="#64748b"/>
+<rect x="54" y="198" width="29" height="29" fill="#ffffff" stroke="#64748b"/>
+<rect x="83" y="198" width="29" height="29" fill="#ffffff" stroke="#64748b"/>
+<rect x="112" y="198" width="29" height="29" fill="#ffffff" stroke="#64748b"/><text x="25" y="255" >Δ 0,41</text><text x="25" y="288" font-weight="700">1 → 1</text>
+<text x="176" y="92" font-weight="700">E02</text><rect x="176" y="111" width="29" height="29" fill="#ffffff" stroke="#64748b"/>
+<rect x="205" y="111" width="29" height="29" fill="#ffffff" stroke="#64748b"/>
+<rect x="234" y="111" width="29" height="29" fill="#ffffff" stroke="#64748b"/>
+<rect x="263" y="111" width="29" height="29" fill="#ffffff" stroke="#64748b"/>
+<rect x="176" y="140" width="29" height="29" fill="#ffffff" stroke="#64748b"/>
+<rect x="205" y="140" width="29" height="29" fill="#ffffff" stroke="#64748b"/>
+<rect x="234" y="140" width="29" height="29" fill="#ffffff" stroke="#64748b"/>
+<rect x="263" y="140" width="29" height="29" fill="#ffffff" stroke="#64748b"/>
+<rect x="176" y="169" width="29" height="29" fill="#ffffff" stroke="#64748b"/>
+<rect x="205" y="169" width="29" height="29" fill="#a5b4fc" stroke="#64748b"/>
+<rect x="234" y="169" width="29" height="29" fill="#a5b4fc" stroke="#64748b"/>
+<rect x="263" y="169" width="29" height="29" fill="#ffffff" stroke="#64748b"/>
+<rect x="176" y="198" width="29" height="29" fill="#ffffff" stroke="#64748b"/>
+<rect x="205" y="198" width="29" height="29" fill="#ffffff" stroke="#64748b"/>
+<rect x="234" y="198" width="29" height="29" fill="#ffffff" stroke="#64748b"/>
+<rect x="263" y="198" width="29" height="29" fill="#ffffff" stroke="#64748b"/><text x="176" y="255" >Δ 0,41</text><text x="176" y="288" font-weight="700">1 → 0</text>
+<text x="327" y="92" font-weight="700">E03</text><rect x="327" y="111" width="29" height="29" fill="#ffffff" stroke="#64748b"/>
+<rect x="356" y="111" width="29" height="29" fill="#ffffff" stroke="#64748b"/>
+<rect x="385" y="111" width="29" height="29" fill="#ffffff" stroke="#64748b"/>
+<rect x="414" y="111" width="29" height="29" fill="#ffffff" stroke="#64748b"/>
+<rect x="327" y="140" width="29" height="29" fill="#ffffff" stroke="#64748b"/>
+<rect x="356" y="140" width="29" height="29" fill="#bfdbfe" stroke="#64748b"/>
+<rect x="385" y="140" width="29" height="29" fill="#bfdbfe" stroke="#64748b"/>
+<rect x="414" y="140" width="29" height="29" fill="#ffffff" stroke="#64748b"/>
+<rect x="327" y="169" width="29" height="29" fill="#ffffff" stroke="#64748b"/>
+<rect x="356" y="169" width="29" height="29" fill="#ffffff" stroke="#64748b"/>
+<rect x="385" y="169" width="29" height="29" fill="#ffffff" stroke="#64748b"/>
+<rect x="414" y="169" width="29" height="29" fill="#ffffff" stroke="#64748b"/>
+<rect x="327" y="198" width="29" height="29" fill="#ffffff" stroke="#64748b"/>
+<rect x="356" y="198" width="29" height="29" fill="#ffffff" stroke="#64748b"/>
+<rect x="385" y="198" width="29" height="29" fill="#ffffff" stroke="#64748b"/>
+<rect x="414" y="198" width="29" height="29" fill="#ffffff" stroke="#64748b"/><text x="327" y="255" >Δ 0,29</text><text x="327" y="288" font-weight="700">0 → 1</text>
+<text x="478" y="92" font-weight="700">E04</text><rect x="478" y="111" width="29" height="29" fill="#ffffff" stroke="#64748b"/>
+<rect x="507" y="111" width="29" height="29" fill="#a5b4fc" stroke="#64748b"/>
+<rect x="536" y="111" width="29" height="29" fill="#ffffff" stroke="#64748b"/>
+<rect x="565" y="111" width="29" height="29" fill="#ffffff" stroke="#64748b"/>
+<rect x="478" y="140" width="29" height="29" fill="#ffffff" stroke="#64748b"/>
+<rect x="507" y="140" width="29" height="29" fill="#ffffff" stroke="#64748b"/>
+<rect x="536" y="140" width="29" height="29" fill="#ffffff" stroke="#64748b"/>
+<rect x="565" y="140" width="29" height="29" fill="#ffffff" stroke="#64748b"/>
+<rect x="478" y="169" width="29" height="29" fill="#ffffff" stroke="#64748b"/>
+<rect x="507" y="169" width="29" height="29" fill="#ffffff" stroke="#64748b"/>
+<rect x="536" y="169" width="29" height="29" fill="#ffffff" stroke="#64748b"/>
+<rect x="565" y="169" width="29" height="29" fill="#ffffff" stroke="#64748b"/>
+<rect x="478" y="198" width="29" height="29" fill="#ffffff" stroke="#64748b"/>
+<rect x="507" y="198" width="29" height="29" fill="#ffffff" stroke="#64748b"/>
+<rect x="536" y="198" width="29" height="29" fill="#a5b4fc" stroke="#64748b"/>
+<rect x="565" y="198" width="29" height="29" fill="#ffffff" stroke="#64748b"/><text x="478" y="255" >Δ 0,37</text><text x="478" y="288" font-weight="700">0 → 0</text><text x="450" y="309" font-size="16">Метка → прогноз</text>
+  </g>
+</svg>
