@@ -28,6 +28,8 @@ jobs:
           extended: true
       - name: Проверка уроков
         run: python3 scripts/check_lessons.py
+      - name: Проверка структуры ML Engineer
+        run: python3 scripts/check_ml_engineer.py
       - name: Сборка
         run: hugo --baseURL "https://niksoul1881.github.io/robotics-ai-/"
       - name: Ссылки под подпапку

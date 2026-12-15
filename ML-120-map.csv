@@ -1,0 +1,121 @@
+﻿Урок;Тема;Этап нового плана;Решение;Практика;Страница
+ML 1.1;Прогноз продаж: простое правило против модели;1;Сменить пример;Нагрузка электросети;https://niksoul1881.github.io/robotics-ai-/applied-ml/week-01-lesson-01/
+ML 1.2;Что модель знала на момент прогноза;1;Сменить пример;Нагрузка электросети;https://niksoul1881.github.io/robotics-ai-/applied-ml/week-01-lesson-02/
+ML 1.3;Лаги и скользящее среднее;1;Сменить пример;Нагрузка электросети;https://niksoul1881.github.io/robotics-ai-/applied-ml/week-01-lesson-03/
+ML 1.4;Как учится линейная модель;1;Сменить пример;Нагрузка электросети;https://niksoul1881.github.io/robotics-ai-/applied-ml/week-01-lesson-04/
+ML 1.5;Первый воспроизводимый эксперимент;1;Сменить пример;Нагрузка электросети;https://niksoul1881.github.io/robotics-ai-/applied-ml/week-01-lesson-05/
+ML 2.1;Что скрывает средняя ошибка;1;Сменить пример;Нагрузка электросети;https://niksoul1881.github.io/robotics-ai-/applied-ml/week-02-lesson-01/
+ML 2.2;Обучение, выбор и финальная проверка;1;Сменить пример;Нагрузка электросети;https://niksoul1881.github.io/robotics-ai-/applied-ml/week-02-lesson-02/
+ML 2.3;Проверка прогноза на нескольких неделях;1;Сменить пример;Нагрузка электросети;https://niksoul1881.github.io/robotics-ai-/applied-ml/week-02-lesson-03/
+ML 2.4;Ошибка по каталогу и по отдельным товарам;1;Сменить пример;Нагрузка электросети;https://niksoul1881.github.io/robotics-ai-/applied-ml/week-02-lesson-04/
+ML 2.5;Отчёт о прогнозе и решение о пилоте;1;Сменить пример;Нагрузка электросети;https://niksoul1881.github.io/robotics-ai-/applied-ml/week-02-lesson-05/
+ML 3.1;Как добавить второй признак;1;Сменить пример;Нагрузка электросети;https://niksoul1881.github.io/robotics-ai-/applied-ml/week-03-lesson-01/
+ML 3.2;Пропущенный признак и запасной прогноз;1;Сменить пример;Нагрузка электросети;https://niksoul1881.github.io/robotics-ai-/applied-ml/week-03-lesson-02/
+ML 3.3;Когда модель выходит за границы истории;1;Сменить пример;Нагрузка электросети;https://niksoul1881.github.io/robotics-ai-/applied-ml/week-03-lesson-03/
+ML 3.4;Сохраняем модель и повторяем прогноз;1;Сменить пример;Нагрузка электросети;https://niksoul1881.github.io/robotics-ai-/applied-ml/week-03-lesson-04/
+ML 3.5;Практика: учебный прогноз в отдельном скрипте;1;Сменить пример;Нагрузка электросети;https://niksoul1881.github.io/robotics-ai-/applied-ml/week-03-lesson-05/
+ML 4.1;Зерно данных: почему JOIN удваивает продажи;3;Сменить пример;Телеметрия транспорта;https://niksoul1881.github.io/robotics-ai-/applied-ml/week-04-lesson-01/
+ML 4.2;Как присоединить цену без подглядывания в будущее;3;Сменить пример;Телеметрия транспорта;https://niksoul1881.github.io/robotics-ai-/applied-ml/week-04-lesson-02/
+ML 4.3;Календарь продаж: ноль, пропуск или товар ещё не активен;3;Сменить пример;Телеметрия транспорта;https://niksoul1881.github.io/robotics-ai-/applied-ml/week-04-lesson-03/
+ML 4.4;Остаток на момент выпуска и срок его свежести;3;Сменить пример;Телеметрия транспорта;https://niksoul1881.github.io/robotics-ai-/applied-ml/week-04-lesson-04/
+ML 4.5;Практика: собираем таблицу для прогноза;3;Сменить пример;Телеметрия транспорта;https://niksoul1881.github.io/robotics-ai-/applied-ml/week-04-lesson-05/
+ML 5.1;LAG в SQL: предыдущая строка или вчерашний день?;3;Сменить пример;Телеметрия транспорта;https://niksoul1881.github.io/robotics-ai-/applied-ml/week-05-lesson-01/
+ML 5.2;Дубли событий и версии заказов;3;Сменить пример;Телеметрия транспорта;https://niksoul1881.github.io/robotics-ai-/applied-ml/week-05-lesson-02/
+ML 5.3;Проверяем витрину перед JOIN;3;Сменить пример;Телеметрия транспорта;https://niksoul1881.github.io/robotics-ai-/applied-ml/week-05-lesson-03/
+ML 5.4;Одинаковое среднее, разные продажи;3;Сменить пример;Телеметрия транспорта;https://niksoul1881.github.io/robotics-ai-/applied-ml/week-05-lesson-04/
+ML 5.5;Практика: витрина с проверками;3;Сменить пример;Телеметрия транспорта;https://niksoul1881.github.io/robotics-ai-/applied-ml/week-05-lesson-05/
+ML 6.1;Разброс продаж: дисперсия и стандартное отклонение;3;Сменить пример;Телеметрия транспорта;https://niksoul1881.github.io/robotics-ai-/applied-ml/week-06-lesson-01/
+ML 6.2;Квантили: сколько запаса держать на день;3;Сменить пример;Телеметрия транспорта;https://niksoul1881.github.io/robotics-ai-/applied-ml/week-06-lesson-02/
+ML 6.3;Выборка: как фильтр меняет победителя;3;Сменить пример;Телеметрия транспорта;https://niksoul1881.github.io/robotics-ai-/applied-ml/week-06-lesson-03/
+ML 6.4;Проверяем прогноз на нескольких временных окнах;3;Сменить пример;Телеметрия транспорта;https://niksoul1881.github.io/robotics-ai-/applied-ml/week-06-lesson-04/
+ML 6.5;Практика: от сырых таблиц до оценки прогноза;3;Сменить пример;Телеметрия транспорта;https://niksoul1881.github.io/robotics-ai-/applied-ml/week-06-lesson-05/
+ML 7.1;Регрессия: сколько минут займёт доставка;4;Добавить практику;Повторить на отказах оборудования со sklearn;https://niksoul1881.github.io/robotics-ai-/applied-ml/week-07-lesson-01/
+ML 7.2;Второй признак: час пик и ошибки по группам;4;Добавить практику;Повторить на отказах оборудования со sklearn;https://niksoul1881.github.io/robotics-ai-/applied-ml/week-07-lesson-02/
+ML 7.3;Классификация: опоздает ли доставка;4;Добавить практику;Повторить на отказах оборудования со sklearn;https://niksoul1881.github.io/robotics-ai-/applied-ml/week-07-lesson-03/
+ML 7.4;Порог тревоги: сколько опозданий стоит пропустить;4;Добавить практику;Повторить на отказах оборудования со sklearn;https://niksoul1881.github.io/robotics-ai-/applied-ml/week-07-lesson-04/
+ML 7.5;Практика: от минут до тревоги;4;Добавить практику;Повторить на отказах оборудования со sklearn;https://niksoul1881.github.io/robotics-ai-/applied-ml/week-07-lesson-05/
+ML 8.1;Логистическая регрессия: оцениваем риск опоздания;4;Добавить практику;Повторить на отказах оборудования со sklearn;https://niksoul1881.github.io/robotics-ai-/applied-ml/week-08-lesson-01/
+ML 8.2;Калибровка: что означает риск 70%;4;Добавить практику;Повторить на отказах оборудования со sklearn;https://niksoul1881.github.io/robotics-ai-/applied-ml/week-08-lesson-02/
+ML 8.3;ROC AUC и первые две тревоги;4;Добавить практику;Повторить на отказах оборудования со sklearn;https://niksoul1881.github.io/robotics-ai-/applied-ml/week-08-lesson-03/
+ML 8.4;Редкие опоздания: почему падает precision;4;Добавить практику;Повторить на отказах оборудования со sklearn;https://niksoul1881.github.io/robotics-ai-/applied-ml/week-08-lesson-04/
+ML 8.5;Практика: вероятности и очередь диспетчера;4;Добавить практику;Повторить на отказах оборудования со sklearn;https://niksoul1881.github.io/robotics-ai-/applied-ml/week-08-lesson-05/
+ML 9.1;Дерево решений: один вопрос, два прогноза;4;Добавить практику;Повторить на отказах оборудования со sklearn;https://niksoul1881.github.io/robotics-ai-/applied-ml/week-09-lesson-01/
+ML 9.2;Глубина дерева и переобучение;4;Добавить практику;Повторить на отказах оборудования со sklearn;https://niksoul1881.github.io/robotics-ai-/applied-ml/week-09-lesson-02/
+ML 9.3;Дерево с двумя признаками: расстояние и пик;4;Добавить практику;Повторить на отказах оборудования со sklearn;https://niksoul1881.github.io/robotics-ai-/applied-ml/week-09-lesson-03/
+ML 9.4;Утечка: почему идеальному дереву нельзя верить;4;Добавить практику;Повторить на отказах оборудования со sklearn;https://niksoul1881.github.io/robotics-ai-/applied-ml/week-09-lesson-04/
+ML 9.5;Практика: дерево, которое видит только настоящее;4;Добавить практику;Повторить на отказах оборудования со sklearn;https://niksoul1881.github.io/robotics-ai-/applied-ml/week-09-lesson-05/
+ML 10.1;Бэггинг: когда несколько деревьев полезнее одного;4;Добавить практику;Повторить на отказах оборудования со sklearn;https://niksoul1881.github.io/robotics-ai-/applied-ml/week-10-lesson-01/
+ML 10.2;Случайный лес: зачем деревьям разные признаки;4;Добавить практику;Повторить на отказах оборудования со sklearn;https://niksoul1881.github.io/robotics-ai-/applied-ml/week-10-lesson-02/
+ML 10.3;OOB: проверка на строках вне бутстрэпа;4;Добавить практику;Повторить на отказах оборудования со sklearn;https://niksoul1881.github.io/robotics-ai-/applied-ml/week-10-lesson-03/
+ML 10.4;Важность признаков: проверка перемешиванием;4;Добавить практику;Повторить на отказах оборудования со sklearn;https://niksoul1881.github.io/robotics-ai-/applied-ml/week-10-lesson-04/
+ML 10.5;Практика: ансамбль, OOB и будущие заказы;4;Добавить практику;Повторить на отказах оборудования со sklearn;https://niksoul1881.github.io/robotics-ai-/applied-ml/week-10-lesson-05/
+ML 11.1;Бустинг: дерево учится предсказывать поправку;4;Добавить практику;Повторить на отказах оборудования со sklearn и CatBoost;https://niksoul1881.github.io/robotics-ai-/applied-ml/week-11-lesson-01/
+ML 11.2;Бустинг для классификации опозданий;4;Добавить практику;Повторить на отказах оборудования со sklearn и CatBoost;https://niksoul1881.github.io/robotics-ai-/applied-ml/week-11-lesson-02/
+ML 11.3;Ранняя остановка: сколько деревьев оставить;4;Добавить практику;Повторить на отказах оборудования со sklearn и CatBoost;https://niksoul1881.github.io/robotics-ai-/applied-ml/week-11-lesson-03/
+ML 11.4;Сравнение моделей: цена ошибок на общих заказах;4;Добавить практику;Повторить на отказах оборудования со sklearn и CatBoost;https://niksoul1881.github.io/robotics-ai-/applied-ml/week-11-lesson-04/
+ML 11.5;Практика: от классификатора до решения диспетчера;4;Добавить практику;Повторить на отказах оборудования со sklearn и CatBoost;https://niksoul1881.github.io/robotics-ai-/applied-ml/week-11-lesson-05/
+ML 12.1;Проект прогноза продаж: что и когда прогнозируем;4;Сменить пример;Отказы оборудования и итоговая защита;https://niksoul1881.github.io/robotics-ai-/applied-ml/week-12-lesson-01/
+ML 12.2;Независимый календарь: что должно было попасть в прогноз;4;Сменить пример;Отказы оборудования и итоговая защита;https://niksoul1881.github.io/robotics-ai-/applied-ml/week-12-lesson-02/
+ML 12.3;Запасной прогноз, когда недельный лаг пропал;4;Сменить пример;Отказы оборудования и итоговая защита;https://niksoul1881.github.io/robotics-ai-/applied-ml/week-12-lesson-03/
+ML 12.4;Три базовых прогноза на одних датах;4;Сменить пример;Отказы оборудования и итоговая защита;https://niksoul1881.github.io/robotics-ai-/applied-ml/week-12-lesson-04/
+ML 12.5;Практика: базовый прогноз на новой неделе;4;Сменить пример;Отказы оборудования и итоговая защита;https://niksoul1881.github.io/robotics-ai-/applied-ml/week-12-lesson-05/
+ML 13.1;Тренд и сезонность: поправка к прошлой неделе;4;Сменить пример;Отказы оборудования и итоговая защита;https://niksoul1881.github.io/robotics-ai-/applied-ml/week-13-lesson-01/
+ML 13.2;Лаги и окна: что было известно утром;4;Сменить пример;Отказы оборудования и итоговая защита;https://niksoul1881.github.io/robotics-ai-/applied-ml/week-13-lesson-02/
+ML 13.3;Скользящая проверка прогноза по неделям;4;Сменить пример;Отказы оборудования и итоговая защита;https://niksoul1881.github.io/robotics-ai-/applied-ml/week-13-lesson-03/
+ML 13.4;Карта ошибок: где прогноз завышает продажи;4;Сменить пример;Отказы оборудования и итоговая защита;https://niksoul1881.github.io/robotics-ai-/applied-ml/week-13-lesson-04/
+ML 13.5;Практика: отчёт по каждому выпуску прогноза;4;Сменить пример;Отказы оборудования и итоговая защита;https://niksoul1881.github.io/robotics-ai-/applied-ml/week-13-lesson-05/
+ML 14.1;Акции: используем только опубликованный промоплан;4;Факультатив;Торговля. Для основного проекта разобрать остановку датчика и пропущенные измерения;https://niksoul1881.github.io/robotics-ai-/applied-ml/week-14-lesson-01/
+ML 14.2;Дефицит: продажи не равны спросу;4;Факультатив;Торговля. Для основного проекта разобрать остановку датчика и пропущенные измерения;https://niksoul1881.github.io/robotics-ai-/applied-ml/week-14-lesson-02/
+ML 14.3;Акция при дефиците: порядок поправок;4;Факультатив;Торговля. Для основного проекта разобрать остановку датчика и пропущенные измерения;https://niksoul1881.github.io/robotics-ai-/applied-ml/week-14-lesson-03/
+ML 14.4;Срезы ошибок: акция, остаток и неизвестные факты;4;Факультатив;Торговля. Для основного проекта разобрать остановку датчика и пропущенные измерения;https://niksoul1881.github.io/robotics-ai-/applied-ml/week-14-lesson-04/
+ML 14.5;Практика: акции и остатки в ежедневном прогнозе;4;Факультатив;Торговля. Для основного проекта разобрать остановку датчика и пропущенные измерения;https://niksoul1881.github.io/robotics-ai-/applied-ml/week-14-lesson-05/
+ML 15.1;Фиксируем протокол финального теста продаж;4;Сменить пример;Отказы оборудования и итоговая защита;https://niksoul1881.github.io/robotics-ai-/applied-ml/week-15-lesson-01/
+ML 15.2;Финальный тест: прогноз продаж на новых датах;4;Сменить пример;Отказы оборудования и итоговая защита;https://niksoul1881.github.io/robotics-ai-/applied-ml/week-15-lesson-02/
+ML 15.3;Построчный отчёт финального прогноза;4;Сменить пример;Отказы оборудования и итоговая защита;https://niksoul1881.github.io/robotics-ai-/applied-ml/week-15-lesson-03/
+ML 15.4;Воспроизводимый запуск проекта прогноза продаж;4;Сменить пример;Отказы оборудования и итоговая защита;https://niksoul1881.github.io/robotics-ai-/applied-ml/week-15-lesson-04/
+ML 15.5;Защита проекта: прогноз продаж и его ограничения;4;Сменить пример;Отказы оборудования и итоговая защита;https://niksoul1881.github.io/robotics-ai-/applied-ml/week-15-lesson-05/
+ML 16.1;Изображение как вектор: от пикселей к дефекту;6;Использовать основу;Проверить перенос на реальные снимки разных поверхностей;https://niksoul1881.github.io/robotics-ai-/applied-ml/week-16-lesson-01/
+ML 16.2;Скалярное произведение: ищем рисунок по шаблону;6;Использовать основу;Проверить перенос на реальные снимки разных поверхностей;https://niksoul1881.github.io/robotics-ai-/applied-ml/week-16-lesson-02/
+ML 16.3;Градиент: один шаг обучения на пикселях;6;Использовать основу;Проверить перенос на реальные снимки разных поверхностей;https://niksoul1881.github.io/robotics-ai-/applied-ml/week-16-lesson-03/
+ML 16.4;Размер шага: почему loss может качаться;6;Использовать основу;Проверить перенос на реальные снимки разных поверхностей;https://niksoul1881.github.io/robotics-ai-/applied-ml/week-16-lesson-04/
+ML 16.5;Практика: разделяем кадры по поверхностям;6;Использовать основу;Проверить перенос на реальные снимки разных поверхностей;https://niksoul1881.github.io/robotics-ai-/applied-ml/week-16-lesson-05/
+ML 17.1;Тензоры PyTorch: от двух кадров к двум оценкам;6;Использовать основу;Проверить перенос на реальные снимки разных поверхностей;https://niksoul1881.github.io/robotics-ai-/applied-ml/week-17-lesson-01/
+ML 17.2;Autograd: сверяем градиент PyTorch с расчётом руками;6;Использовать основу;Проверить перенос на реальные снимки разных поверхностей;https://niksoul1881.github.io/robotics-ai-/applied-ml/week-17-lesson-02/
+ML 17.3;Цикл обучения: SGD и контроль на новых кадрах;6;Использовать основу;Проверить перенос на реальные снимки разных поверхностей;https://niksoul1881.github.io/robotics-ai-/applied-ml/week-17-lesson-03/
+ML 17.4;Linear: где заканчиваются возможности одного слоя;6;Использовать основу;Проверить перенос на реальные снимки разных поверхностей;https://niksoul1881.github.io/robotics-ai-/applied-ml/week-17-lesson-04/
+ML 17.5;Практика с ReLU: сеть видит обе стороны, но теряет центр;6;Использовать основу;Проверить перенос на реальные снимки разных поверхностей;https://niksoul1881.github.io/robotics-ai-/applied-ml/week-17-lesson-05/
+ML 18.1;Обучаем MLP на пикселях и проверяем ложные тревоги;6;Использовать основу;Проверить перенос на реальные снимки разных поверхностей;https://niksoul1881.github.io/robotics-ai-/applied-ml/week-18-lesson-01/
+ML 18.2;Сдвиг царапины: одно окно или сканирование;6;Использовать основу;Проверить перенос на реальные снимки разных поверхностей;https://niksoul1881.github.io/robotics-ai-/applied-ml/week-18-lesson-02/
+ML 18.3;Conv2d: карта откликов, шаг и края;6;Использовать основу;Проверить перенос на реальные снимки разных поверхностей;https://niksoul1881.github.io/robotics-ai-/applied-ml/week-18-lesson-03/
+ML 18.4;Две карты откликов: максимум, среднее и шум;6;Использовать основу;Проверить перенос на реальные снимки разных поверхностей;https://niksoul1881.github.io/robotics-ai-/applied-ml/week-18-lesson-04/
+ML 18.5;Практика: правило, MLP и CNN на одних поверхностях;6;Использовать основу;Проверить перенос на реальные снимки разных поверхностей;https://niksoul1881.github.io/robotics-ai-/applied-ml/week-18-lesson-05/
+ML 19.1;Срезы качества: положение, длина и освещение;6;Использовать основу;Проверить перенос на реальные снимки разных поверхностей;https://niksoul1881.github.io/robotics-ai-/applied-ml/week-19-lesson-01/
+ML 19.2;Правка краёв: парный эксперимент и регрессии;6;Использовать основу;Проверить перенос на реальные снимки разных поверхностей;https://niksoul1881.github.io/robotics-ai-/applied-ml/week-19-lesson-02/
+ML 19.3;Контракт входа: почему нормализацию делают один раз;6;Использовать основу;Проверить перенос на реальные снимки разных поверхностей;https://niksoul1881.github.io/robotics-ai-/applied-ml/week-19-lesson-03/
+ML 19.4;Версия детектора: порог, формат и откат;6;Использовать основу;Проверить перенос на реальные снимки разных поверхностей;https://niksoul1881.github.io/robotics-ai-/applied-ml/week-19-lesson-04/
+ML 19.5;Практика: собираем проверяемое ядро детектора;6;Использовать основу;Проверить перенос на реальные снимки разных поверхностей;https://niksoul1881.github.io/robotics-ai-/applied-ml/week-19-lesson-05/
+ML 20.1;Первый HTTP API детектора;5;Использовать основу;Повторить на API модели отказов, добавить интеграционный тест;https://niksoul1881.github.io/robotics-ai-/applied-ml/week-20-lesson-01/
+ML 20.2;Контракт HTTP: OpenAPI и проверка живых ответов;5;Использовать основу;Повторить на API модели отказов, добавить интеграционный тест;https://niksoul1881.github.io/robotics-ai-/applied-ml/week-20-lesson-02/
+ML 20.3;Клиент детектора: прогноз, отказ и сетевой сбой;5;Использовать основу;Повторить на API модели отказов, добавить интеграционный тест;https://niksoul1881.github.io/robotics-ai-/applied-ml/week-20-lesson-03/
+ML 20.4;Smoke-тест: запускаем сервер и клиент как процессы;5;Использовать основу;Повторить на API модели отказов, добавить интеграционный тест;https://niksoul1881.github.io/robotics-ai-/applied-ml/week-20-lesson-04/
+ML 20.5;Практика: одна команда для четырёх уровней проверки;5;Использовать основу;Повторить на API модели отказов, добавить интеграционный тест;https://niksoul1881.github.io/robotics-ai-/applied-ml/week-20-lesson-05/
+ML 21.1;Первый Docker-образ детектора;5;Использовать основу;Повторить на API модели отказов, добавить интеграционный тест;https://niksoul1881.github.io/robotics-ai-/applied-ml/week-21-lesson-01/
+ML 21.2;Контейнерный smoke-тест: готовность, запрос и остановка;5;Использовать основу;Повторить на API модели отказов, добавить интеграционный тест;https://niksoul1881.github.io/robotics-ai-/applied-ml/week-21-lesson-02/
+ML 21.3;Идентификатор Docker-образа и сверка файлов;5;Использовать основу;Повторить на API модели отказов, добавить интеграционный тест;https://niksoul1881.github.io/robotics-ai-/applied-ml/week-21-lesson-03/
+ML 21.4;Два образа рядом: переключение и откат;5;Использовать основу;Повторить на API модели отказов, добавить интеграционный тест;https://niksoul1881.github.io/robotics-ai-/applied-ml/week-21-lesson-04/
+ML 21.5;Практика: локальная репетиция релиза в Docker;5;Использовать основу;Повторить на API модели отказов, добавить интеграционный тест;https://niksoul1881.github.io/robotics-ai-/applied-ml/week-21-lesson-05/
+ML 22.1;Журнал API: что произошло с запросом;5;Использовать основу;Повторить на API модели отказов, добавить интеграционный тест;https://niksoul1881.github.io/robotics-ai-/applied-ml/week-22-lesson-01/
+ML 22.2;Метрики API: отказы, тревоги и задержка;5;Использовать основу;Повторить на API модели отказов, добавить интеграционный тест;https://niksoul1881.github.io/robotics-ai-/applied-ml/week-22-lesson-02/
+ML 22.3;Сравнение окон: сигнал для расследования;5;Использовать основу;Повторить на API модели отказов, добавить интеграционный тест;https://niksoul1881.github.io/robotics-ai-/applied-ml/week-22-lesson-03/
+ML 22.4;Запоздавшие метки: от журнала к матрице ошибок;5;Использовать основу;Повторить на API модели отказов, добавить интеграционный тест;https://niksoul1881.github.io/robotics-ai-/applied-ml/week-22-lesson-04/
+ML 22.5;Практика: разбираем рост тревог без поспешного отката;5;Использовать основу;Повторить на API модели отказов, добавить интеграционный тест;https://niksoul1881.github.io/robotics-ai-/applied-ml/week-22-lesson-05/
+ML 23.1;Воспроизводимость: проверка из чистого Git-снимка;5;Использовать основу;Повторить на API модели отказов, добавить интеграционный тест;https://niksoul1881.github.io/robotics-ai-/applied-ml/week-23-lesson-01/
+ML 23.2;Карточка проекта: утверждения, проверки и ограничения;5;Использовать основу;Повторить на API модели отказов, добавить интеграционный тест;https://niksoul1881.github.io/robotics-ai-/applied-ml/week-23-lesson-02/
+ML 23.3;Демонстрация проекта: верный ответ, промах и отказ;5;Использовать основу;Повторить на API модели отказов, добавить интеграционный тест;https://niksoul1881.github.io/robotics-ai-/applied-ml/week-23-lesson-03/
+ML 23.4;Передача проекта: как другой человек повторит результат;5;Использовать основу;Повторить на API модели отказов, добавить интеграционный тест;https://niksoul1881.github.io/robotics-ai-/applied-ml/week-23-lesson-04/
+ML 23.5;Практика: полный повтор из одного коммита;5;Использовать основу;Повторить на API модели отказов, добавить интеграционный тест;https://niksoul1881.github.io/robotics-ai-/applied-ml/week-23-lesson-05/
+ML 24.1;Приёмка проекта: учебный сервис и границы пилота;5;Использовать основу;Повторить на API модели отказов, добавить интеграционный тест;https://niksoul1881.github.io/robotics-ai-/applied-ml/week-24-lesson-01/
+ML 24.2;Независимый test: не пропустить край за средней метрикой;5;Использовать основу;Повторить на API модели отказов, добавить интеграционный тест;https://niksoul1881.github.io/robotics-ai-/applied-ml/week-24-lesson-02/
+ML 24.3;Защита двух проектов: продажи и визуальные дефекты;5;Сменить пример;Отказы оборудования и итоговая защита;https://niksoul1881.github.io/robotics-ai-/applied-ml/week-24-lesson-03/
+ML 24.4;Итоговая самопроверка навыков;5;Использовать основу;Повторить на API модели отказов, добавить интеграционный тест;https://niksoul1881.github.io/robotics-ai-/applied-ml/week-24-lesson-04/
+ML 24.5;Финал: два проекта и следующий самостоятельный цикл;5;Сменить пример;Отказы оборудования и итоговая защита;https://niksoul1881.github.io/robotics-ai-/applied-ml/week-24-lesson-05/
