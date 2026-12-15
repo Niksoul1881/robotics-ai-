@@ -1,1 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 220"><title>Разные исходы в проверке</title><rect width="760" height="220" rx="14" fill="#eef5fb"/><g font-family="Arial,sans-serif" fill="#172944"><text x="30" y="46" font-size="25" font-weight="bold">Разные исходы в проверке</text><rect x="30" y="65" width="700" height="35" rx="7" fill="#fff"/><text x="46" y="89" font-size="19">Пять эталонных ответов</text><rect x="30" y="109" width="700" height="35" rx="7" fill="#fff"/><text x="46" y="133" font-size="19">Один отказ API</text><rect x="30" y="153" width="700" height="35" rx="7" fill="#cce2fb"/><text x="46" y="177" font-size="19">Один адрес без слушателя</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="224" viewBox="0 0 640 224" font-family="system-ui, sans-serif" font-size="21" fill="#eefaff">
+  <title>Что попадает в отчёт о 100 кадрах</title>
+  <defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5 0 7Z" fill="#90d5db"/></marker></defs>
+  <rect width="640" height="224" rx="20" fill="#0b283c"/>
+  <text x="30" y="40" font-size="26" font-weight="700">Что попадает в отчёт о 100 кадрах</text>
+  <rect x="30" y="69" width="440.8" height="32" fill="#3ba199"/><rect x="470.8" y="69" width="63.8" height="32" fill="#afdfe0"/><rect x="534.6" y="69" width="75.4" height="32" fill="#e1a97b"/><text x="30" y="136" font-size="17" fill="#a9d8de">76 с классом 0  ·  11 с классом 1  ·  13 без класса</text><text x="30" y="169" font-size="17" fill="#a9d8de">Без класса: 5 отказов, 6 сбоев связи и 2 ответа вне контракта.</text><text x="30" y="199" font-size="17" fill="#a9d8de">Покрытие: 87 / 100. Положительные среди прогнозов: 11 / 87.</text>
+</svg>

@@ -1,1 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 220"><title>Успех может содержать класс 0</title><rect width="760" height="220" rx="14" fill="#eef5fb"/><g font-family="Arial,sans-serif" fill="#172944"><text x="30" y="46" font-size="25" font-weight="bold">Успех может содержать класс 0</text><rect x="30" y="65" width="700" height="35" rx="7" fill="#fff"/><text x="46" y="89" font-size="19">HTTP 200</text><rect x="30" y="109" width="700" height="35" rx="7" fill="#fff"/><text x="46" y="133" font-size="19">model, score, label</text><rect x="30" y="153" width="700" height="35" rx="7" fill="#cce2fb"/><text x="46" y="177" font-size="19">label=0 — обработанная норма</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="198" viewBox="0 0 640 198" font-family="system-ui, sans-serif" font-size="21" fill="#eefaff">
+  <title>Ровный кадр: класс 0</title>
+  <defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5 0 7Z" fill="#90d5db"/></marker></defs>
+  <rect width="640" height="198" rx="20" fill="#0b283c"/>
+  <text x="30" y="40" font-size="26" font-weight="700">Ровный кадр: класс 0</text>
+  <rect x="28" y="78" width="148" height="54" rx="14" fill="#13445a"/><text x="102" y="112" text-anchor="middle">HTTP 200</text><path d="M179 105 L215 105" stroke="#90d5db" stroke-width="2.5" marker-end="url(#arrow)"/><rect x="219" y="78" width="391" height="54" rx="14" fill="#13445a"/><text x="414.5" y="112" text-anchor="middle">contrast-a  ·  score 0.0  ·  label 0</text><text x="30" y="166" font-size="17" fill="#a9d8de">Число 0 — сохранённый результат вызова.</text>
+</svg>

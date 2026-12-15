@@ -1,1 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 220"><title>Ответ с отказом</title><rect width="760" height="220" rx="14" fill="#eef5fb"/><g font-family="Arial,sans-serif" fill="#172944"><text x="30" y="46" font-size="25" font-weight="bold">Ответ с отказом</text><rect x="30" y="65" width="700" height="35" rx="7" fill="#fff"/><text x="46" y="89" font-size="19">HTTP 422</text><rect x="30" y="109" width="700" height="35" rx="7" fill="#fff"/><text x="46" y="133" font-size="19">error=invalid_frame</text><rect x="30" y="153" width="700" height="35" rx="7" fill="#cce2fb"/><text x="46" y="177" font-size="19">предсказания нет</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="202" viewBox="0 0 640 202" font-family="system-ui, sans-serif" font-size="21" fill="#eefaff">
+  <title>Сервер отклонил кадр</title>
+  <defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5 0 7Z" fill="#90d5db"/></marker></defs>
+  <rect width="640" height="202" rx="20" fill="#0b283c"/>
+  <text x="30" y="40" font-size="26" font-weight="700">Сервер отклонил кадр</text>
+  <rect x="28" y="79" width="169" height="54" rx="14" fill="#13445a"/><text x="112.5" y="113" text-anchor="middle">Пустой массив</text><path d="M199 106 L237 106" stroke="#90d5db" stroke-width="2.5" marker-end="url(#arrow)"/><rect x="241" y="79" width="369" height="54" rx="14" fill="#13445a"/><text x="425.5" y="113" text-anchor="middle">HTTP 422  ·  invalid_frame</text><text x="30" y="168" font-size="17" fill="#a9d8de">Есть статус и причина. Поле класса остаётся пустым.</text>
+</svg>
