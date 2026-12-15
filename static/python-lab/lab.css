@@ -1,3 +1,4 @@
+@media(max-width:850px){body header:has(#lesson-return) .brand{display:none}body header #lesson-return{line-height:1.15;max-width:130px}}
 *{box-sizing:border-box}
 :root{color-scheme:dark;--ice:#81f1dc;--muted:#a0b1bc;--line:#27353d;--gold:#ffb36b}
 body{margin:0;background:#0c141b;color:#eff6f8;font:16px/1.5 system-ui,sans-serif}

@@ -16,16 +16,7 @@
         <nav>
             <ul class="lesson-nav">
                 {{ if eq .Section "applied-ml" }}
-                  <li><a class="lesson-nav-link" href="#marshrut"><strong>Маршрут ML Engineer</strong></a></li>
-                  <li><a class="lesson-nav-link" href="{{ "python-lab/" | relURL }}"><strong>3D-лаборатория Python</strong></a></li>
-                  <li><a class="lesson-nav-link" href="#praktika-01">Практика по электросети</a></li>
-                  <li><a class="lesson-nav-link" href="#month-one">Первый месяц</a></li>
-                  {{ range $i, $label := slice "Основы" "Нейросети" "Специализация" }}
-                  <li><a class="lesson-nav-link" href="#year-{{ add $i 1 }}">Год {{ add $i 1 }} · {{ $label }}</a></li>
-                  {{ end }}
-                  {{ range (where .RegularPagesRecursive "Params.kind_ml" "!=" nil).ByWeight }}
-                  <li class="lesson-nav-item"><a class="lesson-nav-link" href="{{ .RelPermalink }}"><span class="lesson-number">{{ .Weight }}</span><span>{{ .Title }}</span></a></li>
-                  {{ end }}
+                  {{ partial "ml-sidebar.html" . }}
                 {{ else }}
                 <!-- Числовая сортировка по номеру урока (не по строке — иначе 100 встаёт раньше 76) -->
                 {{ $items := slice }}
@@ -59,7 +50,6 @@
     <!-- Контент -->
     <div class="lesson-list-content">
         <div class="lesson-list-container">
-            {{ if eq .Section "applied-ml" }}{{ partial "applied-ml-navigation.html" . }}{{ end }}
             <h1>{{ .Title }}</h1>
             {{ if ne .Section "applied-ml" }}<p class="subtitle">{{ .Params.description }}</p>{{ end }}
 

@@ -1,0 +1,42 @@
+{{ $home := (site.GetPage "/applied-ml").RelPermalink }}
+<div class="ml-bar">
+  <a class="ml-brand" href="{{ $home }}" data-course-entry><svg width="29" height="31" viewBox="0 0 32 34" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M16 2 29 10V24L16 32 3 24V10Z"/><path d="m3 10 13 8 13-8M16 18v14M10 6l13 8v7"/></svg>ML Engineer</a>
+  <nav aria-label="Курс ML Engineer">
+    <a href="{{ $home }}">Обзор курса</a>
+    <a href="{{ $home }}#month-one">Первый месяц</a>
+    <a href="{{ $home }}#year-1">План на три года</a>
+    <a class="ml-lab-button" href="{{ "python-lab/" | relURL }}">3D-лаборатория<span> Python</span></a>
+  </nav>
+</div>
+<script>
+document.addEventListener('DOMContentLoaded',()=>{
+  const sidebar=document.getElementById('lessonSidebar');
+  const current=sidebar?.querySelector('[aria-current="page"]');
+  if(current && current.offsetTop+current.offsetHeight>sidebar.clientHeight) sidebar.scrollTop=current.offsetTop-sidebar.clientHeight/2;
+  const toggle=document.getElementById('lessonSidebarToggle');
+  const close=document.getElementById('lessonSidebarClose');
+  if(toggle && close){
+    document.querySelector('.ml-bar').insertBefore(toggle,document.querySelector('.ml-bar nav'));
+    toggle.setAttribute('aria-controls','lessonSidebar');
+    toggle.setAttribute('aria-expanded','false');
+    toggle.addEventListener('click',()=>{
+      toggle.setAttribute('aria-expanded','true');
+      close.focus();
+    });
+    close.setAttribute('aria-label','Закрыть список занятий');
+    close.addEventListener('click',()=>{toggle.setAttribute('aria-expanded','false');toggle.focus();});
+    sidebar.addEventListener('click',e=>{if(e.target.closest('a'))toggle.setAttribute('aria-expanded','false');});
+    document.addEventListener('keydown',e=>{if(e.key==='Escape'&&sidebar.classList.contains('active'))close.click();});
+  }
+  const archive=document.getElementById('archive');
+  function openArchive(){if(location.hash==='#archive'&&archive)archive.open=true;}
+  openArchive();window.addEventListener('hashchange',openArchive);
+  if(location.pathname.includes('/engineer/')){
+    for(const a of document.querySelectorAll('a[href$="/python-lab/"]')){
+      const url=new URL(a.href);
+      url.searchParams.set('lesson',location.pathname.split('/').filter(Boolean).pop());
+      a.href=url;
+    }
+  }
+});
+</script>

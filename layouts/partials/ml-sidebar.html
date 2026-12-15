@@ -1,0 +1,20 @@
+{{ $home := site.GetPage "/applied-ml" }}
+{{ $items := (where $home.RegularPagesRecursive "Params.kind_ml" "!=" nil).ByWeight }}
+{{ $labels := dict "grid-linear" "Первый прогноз нагрузки" "grid-reader" "Две станции и время" "grid-sql" "Проверка данных в SQL" "grid-index" "Пропуски в pandas" "grid-charts" "Графики ошибок" "grid-lags" "Сравнение прогнозов" "grid-audit" "Утечка данных" "grid-project" "Проект по электросети" "grid-exam" "Контрольная и защита" "river" "Списки и функции Python" "station-pairs" "Две метеостанции" }}
+<li><a class="ml-overview" href="{{ $home.RelPermalink }}" {{ if eq .RelPermalink $home.RelPermalink }}aria-current="page"{{ end }}>Обзор курса</a></li>
+<li><a class="ml-sim" href="{{ "python-lab/" | relURL }}">3D-лаборатория Python <span>→</span></a></li>
+<li><a class="ml-overview" href="{{ $home.RelPermalink }}#praktika-01">Входная практика</a></li>
+{{ $prev := "" }}
+{{ range $items }}
+  {{ $week := printf "%v.%v" .Params.stage .Params.week }}
+  {{ if ne $week $prev }}<li class="ml-week-heading">Неделя {{ .Params.week }}</li>{{ end }}
+  {{ $prev = $week }}
+  <li><a href="{{ .RelPermalink }}" class="ml-unit-link" title="{{ .Title }}" {{ if eq .RelPermalink $.RelPermalink }}aria-current="page"{{ end }}>
+    <span>{{ .Weight }}</span><div>{{ index $labels .File.BaseFileName | default .Title }}
+    <small>{{ index (dict "core" "Урок" "lab" "Практика" "project" "Проект" "exam" "Контрольная" "intro" "Введение") .Params.kind_ml }} · {{ .Params.duration }} мин</small></div>
+  </a></li>
+{{ end }}
+<li class="ml-week-heading">Другие разделы</li>
+<li><a class="ml-overview" href="{{ $home.RelPermalink }}#year-1">План на три года</a></li>
+<li><a class="ml-overview" href="{{ $home.RelPermalink }}#archive">Архив курса</a></li>
+<li><a class="ml-overview" href="{{ site.Home.RelPermalink }}">← Промышленный ML</a></li>

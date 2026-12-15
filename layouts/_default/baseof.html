@@ -662,8 +662,12 @@
     {{ partial "math.html" . }}
     {{ if eq .Section "applied-ml" }}<link rel="stylesheet" href="{{ "css/applied-ml-course.css" | relURL }}">{{ end }}
 </head>
-<body>
+{{ $learning := and (eq .Section "applied-ml") (or .Params.kind_ml (eq .RelPermalink (site.GetPage "/applied-ml").RelPermalink)) }}
+<body{{ if $learning }} class="ml-learning"{{ end }}>
     <header class="site-header">
+        {{ if $learning }}
+        {{ partial "ml-top.html" . }}
+        {{ else }}
         <div class="header-container">
             <a href="/" class="logo">
                 <svg class="logo-icon" width="28" height="28" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><rect width="512" height="512" rx="96" fill="#111"/><polygon points="256,74 400,162 400,350 256,438 112,350 112,162" fill="none" stroke="#fff" stroke-width="48" stroke-linejoin="round"/><circle cx="256" cy="256" r="66" fill="#EA580C"/></svg>
@@ -696,6 +700,7 @@
                 </li>
             </ul>
         </div>
+        {{ end }}
     </header>
     
     <main>

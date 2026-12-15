@@ -1,4 +1,15 @@
 const $=id=>document.getElementById(id);
+const fromLesson=new URLSearchParams(location.search).get('lesson');
+if(fromLesson && /^[a-z0-9-]+$/.test(fromLesson)){
+  const link=$('lesson-return');
+  link.href='../applied-ml/engineer/'+fromLesson+'/';
+  link.hidden=false;
+  document.querySelector('.division').replaceWith(link);
+  link.style.cssText='font-size:14px;font-weight:600';
+  if(document.referrer && new URL(document.referrer).href.split(/[?#]/)[0]===link.href && history.length>1){
+    link.onclick=e=>{if(!e.ctrlKey&&!e.metaKey&&!e.shiftKey){e.preventDefault();history.back();}};
+  }
+}
 let xs=[80,84,92],step=0,scene,sound=false,audio,topView=false;
 function beep(freq=520){
   if(!sound)return;

@@ -22,6 +22,9 @@
 
         <nav>
             <ul class="lesson-nav">
+                {{ if .Params.kind_ml }}
+                {{ partial "ml-sidebar.html" . }}
+                {{ else }}
                 <!-- Числовая сортировка по номеру урока (не по строке — иначе 100 встаёт раньше 76) -->
                 {{ $items := slice }}
                 {{ range .CurrentSection.RegularPages }}
@@ -47,6 +50,7 @@
                             <span>{{ $p.Title }}</span>
                         </a>
                     </li>
+                {{ end }}
                 {{ end }}
             </ul>
         </nav>

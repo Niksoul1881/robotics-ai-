@@ -1,3 +1,54 @@
+.ml-learning .ml-bar,.ml-learning .lesson-layout {width:100%;max-width:1320px;margin:0 auto}
+.ml-learning .ml-bar,.ml-bar nav,.ml-brand,.ml-sim,.ml-unit-link{display:flex;align-items:center}
+.ml-learning .ml-bar{height:72px;justify-content:space-between;padding:0 22px}
+.ml-bar nav{gap:26px}
+.ml-learning .ml-bar a,.ml-learning .lesson-nav a{text-decoration:none;color:#243945;font-size:15px;font-weight:600}
+.ml-learning .ml-bar .ml-brand{gap:10px;font-size:22px;font-weight:800;letter-spacing:-.6px}
+.ml-brand svg{color:#087368}
+.ml-learning .ml-bar a:hover,.ml-learning .lesson-nav a:hover{color:#075f57;background:#edf8f5}
+.ml-learning .ml-bar .ml-lab-button{display:inline-block;background:#0e514d;border-radius:10px;color:white;padding:11px 17px}
+.ml-learning .ml-bar .ml-lab-button:hover{background:#096961;color:white}
+.ml-learning .lesson-layout{background:#fff}
+.ml-learning .lesson-layout>.lesson-list-content,.ml-learning .lesson-layout>.lesson-content{min-width:0;max-width:1000px;padding:32px clamp(32px,4vw,70px);flex:1}
+.ml-learning .lesson-list-container{max-width:none;text-align:left}
+.ml-learning .lesson-list-container>h1{font-size:clamp(28px,3vw,40px);margin:0 0 20px}
+.ml-learning .lesson-title{font-size:clamp(29px,3vw,41px);line-height:1.15}
+.ml-learning .applied-ml-navigation{align-items:center;gap:14px;color:#526671;font-size:15px;margin-bottom:16px}
+.ml-learning .applied-ml-navigation a{color:#09695e;font-weight:700}
+.ml-learning .lesson-sidebar{background:#f8fafb}
+.ml-learning .lesson-nav{margin:0;padding:0}
+.ml-learning .lesson-nav a{line-height:1.35;display:flex;padding:10px 12px;gap:11px;border-radius:10px;font-size:14px}
+.ml-learning .lesson-nav .ml-sim{color:#056859;justify-content:space-between;border:1px solid #b1dbd0;background:#effbf7;margin:4px 0}
+.ml-learning .lesson-nav a[aria-current=page]{background:#11373f;color:#fff}
+.ml-learning .ml-unit-link span{font-size:13px;border-radius:7px;background:#e6eeef;color:#33545a;min-width:29px;padding:5px;text-align:center}
+.ml-learning .ml-unit-link[aria-current=page] span{background:#a5efd9;color:#11373f}
+.ml-learning .ml-unit-link small{display:block;color:#546572;font-size:12px;margin-top:3px;font-weight:500}
+.ml-learning .ml-unit-link[aria-current=page] small{color:#b4d7d4}
+.ml-learning .ml-week-heading{font-size:12px;letter-spacing:.08em;text-transform:uppercase;font-weight:750;color:#516471;padding:18px 12px 6px}
+@media(min-width:1025px){
+  .ml-learning .lesson-sidebar{top:72px;width:304px;padding:20px 16px;height:calc(100vh - 72px);max-height:calc(100vh - 72px);align-self:flex-start;scrollbar-width:thin}
+}
+@media(max-width:1024px){
+  .ml-learning .ml-bar nav a:not(.ml-lab-button){display:none}
+  .ml-learning .lesson-layout>.lesson-list-content,.ml-learning .lesson-layout>.lesson-content{padding:24px 18px}
+  .ml-learning .lesson-sidebar{padding:0;max-height:100dvh}
+  .ml-learning .lesson-sidebar nav{padding:12px 18px 48px}
+  .ml-learning .lesson-sidebar-toggle{background:#10373f;color:white}
+}
+@media(max-width:600px){
+  .ml-learning .ml-bar{padding:0 13px;height:60px}
+  .ml-learning .ml-bar .ml-brand{font-size:17px;gap:6px}
+  .ml-brand svg{width:22px}
+  .ml-learning .ml-bar .ml-lab-button{font-size:13px;padding:10px}
+  .ml-lab-button span{display:none}
+  .ml-learning .applied-ml-navigation{font-size:13px;gap:8px}
+}
+.ml-learning .ml-bar .lesson-sidebar-toggle{position:static;inset:auto;box-shadow:none;background:#edf6f5;color:#0e514d;border-radius:9px;min-height:40px;padding:8px 10px;gap:6px;align-items:center;font-size:13px}
+@media(max-width:440px){
+  .ml-bar .ml-brand svg,.ml-bar .lesson-sidebar-toggle span:first-child{display:none}
+  .ml-learning .ml-bar .ml-brand{font-size:15px}
+  .ml-learning .ml-bar .ml-lab-button,.ml-learning .ml-bar .lesson-sidebar-toggle{font-size:12px;padding:9px 7px}
+}
 .applied-ml-navigation {
     display: flex;
     flex-wrap: wrap;
