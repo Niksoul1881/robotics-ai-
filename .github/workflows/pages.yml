@@ -42,6 +42,7 @@ jobs:
           python -m pip install --only-binary=:all: -r practice/grid-linear/requirements.txt
           python scripts/test_grid_linear.py
           python scripts/grid_reader_bundle.py
+          python scripts/grid_sql_bundle.py
       - name: Сборка
         run: hugo --baseURL "https://niksoul1881.github.io/robotics-ai-/"
       - name: Ссылки под подпапку

@@ -1,0 +1,45 @@
+<form class="grid-lab" data-counts>
+  <h3>Тренажёр. Посчитай до запуска SQL</h3>
+  <p>В календаре один час. <span data-case></span> Соединяем календарь слева с показаниями по времени.</p>
+  <fieldset>
+    <legend>Сколько получится после LEFT JOIN?</legend>
+    {{ range slice "COUNT(*)" "COUNT(r.ts)" "COUNT(r.mw)" }}
+      <label style="display:block;margin:.65rem 0">{{ . }} <input type="number" min="0" step="1" required style="width:5em;padding:.35em;font:inherit"></label>
+    {{ end }}
+  </fieldset>
+  <button type="submit">Проверить</button>
+  <button type="button" disabled>Дальше</button>
+  <output style="display:block;margin-top:.7rem" aria-live="polite"></output>
+</form>
+<script>
+(() => {
+  const box = document.currentScript.previousElementSibling;
+  const cases = [
+    ['Прибор не прислал ни одной строки.', [1,0,0], 'Календарь сохранил строку. Оба поля справа пусты.'],
+    ['Пришла одна запись с пустой мощностью.', [1,1,0], 'Время справа есть, число отсутствует.'],
+    ['Пришли две записи с мощностью 7 и 7 МВт.', [2,2,2], 'Повторы тоже считаются. Обе строки содержат число.'],
+    ['Пришли две записи. В одной 0 МВт, в другой нет числа.', [2,2,1], 'Ноль считается значением. У второй строки есть лишь время.']
+  ];
+  const inputs = [...box.querySelectorAll('input')];
+  const next = box.querySelector('[type=button]');
+  const out = box.querySelector('output');
+  let i = 0;
+  function show() {
+    box.reset();
+    box.querySelector('[data-case]').textContent = cases[i][0];
+    out.textContent = '';
+    next.disabled = true;
+    next.textContent = i === cases.length-1 ? 'Ещё раз' : 'Дальше';
+  }
+  box.addEventListener('input', () => { next.disabled = true; out.textContent = ''; });
+  box.addEventListener('submit', event => {
+    event.preventDefault();
+    const wrong = inputs.findIndex((e,j) => e.valueAsNumber !== cases[i][1][j]);
+    next.disabled = wrong >= 0;
+    out.textContent = wrong < 0 ? 'Верно · '+(i+1)+' из 4. '+cases[i][2] :
+      ['Посчитай строки результата, включая оставшуюся строку календаря.', 'Сколько раз заполнено время справа?', 'Сосчитай все непустые значения, включая нули и повторы.'][wrong];
+  });
+  next.addEventListener('click', () => { i = (i+1)%cases.length; show(); inputs[0].focus(); });
+  show();
+})();
+</script>
