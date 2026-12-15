@@ -1,1 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 220"><title>Линейный слой для одного кадра</title><rect width="760" height="220" rx="14" fill="#eef5fb"/><g font-family="Arial,sans-serif" fill="#172944"><text x="30" y="46" font-size="25" font-weight="bold">Линейный слой для одного кадра</text><rect x="30" y="65" width="700" height="35" rx="7" fill="#fff"/><text x="46" y="89" font-size="19">x слева × 2 + x справа × (−2)</text><rect x="30" y="109" width="700" height="35" rx="7" fill="#fff"/><text x="46" y="133" font-size="19">прибавляем смещение −0,25</text><rect x="30" y="153" width="700" height="35" rx="7" fill="#cce2fb"/><text x="46" y="177" font-size="19">для правой царапины: z = 0,75</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 260" role="img">
+  <title>Из чего складывается логит A</title>
+  <rect x="0" y="0" width="640" height="260" fill="#f3f6fa" rx="14"/>
+  <g font-family="Arial, sans-serif" fill="#111827" font-size="21">
+    <text x="24" y="46" font-size="28" font-weight="700">Из чего складывается логит A</text>
+    <rect x="24" y="77" width="190" height="103" fill="#dbeafe" rx="7" stroke="#64748b"/><text x="119" y="104" text-anchor="middle" font-size="17">Левая яркость</text><text x="119" y="137" text-anchor="middle" >2 × 0,75</text><text x="119" y="166" text-anchor="middle" font-weight="700">+1,50</text>
+<rect x="222" y="77" width="190" height="103" fill="#dbeafe" rx="7" stroke="#64748b"/><text x="317" y="104" text-anchor="middle" font-size="17">Правая яркость</text><text x="317" y="137" text-anchor="middle" >−2 × 0,25</text><text x="317" y="166" text-anchor="middle" font-weight="700">−0,50</text>
+<rect x="420" y="77" width="190" height="103" fill="#dbeafe" rx="7" stroke="#64748b"/><text x="515" y="104" text-anchor="middle" font-size="17">Смещение</text><text x="515" y="137" text-anchor="middle" >b</text><text x="515" y="166" text-anchor="middle" font-weight="700">−0,25</text><text x="320" y="222" text-anchor="middle" font-size="24" font-weight="700">1,50 − 0,50 − 0,25 = 0,75</text>
+  </g>
+</svg>
