@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="242" viewBox="0 0 460 242">
+<rect width="460" height="242" fill="#f1f7f6" rx="14"/>
+<g font-family="Arial,sans-serif" fill="#103441" font-size="18">
+<text x="20" y="29" font-weight="bold">Пары перекрываются</text>
+<text x="20" y="62">Индекс i</text>
+<text x="127" y="62">Слева, см</text>
+<text x="245" y="62">Справа</text>
+<text x="351" y="62">Разность</text>
+<rect x="10" y="75" width="440" height="32" fill="#d9ede8" rx="6"/>
+<text x="20" y="98">1</text>
+<text x="127" y="98">80</text>
+<text x="245" y="98">84</text>
+<text x="351" y="98">+4 см</text>
+<text x="20" y="134">2</text>
+<text x="127" y="134">84</text>
+<text x="245" y="134">92</text>
+<text x="351" y="134">+8 см</text>
+<rect x="10" y="147" width="440" height="32" fill="#d9ede8" rx="6"/>
+<text x="20" y="170">3</text>
+<text x="127" y="170">92</text>
+<text x="245" y="170">104</text>
+<text x="351" y="170">+12 см</text>
+<text x="20" y="206">4</text>
+<text x="127" y="206">104</text>
+<text x="245" y="206">104</text>
+<text x="351" y="206">+0 см</text>
+<text x="20" y="232" font-size="15">Учебные данные · время UTC</text>
+</g></svg>

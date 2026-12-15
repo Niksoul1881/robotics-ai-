@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="206" viewBox="0 0 460 206">
+<rect width="460" height="206" fill="#f1f7f6" rx="14"/>
+<g font-family="Arial,sans-serif" fill="#103441" font-size="18">
+<text x="20" y="29" font-weight="bold">Два возможных хода воды</text>
+<text x="20" y="62">Час</text>
+<text x="127" y="62">Видим</text>
+<text x="245" y="62">Путь 1</text>
+<text x="351" y="62">Путь 2</text>
+<rect x="10" y="75" width="440" height="32" fill="#d9ede8" rx="6"/>
+<text x="20" y="98">8</text>
+<text x="127" y="98">92 см</text>
+<text x="245" y="98">92</text>
+<text x="351" y="98">92</text>
+<text x="20" y="134">9</text>
+<text x="127" y="134">—</text>
+<text x="245" y="134">98</text>
+<text x="351" y="134">104</text>
+<rect x="10" y="147" width="440" height="32" fill="#d9ede8" rx="6"/>
+<text x="20" y="170">10</text>
+<text x="127" y="170">104 см</text>
+<text x="245" y="170">104</text>
+<text x="351" y="170">104</text>
+<text x="20" y="196" font-size="15">Учебные данные · время UTC</text>
+</g></svg>

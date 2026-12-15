@@ -1,0 +1,26 @@
+<form id="river-gap" class="grid-lab" hidden novalidate>
+  <label>Уровень в 09:00, см <input type="number" step="1" min="-1000" max="1000" required value="99"></label>
+  <p>Введи целое число от −1000 до 1000.</p>
+  <button type="submit">Проверить</button>
+  <button type="reset">Сначала</button>
+  <p><output aria-live="polite"></output></p>
+</form>
+<script>
+(() => {
+  const f = document.currentScript.previousElementSibling;
+  const x = f.querySelector('input'), out = f.querySelector('output');
+  f.hidden = false;
+  function show() {
+    if (!x.validity.valid) {
+      out.textContent = 'Нужно целое число от −1000 до 1000 см.';
+      return;
+    }
+    const a = x.valueAsNumber - 92, b = 104 - x.valueAsNumber;
+    const mark = n => n >= 7 ? 'проверить' : 'ниже порога';
+    out.textContent = '09:00 · ' + a + ' см, ' + mark(a) + '. 10:00 · ' + b + ' см, ' + mark(b) + '. Сумма изменений равна 12 см.';
+  }
+  f.addEventListener('submit', e => { e.preventDefault(); show(); });
+  x.addEventListener('input', show);
+  f.addEventListener('reset', () => { out.textContent = ''; });
+})();
+</script>
