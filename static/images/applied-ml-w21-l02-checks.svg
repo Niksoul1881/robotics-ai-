@@ -1,1 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 220"><title>Проверка поведения через порт</title><rect width="760" height="220" rx="14" fill="#eef5fb"/><g font-family="Arial,sans-serif" fill="#172944"><text x="30" y="46" font-size="25" font-weight="bold">Проверка поведения через порт</text><rect x="30" y="65" width="700" height="36" rx="7" fill="#fff"/><text x="46" y="89" font-size="19">Пять эталонов: балл, класс, версия</text><rect x="30" y="109" width="700" height="36" rx="7" fill="#fff"/><text x="46" y="133" font-size="19">Неверный кадр: 422</text><rect x="30" y="153" width="700" height="36" rx="7" fill="#cce2fb"/><text x="46" y="177" font-size="19">Ни один отказ не даёт класс</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="220" viewBox="0 0 640 220" font-family="system-ui, sans-serif" font-size="21" fill="#eefaff">
+  <title>Прогноз и отказ через один порт</title>
+  <defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5 0 7Z" fill="#90d5db"/></marker></defs>
+  <rect width="640" height="220" rx="20" fill="#0b283c"/>
+  <text x="30" y="40" font-size="26" font-weight="700">Прогноз и отказ через один порт</text>
+  <rect x="27" y="68" width="205" height="54" rx="14" fill="#13445a"/><text x="129.5" y="102" text-anchor="middle">Пять кадров</text><text x="250" y="102" >Версия · балл · класс</text><rect x="27" y="139" width="205" height="54" rx="14" fill="#13445a"/><text x="129.5" y="173" text-anchor="middle">Пустая матрица</text><text x="250" y="173" >422 · invalid_frame</text>
+</svg>

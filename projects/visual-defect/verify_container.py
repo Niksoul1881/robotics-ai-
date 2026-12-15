@@ -5,6 +5,7 @@ import json
 from pathlib import Path
 import re
 import subprocess
+import sys
 from time import monotonic, sleep
 from unittest import TestCase
 
@@ -36,7 +37,8 @@ def wait_ready(cid, model):
         try:
             status, health = get_health(port)
             if status == 200:
-                check.assertEqual(health, {"status": "ok", "model": model})
+                if health != {"status": "ok", "model": model}:
+                    raise RuntimeError(f"unexpected /health reply: {health!r}, expected model {model!r}")
                 return port
         except (OSError, HTTPException, ValueError):
             pass
@@ -44,18 +46,18 @@ def wait_ready(cid, model):
             raise RuntimeError(f"health timeout; logs: {docker('logs', cid)}")
         sleep(0.15)
 
-def run(image):
+def run(image, *, expected_model="contrast-a"):
     check = TestCase()
     cases = json.loads((ROOT / "fixtures.json").read_text(encoding="utf-8"))
     cid = docker("run", "-d", "-p", "127.0.0.1::8000", image)
     stopped = False
     try:
-        port = wait_ready(cid, "contrast-a")
-        print("container health: 200 contrast-a")
+        port = wait_ready(cid, expected_model)
+        print(f"container health: 200 {expected_model}")
 
         for case in cases:
             result = predict_remote("127.0.0.1", port, case["pixels"])
-            check.assertEqual(result.model, "contrast-a")
+            check.assertEqual(result.model, expected_model, msg=case["id"])
             check.assertEqual(result.label, case["label"])
             check.assertAlmostEqual(result.score, case["score"], delta=1e-12)
         print(f"container predictions: {len(cases)}/{len(cases)}")
@@ -72,9 +74,16 @@ def run(image):
         print("container stopped: exit=0")
     finally:
         docker("rm", *([] if stopped else ["-f"]), cid)
-    print("test container removed")
+        print("test container removed", flush=True)
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("--image", default="visual-defect-course:local")
-    run(parser.parse_args().image)
+    parser.add_argument("--expect-model", default="contrast-a",
+                        help="require this model in health and prediction responses")
+    args = parser.parse_args()
+    try:
+        run(args.image, expected_model=args.expect_model)
+    except RuntimeError as exc:
+        print(f"container check failed: {exc}", file=sys.stderr)
+        sys.exit(1)
