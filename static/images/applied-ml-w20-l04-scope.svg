@@ -1,1 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 220"><title>Два кадра проверяют упаковку запуска</title><rect width="760" height="220" rx="14" fill="#eef5fb"/><g font-family="Arial,sans-serif" fill="#172944"><text x="30" y="46" font-size="25" font-weight="bold">Два кадра проверяют упаковку запуска</text><rect x="30" y="65" width="700" height="36" rx="7" fill="#fff"/><text x="46" y="89" font-size="19">правильная команда должна стартовать</text><rect x="30" y="109" width="700" height="36" rx="7" fill="#fff"/><text x="46" y="133" font-size="19">оценка качества требует других данных</text><rect x="30" y="153" width="700" height="36" rx="7" fill="#cce2fb"/><text x="46" y="177" font-size="19">Docker ещё не участвует</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="235" viewBox="0 0 640 235" font-family="system-ui, sans-serif" font-size="21" fill="#eefaff">
+  <title>Два прогона smoke-теста</title>
+  <defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5 0 7Z" fill="#90d5db"/></marker></defs>
+  <rect width="640" height="235" rx="20" fill="#0b283c"/>
+  <text x="30" y="40" font-size="26" font-weight="700">Два прогона smoke-теста</text>
+  <rect x="28" y="69" width="166" height="54" rx="14" fill="#13445a"/><text x="111" y="103" text-anchor="middle">Штатный</text><text x="214" y="104" >Запуск → прогноз → отказ → выход</text><rect x="28" y="142" width="166" height="54" rx="14" fill="#13445a"/><text x="111" y="176" text-anchor="middle">Ошибочный</text><text x="214" y="176" >Запуск → неверная метка → выход</text><text x="30" y="212" font-size="17" fill="#a9d8de">Оба прогона дожидаются завершения сервера.</text>
+</svg>

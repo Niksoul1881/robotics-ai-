@@ -1,4 +1,5 @@
 """Start the shipped server and CLI as separate processes."""
+import argparse
 import json
 from queue import Empty, Queue
 import re
@@ -9,12 +10,13 @@ from unittest import TestCase
 
 from api import ROOT
 
-def run_smoke():
+def run_smoke(*, expected_label=1):
     check = TestCase()
     heading = Queue(maxsize=1)
     command = [sys.executable, "-B", str(ROOT / "api.py"), "--port", "0"]
+    # Let the server's diagnostic stream reach the caller without buffering it here.
     with subprocess.Popen(command, cwd=ROOT, stdout=subprocess.PIPE,
-                          stderr=subprocess.PIPE, text=True, encoding="utf-8") as server:
+                          text=True, encoding="utf-8") as server:
         reader = Thread(target=lambda: heading.put(server.stdout.readline()), daemon=True)
         reader.start()
         try:
@@ -39,7 +41,7 @@ def run_smoke():
             check.assertEqual(ok.stderr, "")
             data = json.loads(ok.stdout)
             check.assertEqual(data["model"], "contrast-a")
-            check.assertEqual(data["label"], 1)
+            check.assertEqual(data["label"], expected_label, "CLI label for example-frame.json")
             check.assertAlmostEqual(data["score"], 128 / 255, delta=1e-12)
             print(f"cli success: model={data['model']} label={data['label']}")
 
@@ -57,7 +59,14 @@ def run_smoke():
                 server.kill()
                 server.wait(timeout=5)
             reader.join(timeout=1)
-    print("shutdown: child server exited")
+            print("shutdown: child server exited", flush=True)
 
 if __name__ == "__main__":
-    run_smoke()
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--expect-label", type=int, choices=(0, 1), default=1,
+                        help="override the expected label in the smoke test")
+    args = parser.parse_args()
+    try:
+        run_smoke(expected_label=args.expect_label)
+    except AssertionError as exc:
+        parser.exit(1, f"smoke failed: {exc}\n")

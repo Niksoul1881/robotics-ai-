@@ -1,1 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 220"><title>Успех и отказ идут разными путями</title><rect width="760" height="220" rx="14" fill="#eef5fb"/><g font-family="Arial,sans-serif" fill="#172944"><text x="30" y="46" font-size="25" font-weight="bold">Успех и отказ идут разными путями</text><rect x="30" y="65" width="700" height="36" rx="7" fill="#fff"/><text x="46" y="89" font-size="19">хороший кадр: JSON и код 0</text><rect x="30" y="109" width="700" height="36" rx="7" fill="#fff"/><text x="46" y="133" font-size="19">плохой кадр: ошибка в stderr</text><rect x="30" y="153" width="700" height="36" rx="7" fill="#cce2fb"/><text x="46" y="177" font-size="19">код 3, stdout пуст</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="222" viewBox="0 0 640 222" font-family="system-ui, sans-serif" font-size="21" fill="#eefaff">
+  <title>Что видит программа-вызыватель</title>
+  <defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5 0 7Z" fill="#90d5db"/></marker></defs>
+  <rect width="640" height="222" rx="20" fill="#0b283c"/>
+  <text x="30" y="40" font-size="26" font-weight="700">Что видит программа-вызыватель</text>
+  <rect x="30" y="68" width="181" height="54" rx="14" fill="#13445a"/><text x="120.5" y="102" text-anchor="middle">Успех · код 0</text><text x="235" y="102" >stdout: JSON · stderr пуст</text><rect x="30" y="139" width="181" height="54" rx="14" fill="#13445a"/><text x="120.5" y="173" text-anchor="middle">Отказ · код 3</text><text x="235" y="173" >stdout пуст · stderr: HTTP 422</text>
+</svg>
