@@ -33,7 +33,7 @@ def snapshot(events, release):
 
 def lag_features(history, sku, release):
     def lag(age):
-        return history.get((sku, release-timedelta(days=age)))
+        return history.get((sku, release - timedelta(days=age)))
 
     recent = [value for age in (1, 2, 3) if (value := lag(age)) is not None]
     return {
@@ -46,31 +46,38 @@ def lag_features(history, sku, release):
 def main():
     rows = synthetic_panel()
     labels = indexed(rows)  # Keep the evaluation label snapshot fixed in this lab.
-    events = [PublishedSale(r.sku, r.day, r.day+timedelta(days=1),r.sold)
-              for r in rows if r.sold is not None]
-    focus = START+timedelta(days=16)
-    correction = PublishedSale("A", focus-timedelta(days=2),
-                               focus+timedelta(days=1), 4)
+    events = [PublishedSale(row.sku, row.day, row.day + timedelta(days=1), row.sold)
+              for row in rows if row.sold is not None]
+    focus = START + timedelta(days=16)
+    correction = PublishedSale("A", focus - timedelta(days=2), focus + timedelta(days=1), 4)
     changed = events + [correction]
-    original = lag_features(snapshot(events, focus), "A", focus)
-    safe = lag_features(snapshot(changed, focus), "A", focus)
-    archive = lag_features(snapshot(changed, focus+timedelta(days=2)), "A", focus)
-    assert safe == original
-    assert snapshot(changed, correction.published)["A",correction.day] == 4
+    before_release = snapshot(changed, focus)
+    at_publication = snapshot(changed, correction.published)
+    key = correction.sku, correction.day
+    assert before_release == snapshot(events, focus)
+    assert at_publication == snapshot(reversed(changed), correction.published)
+    assert before_release[key] == 0 and at_publication[key] == 4
+    safe = lag_features(before_release, "A", focus)
+    archive = lag_features(at_publication, "A", focus)
     print(f"A {focus}: {safe}")
     print(f"early mean3={safe['mean3']} rebuilt from latest snapshot={archive['mean3']}")
+    print(f"revision {key[0]} {key[1]}: at {focus}={before_release[key]}, "
+          f"at {correction.published}={at_publication[key]}")
 
     errors = [[], []]
-    first, last = START+timedelta(days=14), START+timedelta(days=20)
-    for sku, day in expected_keys(ASSORTMENT, first, last):
-        report = lag_features(snapshot(changed,day), sku, day)
+    first, last = START + timedelta(days=14), START + timedelta(days=20)
+    keys = expected_keys(ASSORTMENT, first, last)
+    for sku, day in keys:
+        report = lag_features(snapshot(changed, day), sku, day)
         a, b = report["lag7"], report["lag14"]
-        actual = labels.get((sku,day))
+        actual = labels.get((sku, day))
         if a is not None and b is not None and actual is not None:
-            errors[0].append(abs(a-actual))
-            errors[1].append(abs(mean((a,b))-actual))
-    print(f"common={len(errors[0])} lag7 MAE={mean(errors[0]):.2f} "
-          f"average lags MAE={mean(errors[1]):.2f}")
+            errors[0].append(abs(a - actual))
+            errors[1].append(abs(mean((a, b)) - actual))
+    print(f"expected={len(keys)} common={len(errors[0])}")
+    for name, absolute_errors in zip(("lag7", "average lags"), errors):
+        mae = f"{mean(absolute_errors):.2f}" if absolute_errors else "undefined"
+        print(f"{name}: sum AE={sum(absolute_errors):g} MAE={mae}")
 
 
 if __name__ == "__main__":
