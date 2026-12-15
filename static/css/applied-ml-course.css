@@ -49,6 +49,11 @@
   .ml-learning .ml-bar .ml-brand{font-size:15px}
   .ml-learning .ml-bar .ml-lab-button,.ml-learning .ml-bar .lesson-sidebar-toggle{font-size:12px;padding:9px 7px}
 }
+.ml-mission{display:flex;align-items:center;justify-content:space-between;gap:18px;margin:20px 0;padding:20px;border-radius:14px;background:#102f37;color:#fff}
+.ml-mission strong{color:#a4efd8}
+.ml-mission p{margin:5px 0 0;line-height:1.55;font-size:15px}
+.ml-learning .ml-mission a{background:#a4efd8;color:#102f37;border-radius:9px;padding:12px 15px;text-decoration:none;font-size:15px;font-weight:700;white-space:nowrap}
+@media(max-width:780px){.ml-mission{flex-direction:column;align-items:flex-start}}
 .applied-ml-navigation {
     display: flex;
     flex-wrap: wrap;

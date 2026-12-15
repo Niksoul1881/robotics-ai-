@@ -2,6 +2,7 @@
 {{ $items := (where $home.RegularPagesRecursive "Params.kind_ml" "!=" nil).ByWeight }}
 {{ $labels := dict "grid-linear" "Первый прогноз нагрузки" "grid-reader" "Две станции и время" "grid-sql" "Проверка данных в SQL" "grid-index" "Пропуски в pandas" "grid-charts" "Графики ошибок" "grid-lags" "Сравнение прогнозов" "grid-audit" "Утечка данных" "grid-project" "Проект по электросети" "grid-exam" "Контрольная и защита" "river" "Списки и функции Python" "station-pairs" "Две метеостанции" }}
 <li><a class="ml-overview" href="{{ $home.RelPermalink }}" {{ if eq .RelPermalink $home.RelPermalink }}aria-current="page"{{ end }}>Обзор курса</a></li>
+<li><a class="ml-sim" href="{{ "grid-lab/" | relURL }}?week={{ if and .Params.kind_ml (le (int .Params.week) 4) }}{{ .Params.week }}&amp;lesson={{ .File.BaseFileName }}{{ else }}1{{ end }}">3D-диспетчерская <span>→</span></a></li>
 <li><a class="ml-sim" href="{{ "python-lab/" | relURL }}">3D-лаборатория Python <span>→</span></a></li>
 <li><a class="ml-overview" href="{{ $home.RelPermalink }}#praktika-01">Входная практика</a></li>
 {{ $prev := "" }}

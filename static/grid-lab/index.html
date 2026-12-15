@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Диспетчерская · ML Engineer</title><link rel="stylesheet" href="./grid.css">
+</head><body>
+<header><a id="return" href="../applied-ml/">← К курсу</a><strong>Диспетчерская</strong><a href="../python-lab/">Python 3D ↗</a></header>
+<main>
+<section class="world" aria-label="Учебный город">
+<canvas id="city" aria-label="Модель города. Перетащи мышью, чтобы повернуть, или нажми на вид сверху."></canvas>
+<div class="place"><div><small>СЕВЕРНАЯ БУХТА</small><div class="time" id="clock"></div></div><button id="view">Вид сверху</button></div>
+<div class="mapfoot"><div id="state" role="status"></div>
+<div class="gauges"><div>Факт<b id="load">—</b></div><div>Прогноз<b id="plan">—</b></div><div>Резерв<b id="reserve">—</b></div><div>Дефицит<b id="short">—</b></div></div>
+<div class="note" id="sceneNote">Учебная модель · потяни город, чтобы повернуть</div></div>
+</section>
+<aside>
+<label class="week">Сценарий<select id="mission" aria-label="Сценарий"><option value="1">01 · Правило или модель</option><option value="2">02 · Пропуск датчика</option><option value="3">03 · Лаги и будущее</option><option value="4">04 · Слепая проверка</option></select></label>
+<div class="row"><small id="count"></small><button class="link" id="reset">↺ Заново</button></div>
+<div id="steps"></div>
+<h1 id="title"></h1><p id="lead"></p>
+<div id="chart"></div>
+<details id="math"><summary>Как получился прогноз?</summary><div id="explain"></div></details>
+<div id="decision">
+<div id="methods"></div>
+<label id="rangeLabel" for="slider">Резерв мощности <b id="extra"></b></label>
+<input id="slider" type="range" min="0" max="12" value="2" step="1">
+<div class="ticks"><span>0 МВт</span><span>6</span><span>12 МВт</span></div>
+</div>
+<div id="feedback" aria-live="polite"></div>
+<div id="counter" hidden>
+  <label for="tryReserve">Что если изменить резерв? <b id="tryValue"></b></label>
+  <input id="tryReserve" type="range" min="0" max="12" step="1">
+  <div id="impact" aria-live="polite"></div>
+  <small>Проба не меняет журнал решений</small>
+</div>
+<button class="submit" id="action"></button>
+<details id="rules"><summary>Цель и правила смены</summary><p>Проведи шесть часов с наименьшими затратами. Перед каждым часом выбери прогноз и резерв. Время ускорено, шаг равен одному часу. Факт открывается только после решения.</p>
+<p>За каждый МВт резерва платишь 1 балл, за каждый МВт дефицита ещё 5, за каждый МВт завышения прогноза ещё 1. Неиспользованный резерв повторно не оплачивается. Меньше баллов лучше. Резерв не входит в прогноз и не меняет MAE.</p>
+<p>Все ряды учебные. Подсветка города условно показывает долю непокрытой нагрузки. Это упражнение по машинному обучению, физику реальной сети оно не воспроизводит. Активная смена сохраняется в этом браузере.</p></details>
+<a id="lesson" href="../applied-ml/engineer/grid-linear/">Открыть связанный урок →</a>
+</aside></main>
+<script type="module" src="./dispatch.js"></script></body></html>

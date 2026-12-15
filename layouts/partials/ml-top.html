@@ -3,7 +3,7 @@
   <a class="ml-brand" href="{{ $home }}" data-course-entry><svg width="29" height="31" viewBox="0 0 32 34" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M16 2 29 10V24L16 32 3 24V10Z"/><path d="m3 10 13 8 13-8M16 18v14M10 6l13 8v7"/></svg>ML Engineer</a>
   <nav aria-label="Курс ML Engineer">
     <a href="{{ $home }}">Обзор курса</a>
-    <a href="{{ $home }}#month-one">Первый месяц</a>
+    <a class="ml-city-link" href="{{ "grid-lab/" | relURL }}?week={{ if and .Params.kind_ml (le (int .Params.week) 4) }}{{ .Params.week }}{{ else }}1{{ end }}{{ if .Params.kind_ml }}&amp;lesson={{ .File.BaseFileName }}{{ end }}">3D-диспетчерская</a>
     <a href="{{ $home }}#year-1">План на три года</a>
     <a class="ml-lab-button" href="{{ "python-lab/" | relURL }}">3D-лаборатория<span> Python</span></a>
   </nav>
