@@ -3,10 +3,12 @@
 from statistics import mean, median
 
 SIDE = 4
+BRIGHTNESS_THRESHOLD = 0.75
+DARK_MARGIN = 0.35
 
 
 def image(background, dark, marks):
-    return tuple(tuple(dark if (row,col) in marks else background
+    return tuple(tuple(dark if (row, col) in marks else background
                        for col in range(SIDE)) for row in range(SIDE))
 
 
@@ -22,39 +24,52 @@ def flatten(grid):
 def neighbors(grid):
     vector = flatten(grid)
     background = median(vector)
-    dark = [background-pixel >= .35 for pixel in vector]
+    dark = [background - pixel >= DARK_MARGIN for pixel in vector]
     return sum(
-        dark[row*SIDE+col] and dark[(row+dr)*SIDE+col+dc]
+        dark[row * SIDE + col] and dark[(row + dr) * SIDE + col + dc]
         for row in range(SIDE) for col in range(SIDE)
-        for dr,dc in ((0,1),(1,0))
-        if row+dr < SIDE and col+dc < SIDE
+        for dr, dc in ((0, 1), (1, 0))
+        if row + dr < SIDE and col + dc < SIDE
     )
 
 
 def test_images():
     return [
-        ("scratch-h", image(.8,.2,{(1,1),(1,2)}), 1),
-        ("scratch-v-dim", image(.55,.1,{(0,2),(1,2)}), 1),
-        ("two-dots", image(.8,.2,{(0,0),(3,3)}), 0),
-        ("allowed-mark", image(.8,.2,{(2,1),(2,2)}), 0),
+        ("scratch-h", image(.8, .2, {(1, 1), (1, 2)}), 1),
+        ("scratch-v-dim", image(.55, .1, {(0, 2), (1, 2)}), 1),
+        ("two-dots", image(.8, .2, {(0, 0), (3, 3)}), 0),
+        ("allowed-mark", image(.8, .2, {(2, 1), (2, 2)}), 0),
     ]
+
+
+def evaluate(grid):
+    brightness = mean(flatten(grid))
+    pairs = neighbors(grid)
+    return brightness, pairs, int(brightness < BRIGHTNESS_THRESHOLD), int(pairs > 0)
 
 
 def main():
     samples = test_images()
-    errors = [0,0]
+    errors = [0, 0]
     for key, grid, actual in samples:
-        pixels = flatten(grid)
-        brightness = mean(pixels)
-        pairs = neighbors(grid)
-        base, local = int(brightness < .75), int(pairs > 0)
+        brightness, pairs, base, local = evaluate(grid)
         errors[0] += base != actual
         errors[1] += local != actual
-        print(f"{key}: length={len(pixels)} mean={brightness:.3f} "
+        print(f"{key}: length={SIDE * SIDE} mean={brightness:.3f} "
               f"neighbors={pairs} actual={actual} base={base} local={local}")
     assert sorted(flatten(samples[0][1])) == sorted(flatten(samples[2][1]))
     assert flatten(samples[0][1]) != flatten(samples[2][1])
     print(f"errors: brightness={errors[0]}/{len(samples)} local={errors[1]}/{len(samples)}")
+    probes = [
+        ("uniform-dim", image(.55, .1, set()), 0),
+        ("diagonal-scratch", image(.8, .2, {(1, 1), (2, 2)}), 1),
+        ("row-seam", image(.8, .2, {(0, 3), (1, 0)}), 0),
+    ]
+    for key, grid, actual in probes:
+        _, pairs, base, local = evaluate(grid)
+        print(f"probe {key}: neighbors={pairs} actual={actual} base={base} local={local}")
+    seam = flatten(probes[-1][1])
+    assert seam[3] == seam[4] == .2 and neighbors(probes[-1][1]) == 0
 
 
 if __name__ == "__main__":
