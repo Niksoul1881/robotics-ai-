@@ -1,5 +1,6 @@
 """Reproduce the sales project reference artifacts without replacing them."""
 
+import argparse
 import csv
 import json
 from pathlib import Path
@@ -23,21 +24,33 @@ def read_metrics(directory):
 
 
 def main():
-    first,last,replayed,base,candidate = replay_final()
-    rows = records(replayed,base,candidate)
-    stats = summarize(rows)
-    stats.update(start=first.isoformat(),end=last.isoformat())
-    with TemporaryDirectory() as work:
-        generated = Path(work)/"forecast"
-        export(generated,rows,stats)
-        if read_forecasts(generated) != read_forecasts(REFERENCE):
-            raise ValueError("CSV differs from the frozen teaching reference")
-        if read_metrics(generated) != read_metrics(REFERENCE):
-            raise ValueError("Metrics differ from the frozen teaching reference")
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--report", type=Path, help="Existing forecast directory to compare")
+    args = parser.parse_args()
+    if args.report:
+        stats = compare_reference(args.report)
+    else:
+        first, last, replayed, base, candidate = replay_final()
+        rows = records(replayed, base, candidate)
+        stats = summarize(rows)
+        stats.update(start=first.isoformat(), end=last.isoformat())
+        with TemporaryDirectory() as work:
+            generated = Path(work) / "forecast"
+            export(generated, rows, stats)
+            compare_reference(generated)
     print(f"Reference CSV: {stats['expected']} rows reproduced")
     print(f"Reference JSON: {stats['paired']} paired releases "
           f"weekly={stats['weekly_mae']:.2f} combined={stats['combined_mae']:.2f}")
     print("Sales forecast project reference: OK")
+
+
+def compare_reference(directory):
+    if read_forecasts(directory) != read_forecasts(REFERENCE):
+        raise ValueError("CSV differs from the frozen teaching reference")
+    stats = read_metrics(directory)
+    if stats != read_metrics(REFERENCE):
+        raise ValueError("Metrics differ from the frozen teaching reference")
+    return stats
 
 
 if __name__ == "__main__":

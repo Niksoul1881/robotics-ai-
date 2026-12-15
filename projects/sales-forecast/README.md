@@ -18,6 +18,13 @@ python scripts/applied_ml_week15_reference.py
 
 Пятая команда сравнивает новый запуск с сохранёнными [построчными прогнозами](reference/forecasts.csv) и [метриками](reference/metrics.json), не перезаписывая эталон.
 
+Чтобы оставить файлы автоматической проверки в рабочей папке и затем сравнить именно их с эталоном, укажи новый каталог:
+
+```powershell
+python scripts/applied_ml_week15_verify.py --out forecast-verified
+python scripts/applied_ml_week15_reference.py --report forecast-verified
+```
+
 ## Контракт
 
 - Одна строка — один товар и день выпуска. Календарь независим от полноты фактов.
