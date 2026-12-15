@@ -1,1 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 220"><title>Один кадр проходит обе версии</title><rect width="760" height="220" rx="14" fill="#eef5fb"/><g font-family="Arial,sans-serif" fill="#172944"><text x="30" y="46" font-size="25" font-weight="bold">Один кадр проходит обе версии</text><rect x="30" y="65" width="700" height="36" rx="7" fill="#fff"/><text x="46" y="89" font-size="19">балл 0,501961 в обеих</text><rect x="30" y="109" width="700" height="36" rx="7" fill="#fff"/><text x="46" y="133" font-size="19">contrast-a: тревога</text><rect x="30" y="153" width="700" height="36" rx="7" fill="#cce2fb"/><text x="46" y="177" font-size="19">contrast-b: норма, то есть пропуск</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="238" viewBox="0 0 640 238" font-family="system-ui, sans-serif" font-size="21" fill="#eefaff">
+  <title>Один балл и два порога</title>
+  <defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5 0 7Z" fill="#90d5db"/></marker></defs>
+  <rect width="640" height="238" rx="20" fill="#0b283c"/>
+  <text x="30" y="40" font-size="26" font-weight="700">Один балл и два порога</text>
+  <path d="M70 135H570" stroke="#90d5db" stroke-width="3"/><path d="M195 120V150M345 120V150" stroke="#90d5db" stroke-width="3"/><circle cx="321" cy="135" r="7" fill="#e1a97b"/><text x="64" y="166" >0</text><text x="564" y="166" >1</text><text x="195" y="109" text-anchor="middle">0,25</text><text x="345" y="109" text-anchor="middle">0,55</text><text x="321" y="168" text-anchor="middle">0,501961</text><text x="30" y="213" font-size="17" fill="#a9d8de">Выше порога A · класс 1. Ниже порога B · класс 0.</text>
+</svg>
