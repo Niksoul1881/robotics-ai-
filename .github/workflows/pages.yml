@@ -55,6 +55,7 @@ jobs:
           python scripts/grid_project_bundle.py
           python scripts/grid_exam_bundle.py
           python scripts/river_figures.py
+          python scripts/station_pairs_bundle.py
       - name: Сборка
         run: hugo --baseURL "https://niksoul1881.github.io/robotics-ai-/"
       - name: Ссылки под подпапку
