@@ -1,1 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 220"><title>Счётчики по освещению</title><rect width="760" height="220" rx="14" fill="#eef5fb"/><g font-family="Arial,sans-serif" fill="#172944"><text x="30" y="46" font-size="25" font-weight="bold">Счётчики по освещению</text><rect x="30" y="65" width="700" height="35" rx="7" fill="#fff"/><text x="46" y="89" font-size="19">яркий фон: 2/4 найдено, 1/2 ложных тревог</text><rect x="30" y="109" width="700" height="35" rx="7" fill="#fff"/><text x="46" y="133" font-size="19">тусклый фон: 0/4 найдено, 0/2 ложных тревог</text><rect x="30" y="153" width="700" height="35" rx="7" fill="#cce2fb"/><text x="46" y="177" font-size="19">ноль тревог в темноте не означает, что всё работает</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 283" role="img">
+  <title>Два счётчика для каждого фона</title>
+  <rect x="0" y="0" width="640" height="283" fill="#f3f6fa" rx="14"/>
+  <g font-family="Arial, sans-serif" fill="#111827" font-size="21">
+    <text x="24" y="46" font-size="28" font-weight="700">Два счётчика для каждого фона</text>
+    <rect x="24" y="77" width="290" height="170" fill="#dbeafe" rx="7" stroke="#64748b"/><text x="169" y="109" text-anchor="middle" font-weight="700">Яркий</text><text x="38" y="159" font-size="18">Найдено дефектов</text><text x="258" y="159" font-weight="700">2/4</text><text x="38" y="213" font-size="18">Ложных тревог</text><text x="258" y="213" font-weight="700">1/2</text>
+<rect x="324" y="77" width="290" height="170" fill="#e2e8f0" rx="7" stroke="#64748b"/><text x="469" y="109" text-anchor="middle" font-weight="700">Тусклый</text><text x="338" y="159" font-size="18">Найдено дефектов</text><text x="558" y="159" font-weight="700">0/4</text><text x="338" y="213" font-size="18">Ложных тревог</text><text x="558" y="213" font-weight="700">0/2</text>
+  </g>
+</svg>
