@@ -51,6 +51,7 @@ jobs:
           python scripts/grid_index_bundle.py
           python scripts/grid_charts_bundle.py
           python scripts/grid_lags_bundle.py
+          python scripts/grid_audit_bundle.py
       - name: Сборка
         run: hugo --baseURL "https://niksoul1881.github.io/robotics-ai-/"
       - name: Ссылки под подпапку
