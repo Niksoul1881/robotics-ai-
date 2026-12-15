@@ -49,28 +49,8 @@ mse = np.mean((pred - y) ** 2)`,
   'При 92 МВт получаем '+fmt(p[3])+' МВт. '+(loss<=5.120001?'Минимум найден. Последняя точка всё равно ниже прямой. Проверь модель на новых часах.':'Квадраты ошибок — '+p.map((v,i)=>fmt((v-y[i])**2)).join(' + ')+'. Раздели сумму на 5.'),loss<=5.120001);
  }return draw;
 }
-function join(){
- $('controls').innerHTML=select('join','Соединение',['INNER JOIN','LEFT JOIN'])+check('station','Учитывать станцию');
- let pick=0;
- const a=[['N',6,80],['S',6,94],['N',7,84]],b=[['N',6,-2],['S',6,4]];
- function draw(){
-  const both=$('station').checked,left=$('join').selectedIndex,match=(r,s)=>r[1]===s[1]&&(!both||r[0]===s[0]);
-  const out=a.flatMap((r,i)=>{const pairs=b.filter(s=>match(r,s));return (pairs.length?pairs:left?[null]:[]).map(s=>[i,...r,s?.[0]??'NULL',s?.[2]??'NULL'])});
-  const inputs=table(['ID','Ст.','Час','МВт'],a.map((r,i)=>[btn('pick'+i,i+1),...r]),i=>i===pick?'on':'');
-  show('<div class="cols"><div>Мощность · p'+inputs+'</div><div>Погода · w'+table(['Ст.','Час','°C'],b,i=>match(a[pick],b[i])?'on':'')+'</div></div><b>3 → '+out.length+' строк</b> · из выбранной строки вышло '+out.filter(r=>r[0]===pick).length+table(['ID','Ст. p','Час','МВт','Ст. w','°C'],out.map(([i,...r])=>[i+1,...r]),i=>out[i][4]!=='NULL'&&out[i][1]!==out[i][4]?'hot':out[i][0]===pick?'on':''),
-  `WITH power(id, station, hour, mw) AS (
-  VALUES (1,'N',6,80), (2,'S',6,94), (3,'N',7,84)
-), weather(station, hour, temp) AS (
-  VALUES ('N',6,-2), ('S',6,4)
-)
-SELECT p.id, p.station, p.hour, p.mw, w.station, w.temp
-FROM power p ${$('join').value} weather w
-ON p.hour = w.hour${both?' AND p.station = w.station':''}
-ORDER BY p.id, w.station;`,
-  !both?'В 06:00 две станции. Один час даёт четыре пары, две из них чужие.':!left?'Чужих пар нет, но пропала строка 3. Для неё нет погоды.':'У каждого измерения одна строка. NULL означает, что температуру не прислали.',both&&left);
-  a.forEach((_,i)=>$('pick'+i).onclick=()=>{pick=i;draw();$('pick'+i).focus({preventScroll:true})});
- }return draw;
-}
+import {openJoin} from './join.js';
+let closeJoin;
 function pandas(){
  $('controls').innerHTML=check('calendar','Восстановить часы')+check('zero','Заполнить пустоты нулём')+range('lag','Сдвиг в строках',1,3,1);
  return ()=>{
@@ -152,11 +132,13 @@ function loop(){
   'rows = '+JSON.stringify(rows)+'\n'+code.join('\n'),'Шаг '+(cursor+1)+' / '+trace.length+' · '+state.text,mode===1&&state.line===4);
  }return draw;
 }
-const render={fit,join,pandas,numpy,chart,time,loop};
+const render={fit,pandas,numpy,chart,time,loop};
 const origin=new URLSearchParams(location.search).get('lesson');
 const lessonURL=s=>'../applied-ml/engineer/'+s+'/';
 if(origin&&/^[a-z0-9-]+$/.test(origin)){$('back').href=lessonURL(origin);$('back').textContent='← К занятию'}
 function start(){
+ closeJoin?.();closeJoin=null;
+ if(location.hash==='#join'){closeJoin=openJoin();return}
  const i=Math.max(0,labs.findIndex(l=>l[0]===location.hash.slice(1)));
  const [id,name,week,lesson,title,task]=labs[i];
  $('list').innerHTML=labs.map(([key,text],j)=>`<a href="#${key}" ${i===j?'aria-current="page"':''}><span>0${j+1}</span>${text}</a>`).join('');

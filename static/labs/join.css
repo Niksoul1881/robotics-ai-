@@ -1,0 +1,40 @@
+[hidden]{display:none!important}
+.joinLab{display:grid;grid-template-columns:minmax(0,1fr) clamp(390px,33vw,505px);min-height:calc(100dvh - 65px);background:#091521}
+.bay{position:sticky;top:0;height:calc(100dvh - 65px);min-height:490px;display:grid;grid-template-rows:auto minmax(0,1fr) auto;align-items:center;background:radial-gradient(ellipse at 42% 52%,#1b384a,transparent 71%),linear-gradient(135deg,#102439,#08101b);overflow:hidden}
+.railTop,.railBottom{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:18px 4%;font-size:14px}
+.railBottom{justify-content:center;gap:3vw;background:#0916229c;color:#cbdfed}
+.railBottom i{display:inline-block;width:10px;height:10px;border-radius:4px;background:var(--a);margin-right:4px}
+.railBottom div:nth-child(2) i{background:var(--b)}.railBottom div:last-child i{background:#98b4d7}
+.machine{position:relative;width:100%;height:100%;max-height:68vw;container-type:inline-size}
+.machine canvas,#parts,#paths{position:absolute;inset:0;width:100%;height:100%}
+.rack,.token{position:absolute;transform:translate(-50%,-50%);white-space:nowrap}
+.rack{top:5%;font-size:clamp(11px,1.7cqw,18px);font-weight:600;letter-spacing:.03em;color:#bed3e3}
+.token{width:21%;height:13%;display:flex;flex-direction:column;justify-content:center;align-items:center;line-height:1.55;border-radius:9px;padding:0;color:#d4edff;min-height:0;background:#0b1c2a;border:1px solid currentColor}
+.ready .token{background:transparent;border:0}
+.token:disabled{opacity:1}.token strong{font-size:clamp(12px,2.1cqw,24px)}
+.token span{font-size:clamp(10px,1.7cqw,19px);font-weight:500}
+.token.selected{color:#ffdd85}.token.good{color:#65ffdc}.token.wrong{color:#ff9968}.token.empty{color:#aac9e6}
+.token:enabled:hover,.token:focus-visible{background:#20546666;outline:2px solid currentColor}
+#paths path{fill:none;stroke-width:.35;stroke:var(--a)}#paths path.wrong{stroke:var(--b)}#paths path.empty{stroke:#98b4d7}
+.ready #paths{display:none}
+.joinLab aside{padding:clamp(18px,2.3vw,36px);border-left:1px solid var(--line);background:#0e1a28}
+.joinLab h1{margin-top:16px}
+#progress{display:flex;gap:6px;margin:18px 0 24px}#progress i{height:4px;border-radius:5px;background:#304356;flex:1}
+#progress .lit{background:var(--a)}
+#guide h2{font-size:21px;line-height:1.25;margin:0 0 10px}
+#guide p{color:#c3d6e2}
+.message{background:#17313d;border-left:3px solid var(--a);padding:12px;margin:10px 0;border-radius:0 10px 10px 0}
+#choices{display:flex;gap:7px}#choices button{flex:1;min-height:50px;padding:8px 4px;color:var(--a);border-color:#468078}
+#choices button:only-child,#choices button:hover{background:var(--a);color:#082825}
+#settings label{border:1px solid var(--line);border-radius:9px;padding:9px;margin:8px 0;cursor:pointer}
+#query{color:var(--a);border:1px solid #253b4c}
+.joinLab footer{margin-top:18px;font-size:14px}
+@media(max-width:900px){
+ .joinLab{display:block}.bay{height:clamp(300px,76vw,480px);min-height:0;z-index:2;box-shadow:0 7px 22px #030c189c}
+ .railTop,.railBottom{font-size:12px;padding:5px 3%}.railTop button{font-size:12px;padding:5px;min-height:32px}
+ .railBottom{font-size:11px;gap:10px}.railBottom i{width:7px;height:7px;margin:0}
+ .joinLab aside{padding:15px 5%}.joinLab h1{font-size:24px;margin:0}#progress{margin:10px 0 14px}
+ .token{width:24%}.token span{font-size:clamp(9px,2.5cqw,14px)}
+}
+@media(max-height:650px){.bay{position:relative}}
+@media(max-width:370px){.railBottom{font-size:10px}.token span{font-size:8px}}
