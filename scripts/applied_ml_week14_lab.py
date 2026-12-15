@@ -71,28 +71,37 @@ def evaluate_window(first,last,data,lift):
 
 def main():
     data = fixture()
-    lift,n = estimate_lift(*data[:3])
-    first,last = START+timedelta(days=35),START+timedelta(days=55)
-    rows = evaluate_window(first,last,data,lift)
-    common = [r for r in rows if None not in (*r[2:6],r[-1])]
+    lift, n = estimate_lift(*data[:3])
+    first, last = START + timedelta(days=35), START + timedelta(days=55)
+    rows = evaluate_window(first, last, data, lift)
+    common = [row for row in rows if None not in (*row[2:6], row[-1])]
     print(f"past active promotions={n} adjustment={lift:g}")
-    print(f"future releases={len(rows)} common={len(common)}")
-    for col,name in enumerate(("weekly","trend","trend+promo","combined"),2):
-        print(f"{name}: MAE={mean(abs(r[col]-r[-1]) for r in common):.2f}")
-    for r in rows:
-        sku,day,_,_,promo,combined,status,route,fact = r
-        if (sku,(day-START).days) in (("A",36),("B",42),("A",43),("B",44)):
-            print(f"{sku} {day}: plan={status} stock={route} promo={promo:g} "
-                  f"combined={combined:g} fact={fact}")
-    assert len(rows)==len({r[:2] for r in rows})==42 and len(common)==41
-    cutoff_key = ("A",START+timedelta(days=36))
-    labels,events,plans,stock,bounded = data
+    known = sum(row[-1] is not None for row in rows)
+    print(f"future releases={len(rows)} known={known} common={len(common)}")
+    for col, name in enumerate(("weekly", "trend", "trend+promo", "combined"), 2):
+        errors = [abs(row[col] - row[-1]) for row in common]
+        available = sum(row[col] is not None for row in rows)
+        print(f"{name}: forecasts={available}/{len(rows)} sum AE={sum(errors):g} MAE={mean(errors):.2f}")
+    focus = {("A", 36), ("B", 42), ("A", 43), ("B", 44), ("A", 45), ("B", 46)}
+    for sku, day, weekly, trend, promo, combined, status, route, fact in rows:
+        if (sku, (day - START).days) in focus:
+            print(f"{sku} {day}: plan={status} stock={route} weekly={weekly:g} trend={trend:g} "
+                  f"promo={promo:g} combined={combined:g} fact={fact}")
+    assert len(rows) == len({row[:2] for row in rows}) == 42 and len(common) == 41
+    cutoff_key = ("A", START + timedelta(days=36))
+    labels, events, plans, stock, bounded = data
     day = cutoff_key[1]
-    post = Plan(*cutoff_key,release(day)+timedelta(hours=1),9,False)
-    assert evaluate_window(day,day,(labels,events,plans+[post],stock,bounded),lift) == (
-        evaluate_window(day,day,data,lift)
+    post = Plan(*cutoff_key, release(day) + timedelta(hours=1), 9, False)
+    assert evaluate_window(day, day, (labels, events, plans + [post], stock, bounded), lift) == (
+        evaluate_window(day, day, data, lift)
     )
     print("Late cancellation cannot change an earlier release: OK")
+    changed_labels = {**labels, cutoff_key: 999}
+    assert estimate_lift(changed_labels, events, plans) == (lift, n)
+    original = evaluate_window(day, day, data, lift)[0]
+    changed = evaluate_window(day, day, (changed_labels, events, plans, stock, bounded), lift)[0]
+    assert changed[:-1] == original[:-1] and changed[-1] == 999
+    print("Future target cannot change calibration or same-day prediction: OK")
 
 
 if __name__ == "__main__":
