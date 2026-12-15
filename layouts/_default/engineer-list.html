@@ -1,0 +1,9 @@
+{{ define "main" }}
+<div class="ml-directory">
+{{ partial "applied-ml-navigation.html" . }}
+<h1>{{ .Title }}</h1>
+{{ range .RegularPages.ByWeight }}
+<p><a href="{{ .RelPermalink }}">Этап {{ .Params.stage }} · Неделя {{ .Params.week }} · {{ .Title }}</a></p>
+{{ end }}
+</div>
+{{ end }}

@@ -5,7 +5,7 @@
     <div class="ml-kicker">ML Engineer · 3 года · 1 320 часов</div>
     <h2 id="route-title">От первого прогноза до своего ML-сервиса</h2>
     <p>Начни с показаний электросети. Затем попробуй предсказать отказ оборудования, найти дефект на снимке и собрать поиск по документам. После трёх проектов выберешь специализацию.</p>
-    <div class="ml-actions"><a href="#praktika-01">Начать диагностику ↓</a><a href="#month-one">Первые 4 недели</a><a href="#year-1">Все 11 этапов</a></div>
+    <div class="ml-actions">{{ with site.GetPage "/applied-ml/engineer/grid-linear" }}<a href="{{ .RelPermalink }}">Открыть первый урок →</a>{{ end }}<a href="#praktika-01">Диагностика</a><a href="#month-one">Первые 4 недели</a><a href="#year-1">Все 11 этапов</a></div>
   </header>
   <p class="ml-status">Планируй 10 часов в неделю с учётом практики. {{ if $pages }}Опубликовано материалов в новом маршруте — {{ len $pages }}.{{ else }}Сейчас доступна входная практика. Главы будут появляться по мере проверки.{{ end }} <a href="#archive">Открыть прежние 120 уроков</a></p>
   {{ partial "grid-practice.html" . }}

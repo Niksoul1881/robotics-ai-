@@ -110,7 +110,7 @@
         {{ end }}
 
         <!-- Текст урока -->
-        <article class="lesson-article">
+        <article class="lesson-article{{ if .Params.kind_ml }} ml-engineer{{ end }}">
             {{ .Content }}
             
             {{ with site.Params.telegramBot }}
@@ -148,7 +148,14 @@
             </aside>
             {{ end }}
         {{ end }}
+        {{ if .Params.kind_ml }}{{ partial "ml-progress.html" . }}{{ end }}
         {{ partial "lesson-nav.html" . }}
+        {{ if .Params.kind_ml }}
+          <aside class="applied-ml-milestone">
+            <a href="{{ (site.GetPage "/applied-ml").RelPermalink }}#stage-{{ .Params.stage }}">К этапу {{ .Params.stage }}</a>
+            <a href="{{ .CurrentSection.RelPermalink }}">Все материалы ML Engineer</a>
+          </aside>
+        {{ end }}
     </div>
 </div>
 

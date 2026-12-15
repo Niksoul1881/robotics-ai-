@@ -1,0 +1,32 @@
+<section class="grid-lab" data-ml-progress="{{ .File.BaseFileName }}" hidden>
+  <strong>Самопроверка занятия</strong>
+  <div class="grid-lab-checks">
+    <span aria-live="polite"></span>
+    <label><input type="checkbox" value="explain"> Объясняю решение</label>
+    <label><input type="checkbox" value="practice"> Выполнил практику</label>
+    <label><input type="checkbox" value="defense"> Защитил работу</label>
+  </div>
+</section>
+<script>
+(() => {
+  const panel = document.currentScript.previousElementSibling;
+  const key = 'applied-ml:engineer:v1:' + panel.dataset.mlProgress;
+  const controls = [...panel.querySelectorAll('input')];
+  function sync(save) {
+    let scope = 'в этом браузере';
+    try {
+      if (save) localStorage.setItem(key, controls.filter(c => c.checked).map(c => c.value).join(','));
+      else {
+        const values = (localStorage.getItem(key) || '').split(',');
+        controls.forEach(c => c.checked = values.includes(c.value));
+      }
+    } catch { scope = 'без сохранения'; }
+    panel.querySelector('span').textContent = 'Мои отметки · ' + controls.filter(c => c.checked).length + ' из 3 · ' + scope;
+  }
+  panel.addEventListener('change', () => sync(true));
+  window.addEventListener('pageshow', () => sync(false));
+  window.addEventListener('storage', e => { if (e.key === key) sync(false); });
+  sync(false);
+  panel.hidden = false;
+})();
+</script>

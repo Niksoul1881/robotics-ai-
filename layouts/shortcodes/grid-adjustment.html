@@ -1,0 +1,29 @@
+<section class="ml-slider" aria-label="Поправка линейной модели">
+  <strong>Какая поправка получится при 90 МВт?</strong>
+  <p>Сначала прикинь ответ. Затем сдвинь ползунок. При 92 МВт модель прибавляет 0,8 МВт и выдаёт 92,8 МВт.</p>
+  <div hidden>
+    <label>Последнее показание, МВт
+      <input type="range" min="80" max="104" step="1" value="92">
+    </label>
+    <output aria-live="polite"></output>
+    <button type="button">Вернуть 92 МВт</button>
+  </div>
+</section>
+<script>
+(() => {
+  const panel = document.currentScript.previousElementSibling.querySelector('div');
+  const input = panel.querySelector('input');
+  const format = n => n.toLocaleString('ru-RU', { maximumFractionDigits: 1 });
+  function render() {
+    const x = input.valueAsNumber;
+    const adjustment = (94 - x) * 0.4;
+    panel.querySelector('output').textContent = 'Правило ' + x + ' МВт · модель ' +
+      format(x + adjustment) + ' МВт · поправка ' + (adjustment > 0 ? '+' : '') +
+      format(adjustment) + ' МВт.' + (x > 96 ? ' За пределами обучающих входов.' : '');
+  }
+  input.addEventListener('input', render);
+  panel.querySelector('button').addEventListener('click', () => { input.value = 92; render(); });
+  panel.hidden = false;
+  render();
+})();
+</script>

@@ -32,6 +32,15 @@ jobs:
         run: |
           python3 scripts/ml_route.py --check
           python3 scripts/check_ml_engineer.py
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+          cache: pip
+          cache-dependency-path: practice/grid-linear/requirements.txt
+      - name: Проверка архива и расчётов первой главы
+        run: |
+          python -m pip install --only-binary=:all: -r practice/grid-linear/requirements.txt
+          python scripts/test_grid_linear.py
       - name: Сборка
         run: hugo --baseURL "https://niksoul1881.github.io/robotics-ai-/"
       - name: Ссылки под подпапку

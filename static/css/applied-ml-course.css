@@ -31,6 +31,16 @@
 .grid-warmup label, .grid-warmup output { display: block; }
 .grid-warmup button { margin: 10px 0; padding: 10px 14px; border-radius: 8px; border: 1px solid #116357; color: #fff; background: #116357; font: inherit; cursor: pointer; }
 .grid-warmup button[type=reset] { background: white; color: #116357; margin-bottom: 0; }
+.ml-directory { max-width: 860px; padding: 48px 20px; margin: auto; }
+.ml-directory p { margin: 16px 0; }
+.ml-engineer figure { margin: 26px auto; max-width: 640px; }
+.ml-engineer figure img { width: 100%; height: auto; }
+.ml-engineer figcaption { color: #475569; font-size: .92em; line-height: 1.5; }
+.ml-engineer details, .ml-slider { padding: 14px 18px; border-radius: 12px; background: #eff8f6; margin-bottom: 20px; }
+.ml-engineer details summary { cursor: pointer; color: #116357; font-weight: 700; }
+.ml-engineer details[open] summary { margin-bottom: 12px; }
+.ml-slider input, .ml-slider output { display: block; width: 100%; margin: 14px 0; accent-color: #116357; }
+.ml-slider button { font: inherit; background: #116357; color: white; border: 0; border-radius: 8px; padding: 9px 14px; cursor: pointer; }
 .grid-lab {
     scroll-margin-top: 100px;
     margin: 20px 0 32px;
