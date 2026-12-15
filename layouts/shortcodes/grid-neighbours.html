@@ -1,0 +1,28 @@
+<section class="grid-lab" data-pairs hidden>
+  <h3>Какие переходы исчезнут?</h3>
+  <p>В ряду шесть часов. Прежде чем менять отметки, предскажи число доступных пар. Отметка означает, что измерение пропало.</p>
+  <fieldset><legend>Пропущенные часы UTC</legend>
+    {{ range seq 0 5 }}<label style="display:inline-block;padding:.5rem"><input type="checkbox" {{ if eq . 2 }}checked{{ end }}> {{ printf "%02d" . }}:00</label>{{ end }}
+  </fieldset>
+  <output style="display:block;margin:1rem 0" aria-live="polite"></output>
+  <button type="button">Сбросить</button>
+</section>
+<script>
+(() => {
+  const box = document.currentScript.previousElementSibling;
+  const items = [...box.querySelectorAll('input')];
+  function render() {
+    const valid = [], lost = [];
+    for (let i=1;i<items.length;i++) {
+      (items[i-1].checked || items[i].checked ? lost : valid).push((i-1)+'→'+i);
+    }
+    box.querySelector('output').textContent = 'Доступно '+valid.length+' из 5. '+
+      (valid.length ? 'Проверяем '+valid.join(', ')+'. ' : 'Среднюю ошибку вычислить нельзя. ')+
+      (lost.length ? 'Нет пары для '+lost.join(', ')+'.' : 'Все соседи на месте.');
+  }
+  box.addEventListener('change',render);
+  box.querySelector('button').onclick=()=>{items.forEach((v,i)=>v.checked=i===2);render();};
+  box.hidden=false;
+  render();
+})();
+</script>
