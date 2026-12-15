@@ -9,8 +9,18 @@ class Detector:
     model_version: str
     threshold: float
 
+
+def _unique_fields(pairs):
+    fields = {}
+    for key, value in pairs:
+        if key in fields:
+            raise ValueError(f"duplicate field: {key}")
+        fields[key] = value
+    return fields
+
+
 def load_detector(document):
-    raw = json.loads(document)
+    raw = json.loads(document, object_pairs_hook=_unique_fields)
     if type(raw) is not dict or set(raw) != {"schema", "model", "threshold"}:
         raise ValueError("unexpected configuration fields")
     if type(raw["schema"]) is not int or raw["schema"] != 1:

@@ -1,1 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 220"><title>Эталон отличается от метки качества</title><rect width="760" height="220" rx="14" fill="#eef5fb"/><g font-family="Arial,sans-serif" fill="#172944"><text x="30" y="46" font-size="25" font-weight="bold">Эталон отличается от метки качества</text><rect x="30" y="65" width="700" height="35" rx="7" fill="#fff"/><text x="46" y="89" font-size="19">краевая царапина: истинный дефект</text><rect x="30" y="109" width="700" height="35" rx="7" fill="#fff"/><text x="46" y="133" font-size="19">версия contrast-a возвращает ноль</text><rect x="30" y="153" width="700" height="35" rx="7" fill="#cce2fb"/><text x="46" y="177" font-size="19">тест фиксирует текущую ошибку перед переносом</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 283" role="img">
+  <title>Эталон поведения и истинная метка</title>
+  <rect x="0" y="0" width="640" height="283" fill="#f3f6fa" rx="14"/>
+  <g font-family="Arial, sans-serif" fill="#111827" font-size="21">
+    <text x="24" y="46" font-size="28" font-weight="700">Эталон поведения и истинная метка</text>
+    <rect x="24" y="79" width="592" height="42" fill="#dbeafe" rx="5"/><text x="38" y="107" font-size="19">Кадр</text><text x="258" y="107" text-anchor="middle" font-size="17" font-weight="700">Балл</text><text x="411" y="107" text-anchor="middle" font-size="17" font-weight="700">label</text><text x="548" y="107" text-anchor="middle" font-size="17" font-weight="700">truth</text>
+<rect x="24" y="128" width="592" height="42" fill="#fff" rx="5"/><text x="38" y="156" font-size="19">Край</text><text x="258" y="156" text-anchor="middle" font-size="20">0,000000</text><text x="411" y="156" text-anchor="middle" font-size="20">0</text><text x="548" y="156" text-anchor="middle" font-size="20">1</text>
+<rect x="24" y="177" width="592" height="42" fill="#fff" rx="5"/><text x="38" y="205" font-size="19">Шум</text><text x="258" y="205" text-anchor="middle" font-size="20">0,501961</text><text x="411" y="205" text-anchor="middle" font-size="20">1</text><text x="548" y="205" text-anchor="middle" font-size="20">0</text><text x="320" y="250" text-anchor="middle" font-size="18">Оба эталона совпадают с текущей версией</text>
+  </g>
+</svg>

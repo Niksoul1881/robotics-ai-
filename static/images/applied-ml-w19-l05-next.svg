@@ -1,1 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 220"><title>Следующая граница: HTTP</title><rect width="760" height="220" rx="14" fill="#eef5fb"/><g font-family="Arial,sans-serif" fill="#172944"><text x="30" y="46" font-size="25" font-weight="bold">Следующая граница: HTTP</text><rect x="30" y="65" width="700" height="35" rx="7" fill="#fff"/><text x="46" y="89" font-size="19">обработчик принимает кадр</text><rect x="30" y="109" width="700" height="35" rx="7" fill="#fff"/><text x="46" y="133" font-size="19">ядро выполняет проверенное вычисление</text><rect x="30" y="153" width="700" height="35" rx="7" fill="#cce2fb"/><text x="46" y="177" font-size="19">ответ несёт версию, балл и класс</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 287" role="img">
+  <title>Один кадр, два пути к ядру</title>
+  <rect x="0" y="0" width="640" height="287" fill="#f3f6fa" rx="14"/>
+  <g font-family="Arial, sans-serif" fill="#111827" font-size="21">
+    <text x="24" y="46" font-size="28" font-weight="700">Один кадр, два пути к ядру</text>
+    <text x="320" y="88" text-anchor="middle" font-weight="700">Эталонный кадр</text><path d="M320 100L320 115" fill="none" stroke="#64748b" stroke-width="2"/><path d="M168 115L472 115" fill="none" stroke="#64748b" stroke-width="2"/><path d="M168 115L168 132" fill="none" stroke="#64748b" stroke-width="2"/><rect x="28" y="132" width="280" height="77" fill="#dbeafe" rx="7" stroke="#64748b"/><text x="168" y="164" text-anchor="middle" font-weight="700">Прямой вызов</text><text x="168" y="192" text-anchor="middle" font-size="17">predict(pixels, config)</text>
+<path d="M472 115L472 132" fill="none" stroke="#64748b" stroke-width="2"/><rect x="332" y="132" width="280" height="77" fill="#dcfce7" rx="7" stroke="#64748b"/><text x="472" y="164" text-anchor="middle" font-weight="700">Через интерфейс</text><text x="472" y="192" text-anchor="middle" font-size="17">POST /predict</text><text x="320" y="259" text-anchor="middle" font-size="19">Сверяем версию, балл и класс</text>
+  </g>
+</svg>

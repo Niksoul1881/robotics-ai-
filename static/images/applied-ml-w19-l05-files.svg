@@ -1,1 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 220"><title>Четыре части стартового пакета</title><rect width="760" height="220" rx="14" fill="#eef5fb"/><g font-family="Arial,sans-serif" fill="#172944"><text x="30" y="46" font-size="25" font-weight="bold">Четыре части стартового пакета</text><rect x="30" y="65" width="700" height="35" rx="7" fill="#fff"/><text x="46" y="89" font-size="19">detector.py: правило и вход</text><rect x="30" y="109" width="700" height="35" rx="7" fill="#fff"/><text x="46" y="133" font-size="19">detector.json: версия и порог</text><rect x="30" y="153" width="700" height="35" rx="7" fill="#cce2fb"/><text x="46" y="177" font-size="19">fixtures.json + verify.py: эталоны и проверки</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 302" role="img">
+  <title>Из чего состоит пакет</title>
+  <rect x="0" y="0" width="640" height="302" fill="#f3f6fa" rx="14"/>
+  <g font-family="Arial, sans-serif" fill="#111827" font-size="21">
+    <text x="24" y="46" font-size="28" font-weight="700">Из чего состоит пакет</text>
+    <rect x="24" y="77" width="289" height="58" fill="#dbeafe" rx="7" stroke="#64748b"/><text x="36" y="100" font-size="17" font-weight="700">detector.py</text><text x="36" y="124" font-size="16">Валидация и расчёт</text>
+<rect x="323" y="77" width="289" height="58" fill="#fff" rx="7" stroke="#64748b"/><text x="335" y="100" font-size="17" font-weight="700">detector.json</text><text x="335" y="124" font-size="16">Действующие настройки</text>
+<rect x="24" y="144" width="289" height="58" fill="#fff" rx="7" stroke="#64748b"/><text x="36" y="167" font-size="17" font-weight="700">detector-candidate.json</text><text x="36" y="191" font-size="16">Настройки кандидата</text>
+<rect x="323" y="144" width="289" height="58" fill="#fff" rx="7" stroke="#64748b"/><text x="335" y="167" font-size="17" font-weight="700">example-frame.json</text><text x="335" y="191" font-size="16">Кадр для запуска</text>
+<rect x="24" y="211" width="289" height="58" fill="#fff" rx="7" stroke="#64748b"/><text x="36" y="234" font-size="17" font-weight="700">fixtures.json</text><text x="36" y="258" font-size="16">Эталоны и истинные метки</text>
+<rect x="323" y="211" width="289" height="58" fill="#dbeafe" rx="7" stroke="#64748b"/><text x="335" y="234" font-size="17" font-weight="700">verify.py</text><text x="335" y="258" font-size="16">Сверка и откат</text>
+  </g>
+</svg>
