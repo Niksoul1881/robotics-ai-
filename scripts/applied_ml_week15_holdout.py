@@ -59,21 +59,29 @@ def common_rows(rows, baseline, candidate):
 
 
 def main():
-    first,last,rows,baseline,candidate = replay_final()
-    common = common_rows(rows,baseline,candidate)
-    print(f"final={first}..{last} releases={len(rows)} common={len(common)}")
-    for name,col in [("weekly",baseline),("combined",candidate)]:
-        coverage = sum(r[col] is not None for r in rows)
-        value = mean(abs(r[col]-r[-1]) for r in common)
-        print(f"{name}: forecasts={coverage}/{len(rows)} MAE={value:.2f}")
-    improved = sum(abs(r[candidate]-r[-1]) < abs(r[baseline]-r[-1]) for r in common)
-    worse = sum(abs(r[candidate]-r[-1]) > abs(r[baseline]-r[-1]) for r in common)
-    print(f"paired: improved={improved} tied={len(common)-improved-worse} worse={worse}")
-    for sku,index in [("A",57),("B",60),("A",64)]:
-        day = START+timedelta(days=index)
-        row = next(r for r in rows if r[:2] == (sku,day))
-        print(f"{sku} {day}: weekly={row[baseline]:g} combined={row[candidate]:g} "
-              f"fact={row[-1]} plan={row[6]} stock={row[7]}")
+    first, last, rows, baseline, candidate = replay_final()
+    common = common_rows(rows, baseline, candidate)
+    known = sum(row[-1] is not None for row in rows)
+    print(f"final={first}..{last} releases={len(rows)} known={known} common={len(common)}")
+    for col in (baseline, candidate):
+        forecasts = sum(row[col] is not None for row in rows)
+        errors = [abs(row[col] - row[-1]) for row in common]
+        mae = f"{mean(errors):.2f}" if errors else "unavailable"
+        print(f"{POLICIES[col - 2]}: forecasts={forecasts}/{len(rows)} "
+              f"sum AE={sum(errors):g} MAE={mae}")
+    deltas = [abs(row[candidate] - row[-1]) - abs(row[baseline] - row[-1]) for row in common]
+    improved = sum(delta < 0 for delta in deltas)
+    worse = sum(delta > 0 for delta in deltas)
+    print(f"paired: improved={improved} tied={len(common) - improved - worse} "
+          f"worse={worse} sum delta AE={sum(deltas):+g}")
+    examples = {("A", 57), ("B", 60), ("A", 64), ("B", 65), ("B", 66)}
+    for row in rows:
+        sku, day = row[:2]
+        if (sku, (day - START).days) in examples:
+            actual = row[-1]
+            signed = row[candidate] - actual if None not in (row[candidate], actual) else None
+            print(f"{sku} {day}: base={row[baseline]} candidate={row[candidate]} "
+                  f"fact={actual} plan={row[6]} stock={row[7]} signed={signed}")
 
 
 if __name__ == "__main__":
