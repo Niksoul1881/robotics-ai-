@@ -97,6 +97,9 @@
             {{ partial "lesson-prereq.html" . }}
                     {{ partial "lesson-solvers.html" . }}
         </header>
+        {{ if and (eq .Section "applied-ml") (eq .File.BaseFileName "week-01-lesson-01") }}
+            {{ partial "grid-practice.html" . }}
+        {{ end }}
 
         <!-- Оглавление урока -->
         {{ if .TableOfContents }}

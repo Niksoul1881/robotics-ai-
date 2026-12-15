@@ -1,0 +1,46 @@
+<section class="grid-lab" id="praktika-01" aria-labelledby="grid-lab-title">
+  <div class="grid-lab-meta">Практика 01 · 90 минут · Python и SQL</div>
+  <h2 id="grid-lab-title">Электросеть. Прогноз на час вперёд</h2>
+  <p>Датчик пропустил измерение. Как предсказать нагрузку и проверить ошибку, если часть данных отсутствует? Попробуй до первого урока или сразу после него.</p>
+  <a class="grid-lab-download" href="{{ "practice/01-grid.zip" | relURL }}" download="01-grid.zip">Скачать практику ↓ ZIP</a>
+  <details>
+    <summary>Как запустить и проверить себя</summary>
+    <p>На компьютере распакуй архив и открой папку в VS Code. Нужен Python 3.10 или новее. Все библиотеки уже входят в Python.</p>
+    <ol>
+      <li>Открой README.md. Запиши прогнозы вручную в report.md.</li>
+      <li>Дополни grid.py и duplicates.sql. Если застрял, загляни в hints.md.</li>
+      <li>В терминале этой папки выполни <code>python check.py</code>. В начале проходит 1 из 11 проверок. Для проверки только SQL выполни <code>python check.py sql</code>.</li>
+      <li>После 11 из 11 объясни, почему завтрашним показанием нельзя заполнить сегодняшний пропуск.</li>
+    </ol>
+  </details>
+  <div class="grid-lab-checks" hidden>
+    <span aria-live="polite"></span>
+    <label><input type="checkbox" value="python"> Прогноз и ошибка</label>
+    <label><input type="checkbox" value="sql"> Поиск дублей</label>
+    <label><input type="checkbox" value="report"> Защита решения</label>
+  </div>
+</section>
+<script>
+(() => {
+  const box = document.getElementById('praktika-01').querySelector('.grid-lab-checks');
+  const checks = [...box.querySelectorAll('input')];
+  const key = 'applied-ml:01-grid:v1';
+  function update(save) {
+    let local = true;
+    try {
+      if (save) localStorage.setItem(key, checks.filter(c => c.checked).map(c => c.value).join(','));
+      else {
+        const values = (localStorage.getItem(key) || '').split(',');
+        checks.forEach(c => c.checked = values.includes(c.value));
+      }
+    } catch { local = false; }
+    box.querySelector('span').textContent = 'Мои отметки · ' + checks.filter(c => c.checked).length +
+      ' из 3 · ' + (local ? 'в этом браузере' : 'без сохранения');
+  }
+  box.addEventListener('change', () => update(true));
+  window.addEventListener('pageshow', () => update(false));
+  window.addEventListener('storage', e => { if (e.key === key) update(false); });
+  update(false);
+  box.hidden = false;
+})();
+</script>

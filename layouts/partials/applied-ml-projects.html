@@ -4,6 +4,7 @@
         {{ with site.GetPage "/applied-ml/week-01-lesson-01" }}<a href="{{ .RelPermalink }}" class="btn btn-primary">Начать с урока 1.1</a>{{ end }}
         <a href="#programma-kursa">К списку уроков ↓</a>
     </div>
+    {{ partial "grid-practice.html" . }}
     <h2 id="proekty-kursa">Проекты по ходу курса</h2>
     {{ range site.Data.applied_ml_projects }}
     {{ $checkpoint := .checkpoint }}

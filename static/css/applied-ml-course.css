@@ -7,6 +7,38 @@
     text-align: left;
 }
 
+.grid-lab {
+    scroll-margin-top: 100px;
+    margin: 20px 0 32px;
+    padding: clamp(16px, 3vw, 28px);
+    border: 1px solid #c9dedb;
+    border-radius: 16px;
+    background: #f3faf8;
+    color: #173c38;
+    text-align: left;
+    overflow-wrap: anywhere;
+}
+.grid-lab-meta { font-size: .88rem; font-weight: 700; color: #14665b; }
+.grid-lab h2#grid-lab-title { margin: 8px 0 12px; font-size: 1.45rem; line-height: 1.25; padding: 0; border: 0; }
+.grid-lab p, .grid-lab ol { margin: 10px 0; line-height: 1.55; }
+.grid-lab ol { padding-left: 1.4em; }
+.grid-lab a.grid-lab-download {
+    display: inline-block;
+    margin: 6px 0 12px;
+    background: #116357;
+    border-radius: 9px;
+    padding: 12px 18px;
+    font-weight: 700;
+    color: white;
+    text-decoration: none;
+}
+.grid-lab a.grid-lab-download:hover { background: #094c43; }
+.grid-lab summary { cursor: pointer; padding: 8px 0; font-weight: 650; }
+.grid-lab-checks:not([hidden]) { display: flex; flex-wrap: wrap; gap: 0 18px; border-top: 1px solid #c9dedb; margin-top: 12px; padding-top: 12px; }
+.grid-lab-checks span { width: 100%; font-size: .9rem; }
+.grid-lab-checks label { display: flex; align-items: center; gap: 8px; min-height: 44px; cursor: pointer; }
+.grid-lab-checks input { width: 18px; height: 18px; accent-color: #116357; }
+
 .applied-ml-navigation a,
 .applied-ml-start > a:not(.btn),
 .applied-ml-project-body a,
