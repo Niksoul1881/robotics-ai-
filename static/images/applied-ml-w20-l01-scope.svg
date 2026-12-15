@@ -1,1 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 220"><title>Граница текущего этапа</title><rect width="760" height="220" rx="14" fill="#eef5fb"/><g font-family="Arial,sans-serif" fill="#172944"><text x="30" y="46" font-size="25" font-weight="bold">Граница текущего этапа</text><rect x="30" y="65" width="700" height="35" rx="7" fill="#fff"/><text x="46" y="89" font-size="19">сервер на 127.0.0.1</text><rect x="30" y="109" width="700" height="35" rx="7" fill="#fff"/><text x="46" y="133" font-size="19">проверка использует временный порт</text><rect x="30" y="153" width="700" height="35" rx="7" fill="#cce2fb"/><text x="46" y="177" font-size="19">Docker и версия развёртывания впереди</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 286" role="img">
+  <title>Два режима локального запуска</title>
+  <rect x="0" y="0" width="640" height="286" fill="#f3f6fa" rx="14"/>
+  <g font-family="Arial, sans-serif" fill="#111827" font-size="21">
+    <text x="24" y="46" font-size="28" font-weight="700">Два режима локального запуска</text>
+    <rect x="24" y="80" width="292" height="166" fill="#dbeafe" rx="7" stroke="#64748b"/><text x="40" y="113" font-weight="700">Вручную</text><text x="40" y="150" font-size="17">127.0.0.1:8000</text><text x="40" y="186" font-size="17">Второй терминал</text><text x="40" y="221" font-size="17">Остановка Ctrl+C</text>
+<rect x="324" y="80" width="292" height="166" fill="#dcfce7" rx="7" stroke="#64748b"/><text x="340" y="113" font-weight="700">Автоматически</text><text x="340" y="150" font-size="17">127.0.0.1: свободный порт</text><text x="340" y="186" font-size="17">Свой экземпляр сервера</text><text x="340" y="221" font-size="17">Завершение в finally</text>
+  </g>
+</svg>

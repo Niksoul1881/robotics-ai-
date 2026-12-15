@@ -1,1 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 220"><title>Один эталон, два пути</title><rect width="760" height="220" rx="14" fill="#eef5fb"/><g font-family="Arial,sans-serif" fill="#172944"><text x="30" y="46" font-size="25" font-weight="bold">Один эталон, два пути</text><rect x="30" y="65" width="700" height="35" rx="7" fill="#fff"/><text x="46" y="89" font-size="19">кадр → вызов predict напрямую</text><rect x="30" y="109" width="700" height="35" rx="7" fill="#fff"/><text x="46" y="133" font-size="19">тот же кадр → HTTP → predict</text><rect x="30" y="153" width="700" height="35" rx="7" fill="#cce2fb"/><text x="46" y="177" font-size="19">сверяем версию, балл и класс</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 290" role="img">
+  <title>Один кадр, две дороги к ответу</title>
+  <rect x="0" y="0" width="640" height="290" fill="#f3f6fa" rx="14"/>
+  <g font-family="Arial, sans-serif" fill="#111827" font-size="21">
+    <text x="24" y="46" font-size="28" font-weight="700">Один кадр, две дороги к ответу</text>
+    <text x="320" y="90" text-anchor="middle" font-weight="700">Эталонные пиксели</text><path d="M320 101L320 118" fill="none" stroke="#64748b" stroke-width="2"/><path d="M162 118L478 118" fill="none" stroke="#64748b" stroke-width="2"/><path d="M162 118L162 136" fill="none" stroke="#64748b" stroke-width="2"/><rect x="27" y="136" width="270" height="73" fill="#dbeafe" rx="7" stroke="#64748b"/><text x="162" y="165" text-anchor="middle" font-size="20" font-weight="700">Прямой predict</text><text x="162" y="192" text-anchor="middle" font-size="17">Балл и класс</text>
+<path d="M478 118L478 136" fill="none" stroke="#64748b" stroke-width="2"/><rect x="343" y="136" width="270" height="73" fill="#dcfce7" rx="7" stroke="#64748b"/><text x="478" y="165" text-anchor="middle" font-size="20" font-weight="700">HTTP /predict</text><text x="478" y="192" text-anchor="middle" font-size="17">Версия, балл и класс</text><text x="320" y="255" text-anchor="middle" font-size="18">Сравниваем оба результата с сохранённым эталоном</text>
+  </g>
+</svg>

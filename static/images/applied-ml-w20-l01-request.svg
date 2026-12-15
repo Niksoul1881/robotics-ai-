@@ -1,1 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 220"><title>Запрос и ответ</title><rect width="760" height="220" rx="14" fill="#eef5fb"/><g font-family="Arial,sans-serif" fill="#172944"><text x="30" y="46" font-size="25" font-weight="bold">Запрос и ответ</text><rect x="30" y="65" width="700" height="35" rx="7" fill="#fff"/><text x="46" y="89" font-size="19">POST /predict</text><rect x="30" y="109" width="700" height="35" rx="7" fill="#fff"/><text x="46" y="133" font-size="19">JSON: pixels → матрица 7×7</text><rect x="30" y="153" width="700" height="35" rx="7" fill="#cce2fb"/><text x="46" y="177" font-size="19">200: model, score, label</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 274" role="img">
+  <title>Запрос и ответ детектора</title>
+  <rect x="0" y="0" width="640" height="274" fill="#f3f6fa" rx="14"/>
+  <g font-family="Arial, sans-serif" fill="#111827" font-size="21">
+    <text x="24" y="46" font-size="28" font-weight="700">Запрос и ответ детектора</text>
+    <rect x="24" y="78" width="278" height="155" fill="#dbeafe" rx="7" stroke="#64748b"/><rect x="338" y="78" width="278" height="155" fill="#dcfce7" rx="7" stroke="#64748b"/><text x="163" y="111" text-anchor="middle" font-weight="700">POST /predict</text><text x="477" y="111" text-anchor="middle" font-weight="700">200 OK</text><text x="38" y="151" font-size="18">application/json</text><text x="352" y="151" font-size="18">model: contrast-a</text><text x="38" y="190" font-size="18">pixels: матрица 7 × 7</text><text x="352" y="184" font-size="18">score: 0,501961</text><text x="352" y="211" font-size="18">label: 1</text><text x="320" y="160" text-anchor="middle" font-size="26">→</text>
+  </g>
+</svg>
