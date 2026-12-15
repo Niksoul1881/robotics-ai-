@@ -2,6 +2,10 @@
 <nav class="applied-ml-navigation" aria-label="Навигация курса">
     <a href="{{ site.Home.RelPermalink }}">← Промышленный ML</a>
     <a href="{{ $course }}#marshrut">Маршрут ML Engineer</a>
+    {{ if and .IsPage (not .Params.kind_ml) }}
     <a href="{{ $course }}#programma-kursa">Оглавление 120 уроков</a>
     <a href="{{ $course }}#proekty-kursa">Проекты прежнего курса</a>
+    {{ else }}
+    <a href="{{ $course }}#month-one">Первый месяц</a>
+    {{ end }}
 </nav>

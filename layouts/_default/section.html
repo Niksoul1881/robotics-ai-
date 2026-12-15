@@ -22,16 +22,16 @@
                   {{ range $i, $label := slice "Основы" "Нейросети" "Специализация" }}
                   <li><a class="lesson-nav-link" href="#year-{{ add $i 1 }}">Год {{ add $i 1 }} · {{ $label }}</a></li>
                   {{ end }}
-                  <li><a class="lesson-nav-link" href="#archive"><strong>Прежний курс · 120 уроков</strong></a></li>
-                {{ end }}
+                  {{ range (where .RegularPagesRecursive "Params.kind_ml" "!=" nil).ByWeight }}
+                  <li class="lesson-nav-item"><a class="lesson-nav-link" href="{{ .RelPermalink }}"><span class="lesson-number">{{ .Weight }}</span><span>{{ .Title }}</span></a></li>
+                  {{ end }}
+                {{ else }}
                 <!-- Числовая сортировка по номеру урока (не по строке — иначе 100 встаёт раньше 76) -->
                 {{ $items := slice }}
                 {{ range .CurrentSection.RegularPages }}
                     {{ $numMatch := findRE "^[0-9]+" .File.BaseFileName }}
                     {{ $num := 0 }}
-                    {{ if eq $.Section "applied-ml" }}
-                        {{ $num = .Weight }}
-                    {{ else if $numMatch }}
+                    {{ if $numMatch }}
                         {{ $trimmed := strings.TrimLeft "0" (index $numMatch 0) }}
                         {{ if ne $trimmed "" }}
                             {{ $num = int $trimmed }}
@@ -44,11 +44,12 @@
                 <li class="lesson-nav-item">
                     <a href="{{ $p.Permalink }}" class="lesson-nav-link">
                         <span class="lesson-number">
-                            {{ if eq $.Section "applied-ml" }}{{ printf "%d.%d" (add (div (sub .num 1) 5) 1) (add (mod (sub .num 1) 5) 1) }}{{ else }}{{ .num }}{{ end }}
+                            {{ .num }}
                         </span>
                         <span>{{ $p.Title }}</span>
                     </a>
                 </li>
+                {{ end }}
                 {{ end }}
             </ul>
         </nav>
@@ -63,8 +64,11 @@
 
             {{ if eq .Section "applied-ml" }}
             {{ partial "ml-route.html" . }}
+            <details id="archive">
+            <summary>Архив · 120 необязательных уроков и проекты</summary>
             {{ partial "applied-ml-projects.html" . }}
             <div class="lesson-content applied-ml-toc">{{ .Content }}</div>
+            </details>
             {{ else }}
             <div class="welcome-card">
                 <h2>Выбери урок</h2>

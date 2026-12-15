@@ -150,3 +150,6 @@
     border-left: 4px solid #ea580c;
     background: #fff7ed;
 }
+#archive { margin: 3rem 0 2rem; border-top: 1px solid #d6e0e0; }
+#archive > summary { cursor: pointer; padding: 1rem 0; color: #475569; }
+#archive, #archive [id] { scroll-margin-top: 6rem; }

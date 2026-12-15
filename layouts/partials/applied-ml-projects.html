@@ -1,5 +1,4 @@
 <section class="applied-ml-projects" aria-labelledby="proekty-kursa">
-    <h2 id="archive">Прежний курс · 120 уроков</h2>
     <p>Здесь собраны все материалы прежней программы на 24 недели. Примеры с продажами и доставкой можно проходить по желанию.</p>
     <div class="applied-ml-start">
         {{ with site.GetPage "/applied-ml/week-01-lesson-01" }}<a href="{{ .RelPermalink }}" class="btn btn-primary">Начать с урока 1.1</a>{{ end }}
@@ -22,9 +21,15 @@
 </section>
 <script>
     function openLinkedProject() {
-        const target = document.getElementById(location.hash.slice(1));
-        if (target?.classList.contains('applied-ml-project')) target.open = true;
+        const archive = document.getElementById('archive');
+        let id = location.hash.slice(1);
+        try { id = decodeURIComponent(id); } catch { return; }
+        const target = document.getElementById(id);
+        if (!target || !archive.contains(target)) return;
+        archive.open = true;
+        if (target.classList.contains('applied-ml-project')) target.open = true;
+        target.scrollIntoView();
     }
-    openLinkedProject();
+    document.addEventListener('DOMContentLoaded', openLinkedProject);
     window.addEventListener('hashchange', openLinkedProject);
 </script>

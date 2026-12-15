@@ -42,7 +42,7 @@
                     <li class="lesson-nav-item">
                         <a href="{{ $p.Permalink }}" class="lesson-nav-link {{ if eq $p.Permalink $.Permalink }}active{{ end }}">
                             <span class="lesson-number">
-                                {{ if eq $.Section "applied-ml" }}{{ printf "%d.%d" (add (div (sub .num 1) 5) 1) (add (mod (sub .num 1) 5) 1) }}{{ else }}{{ $p.Params.lesson_in_course | default .num }}{{ end }}
+                                {{ if $p.Params.kind_ml }}{{ .num }}{{ else if eq $.Section "applied-ml" }}{{ printf "%d.%d" (add (div (sub .num 1) 5) 1) (add (mod (sub .num 1) 5) 1) }}{{ else }}{{ $p.Params.lesson_in_course | default .num }}{{ end }}
                             </span>
                             <span>{{ $p.Title }}</span>
                         </a>
