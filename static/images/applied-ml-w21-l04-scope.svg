@@ -3,5 +3,5 @@
   <defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5 0 7Z" fill="#90d5db"/></marker></defs>
   <rect width="640" height="216" rx="20" fill="#0b283c"/>
   <text x="30" y="40" font-size="26" font-weight="700">Репетиция и качество</text>
-  <rect x="26" y="64" width="204" height="54" rx="14" fill="#13445a"/><text x="128" y="98" text-anchor="middle">Маршрут</text><text x="252" y="98" >Запрос действительно пришёл к B</text><rect x="26" y="133" width="204" height="54" rx="14" fill="#13445a"/><text x="128" y="167" text-anchor="middle">Цена ошибок</text><text x="252" y="167" >Пропуски и тревоги считаются отдельно</text>
+  <rect x="26" y="64" width="204" height="54" rx="14" fill="#13445a"/><text x="128" y="98" text-anchor="middle">Маршрут</text><text x="252" y="98" >Клиент получил ответ B</text><rect x="26" y="133" width="204" height="54" rx="14" fill="#13445a"/><text x="128" y="167" text-anchor="middle">Цена ошибок</text><text x="252" y="167" >Пропуски и ложные тревоги</text>
 </svg>
