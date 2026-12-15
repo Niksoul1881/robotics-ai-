@@ -1,1 +1,56 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 220"><title>Что принимает детектор</title><rect width="760" height="220" rx="14" fill="#eef5fb"/><g font-family="Arial,sans-serif" fill="#172944"><text x="30" y="46" font-size="25" font-weight="bold">Что принимает детектор</text><rect x="30" y="65" width="700" height="35" rx="7" fill="#fff"/><text x="46" y="89" font-size="19">один кадр 7×7 в оттенках серого</text><rect x="30" y="109" width="700" height="35" rx="7" fill="#fff"/><text x="46" y="133" font-size="19">каждое значение — целое от 0 до 255</text><rect x="30" y="153" width="700" height="35" rx="7" fill="#cce2fb"/><text x="46" y="177" font-size="19">не принимаем дроби и строки</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 302" role="img">
+  <title>Формат исходного кадра</title>
+  <rect x="0" y="0" width="640" height="302" fill="#f3f6fa" rx="14"/>
+  <g font-family="Arial, sans-serif" fill="#111827" font-size="21">
+    <text x="24" y="46" font-size="28" font-weight="700">Формат исходного кадра</text>
+    <rect x="39" y="81" width="26" height="26" fill="#c0c0c0" stroke="#64748b"/>
+<rect x="65" y="81" width="26" height="26" fill="#c0c0c0" stroke="#64748b"/>
+<rect x="91" y="81" width="26" height="26" fill="#c0c0c0" stroke="#64748b"/>
+<rect x="117" y="81" width="26" height="26" fill="#404040" stroke="#64748b"/>
+<rect x="143" y="81" width="26" height="26" fill="#c0c0c0" stroke="#64748b"/>
+<rect x="169" y="81" width="26" height="26" fill="#c0c0c0" stroke="#64748b"/>
+<rect x="195" y="81" width="26" height="26" fill="#c0c0c0" stroke="#64748b"/>
+<rect x="39" y="107" width="26" height="26" fill="#c0c0c0" stroke="#64748b"/>
+<rect x="65" y="107" width="26" height="26" fill="#c0c0c0" stroke="#64748b"/>
+<rect x="91" y="107" width="26" height="26" fill="#c0c0c0" stroke="#64748b"/>
+<rect x="117" y="107" width="26" height="26" fill="#404040" stroke="#64748b"/>
+<rect x="143" y="107" width="26" height="26" fill="#c0c0c0" stroke="#64748b"/>
+<rect x="169" y="107" width="26" height="26" fill="#c0c0c0" stroke="#64748b"/>
+<rect x="195" y="107" width="26" height="26" fill="#c0c0c0" stroke="#64748b"/>
+<rect x="39" y="133" width="26" height="26" fill="#c0c0c0" stroke="#64748b"/>
+<rect x="65" y="133" width="26" height="26" fill="#c0c0c0" stroke="#64748b"/>
+<rect x="91" y="133" width="26" height="26" fill="#c0c0c0" stroke="#64748b"/>
+<rect x="117" y="133" width="26" height="26" fill="#404040" stroke="#64748b"/>
+<rect x="143" y="133" width="26" height="26" fill="#c0c0c0" stroke="#64748b"/>
+<rect x="169" y="133" width="26" height="26" fill="#c0c0c0" stroke="#64748b"/>
+<rect x="195" y="133" width="26" height="26" fill="#c0c0c0" stroke="#64748b"/>
+<rect x="39" y="159" width="26" height="26" fill="#c0c0c0" stroke="#64748b"/>
+<rect x="65" y="159" width="26" height="26" fill="#c0c0c0" stroke="#64748b"/>
+<rect x="91" y="159" width="26" height="26" fill="#c0c0c0" stroke="#64748b"/>
+<rect x="117" y="159" width="26" height="26" fill="#404040" stroke="#64748b"/>
+<rect x="143" y="159" width="26" height="26" fill="#c0c0c0" stroke="#64748b"/>
+<rect x="169" y="159" width="26" height="26" fill="#c0c0c0" stroke="#64748b"/>
+<rect x="195" y="159" width="26" height="26" fill="#c0c0c0" stroke="#64748b"/>
+<rect x="39" y="185" width="26" height="26" fill="#c0c0c0" stroke="#64748b"/>
+<rect x="65" y="185" width="26" height="26" fill="#c0c0c0" stroke="#64748b"/>
+<rect x="91" y="185" width="26" height="26" fill="#c0c0c0" stroke="#64748b"/>
+<rect x="117" y="185" width="26" height="26" fill="#404040" stroke="#64748b"/>
+<rect x="143" y="185" width="26" height="26" fill="#c0c0c0" stroke="#64748b"/>
+<rect x="169" y="185" width="26" height="26" fill="#c0c0c0" stroke="#64748b"/>
+<rect x="195" y="185" width="26" height="26" fill="#c0c0c0" stroke="#64748b"/>
+<rect x="39" y="211" width="26" height="26" fill="#c0c0c0" stroke="#64748b"/>
+<rect x="65" y="211" width="26" height="26" fill="#c0c0c0" stroke="#64748b"/>
+<rect x="91" y="211" width="26" height="26" fill="#c0c0c0" stroke="#64748b"/>
+<rect x="117" y="211" width="26" height="26" fill="#404040" stroke="#64748b"/>
+<rect x="143" y="211" width="26" height="26" fill="#c0c0c0" stroke="#64748b"/>
+<rect x="169" y="211" width="26" height="26" fill="#c0c0c0" stroke="#64748b"/>
+<rect x="195" y="211" width="26" height="26" fill="#c0c0c0" stroke="#64748b"/>
+<rect x="39" y="237" width="26" height="26" fill="#c0c0c0" stroke="#64748b"/>
+<rect x="65" y="237" width="26" height="26" fill="#c0c0c0" stroke="#64748b"/>
+<rect x="91" y="237" width="26" height="26" fill="#c0c0c0" stroke="#64748b"/>
+<rect x="117" y="237" width="26" height="26" fill="#404040" stroke="#64748b"/>
+<rect x="143" y="237" width="26" height="26" fill="#c0c0c0" stroke="#64748b"/>
+<rect x="169" y="237" width="26" height="26" fill="#c0c0c0" stroke="#64748b"/>
+<rect x="195" y="237" width="26" height="26" fill="#c0c0c0" stroke="#64748b"/><text x="267" y="119" font-weight="700">7 строк по 7 пикселей</text><text x="267" y="165" >Один канал яркости</text><text x="267" y="207" >Целые числа 0…255</text><text x="267" y="247" font-size="18">Пример: фон 192, полоса 64</text>
+  </g>
+</svg>

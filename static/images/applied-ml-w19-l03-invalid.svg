@@ -1,1 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 220"><title>Невалидный кадр не значит норма</title><rect width="760" height="220" rx="14" fill="#eef5fb"/><g font-family="Arial,sans-serif" fill="#172944"><text x="30" y="46" font-size="25" font-weight="bold">Невалидный кадр не значит норма</text><rect x="30" y="65" width="700" height="35" rx="7" fill="#fff"/><text x="46" y="89" font-size="19">дробный вход → отказ</text><rect x="30" y="109" width="700" height="35" rx="7" fill="#fff"/><text x="46" y="133" font-size="19">не семь строк → отказ</text><rect x="30" y="153" width="700" height="35" rx="7" fill="#cce2fb"/><text x="46" y="177" font-size="19">нет предсказания, пока вход не исправлен</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 267" role="img">
+  <title>Класс и отказ — разные ответы</title>
+  <rect x="0" y="0" width="640" height="267" fill="#f3f6fa" rx="14"/>
+  <g font-family="Arial, sans-serif" fill="#111827" font-size="21">
+    <text x="24" y="46" font-size="28" font-weight="700">Класс и отказ — разные ответы</text>
+    <text x="320" y="91" text-anchor="middle" font-weight="700">Контроль формата</text><path d="M320 101L320 119" fill="none" stroke="#64748b" stroke-width="2"/><path d="M165 119L475 119" fill="none" stroke="#64748b" stroke-width="2"/><path d="M164 119L164 135" fill="none" stroke="#64748b" stroke-width="2"/><rect x="27" y="135" width="275" height="82" fill="#dcfce7" rx="7" stroke="#64748b"/><text x="164" y="165" text-anchor="middle" font-weight="700">Допустимый кадр</text><text x="164" y="197" text-anchor="middle" font-size="18">Балл и класс 0 или 1</text>
+<path d="M472 119L472 135" fill="none" stroke="#64748b" stroke-width="2"/><rect x="335" y="135" width="275" height="82" fill="#fee2e2" rx="7" stroke="#64748b"/><text x="472" y="165" text-anchor="middle" font-weight="700">Неверный формат</text><text x="472" y="197" text-anchor="middle" font-size="18">Исключение без класса</text>
+  </g>
+</svg>
