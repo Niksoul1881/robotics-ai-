@@ -28,32 +28,47 @@ def summarize(label, rows):
     if not common:
         raise ValueError("No comparable forecasts")
     scores = []
+    coverage = []
     for i, name in enumerate(NAMES):
-        coverage = sum(row[2][i] is not None for row in rows)
-        error = mean(abs(row[2][i]-row[3]) for row in common)
-        scores.append(error)
-        print(f"  {name}: forecasts={coverage}/{len(rows)} MAE={error:.2f}")
-    return scores
+        available = sum(row[2][i] is not None for row in rows)
+        errors = [abs(row[2][i] - row[3]) for row in common]
+        score = mean(errors)
+        coverage.append(available)
+        scores.append(score)
+        print(f"  {name}: forecasts={available}/{len(rows)} "
+              f"sum AE={sum(errors):g} MAE={score:.2f}")
+    return scores, coverage
 
 
 def main():
     history = indexed(synthetic_panel(days=28))
-    assortment = {sku: (START, START+timedelta(days=27)) for sku in ("A", "B")}
-    development = build_report(history, assortment, START+timedelta(days=14),
-                               START+timedelta(days=20))
-    scores = summarize("development", development)
-    chosen = min(range(len(NAMES)), key=lambda i: (scores[i], i))
-    assert NAMES[chosen] == "weekly_policy"
-    print(f"frozen={NAMES[chosen]}")
+    last = START + timedelta(days=27)
+    assortment = {sku: (START, last) for sku in ("A", "B")}
+    development = build_report(
+        history, assortment, START + timedelta(days=14), START + timedelta(days=20)
+    )
+    scores, coverage = summarize("development", development)
+    eligible = [i for i, count in enumerate(coverage) if count == len(development)]
+    if not eligible:
+        raise ValueError("No policy covers all development releases")
+    chosen = min(eligible, key=lambda i: (scores[i], i))
+    print(f"frozen={NAMES[chosen]} development coverage requirement={len(development)}/{len(development)}")
 
-    first, last = START+timedelta(days=21), START+timedelta(days=27)
+    first = START + timedelta(days=21)
     future = build_report(history, assortment, first, last)
-    changed = {**history, ("A", first): 999}
-    assert build_report(changed, assortment, first, first)[0][2] == future[0][2]
-    summarize("future", future)
+    strictly_past = {key: value for key, value in history.items() if key[1] < first}
+    first_day = [row for row in future if row[1] == first]
+    without_targets = build_report(strictly_past, assortment, first, first)
+    assert [(row[:3], row[4:]) for row in first_day] == [
+        (row[:3], row[4:]) for row in without_targets
+    ]
+    scores, coverage = summarize("future", future)
+    print(f"frozen future: {NAMES[chosen]} forecasts={coverage[chosen]}/{len(future)} "
+          f"common MAE={scores[chosen]:.2f}")
     for sku, day, predictions, actual, route, used in future:
         if route == "last_known" or predictions[0] == 0:
-            print(f"{sku} {day}: {route} from {used} forecast={predictions[0]} fact={actual}")
+            print(f"{sku} {day}: {route} from {used} weekly_policy={predictions[0]} "
+                  f"recent={predictions[1]} median7={predictions[2]} fact={actual}")
 
 
 if __name__ == "__main__":
