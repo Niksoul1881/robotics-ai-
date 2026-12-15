@@ -1,0 +1,52 @@
+<details class="grid-warmup" id="python-change" style="scroll-margin-top:100px">
+  <summary>Тест по Python · Что вернёт функция?</summary>
+  <p>Прочитай код без запуска. Попробуй назвать результат и объяснить, откуда взялись два числа в вычитании.</p>
+  <pre style="white-space:pre-wrap;overflow-wrap:anywhere;font-size:0.9em"><code>def change(values):
+    return values[-1] - values[-2]
+
+power = [80, 84, 92]
+print(change(power))</code></pre>
+  <form hidden>
+    <label>Что напечатает Python? <input type="number" step="1" required></label>
+    <button type="submit">Проверить</button>
+    <button type="reset">Сначала</button>
+    <output aria-live="polite"></output>
+  </form>
+  <details>
+    <summary>Нужна подсказка</summary>
+    <p>Положительные индексы начинаются с нуля слева. Отрицательные отсчитываются с правого края. Попробуй подписать под тремя числами индексы −3, −2 и −1.</p>
+  </details>
+  <details>
+    <summary>Разобрать по шагам и попробовать ещё раз</summary>
+    <p>Сначала Python запоминает определение функции. При вызове change(power) имя values внутри функции указывает на список [80, 84, 92]. Выражение values[-1] берёт последнее число 92, а values[-2] предпоследнее 84. Возвращается 92 − 84 = 8. Команда print выводит 8.</p>
+    <p>Теперь добавь в конец списка 89. Прежде чем раскрыть ответ, попробуй определить, какие два числа выберет та же функция.</p>
+    <details><summary>Сверить второй пример</summary><p>Получится 89 − 92 = −3. Измерение снизилось. Функция сохраняет направление изменения, поэтому модуль здесь не нужен.</p></details>
+  </details>
+</details>
+<script>
+(() => {
+  const box = document.getElementById('python-change');
+  const form = box.querySelector('form');
+  const input = form.querySelector('input');
+  const result = form.querySelector('output');
+  form.hidden = false;
+  form.addEventListener('submit', event => {
+    event.preventDefault();
+    const n = input.valueAsNumber;
+    result.textContent = n === 8 ? 'Верно. Теперь попробуй пример с четвёртым измерением в разборе.' :
+      n === -8 ? 'Проверь порядок вычитания. Какое число стоит слева от минуса?' :
+      [84,92].includes(n) ? 'Это одно показание. Функция возвращает разность двух показаний.' :
+      'Выпиши отдельно values[-1] и values[-2]. С какого края начинается отсчёт?';
+  });
+  form.addEventListener('input', () => { result.textContent = ''; });
+  form.addEventListener('reset', () => {
+    result.textContent = '';
+    box.querySelectorAll('details').forEach(el => { el.open = false; });
+  });
+  function reveal() {
+    if (location.hash === '#python-change') { box.open = true; box.scrollIntoView(); }
+  }
+  window.addEventListener('hashchange', reveal);
+  reveal();
+})();
+</script>
