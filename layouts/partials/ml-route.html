@@ -17,7 +17,7 @@
       <div><p>{{ .work }}.</p><p><strong>Самопроверка.</strong> {{ .exam }}.</p>
       {{ if eq (int .number) 1 }}<a href="#praktika-01">Входная практика · 90 минут</a>{{ end }}
       {{ range (where (where $pages "Params.stage" 1) "Params.week" (int .number)).ByWeight }}
-        <p><a href="{{ .RelPermalink }}">{{ .Title }}</a></p>
+        <p><a href="{{ .RelPermalink }}">{{ .Title }}</a> · {{ .Params.duration }} мин{{ with index site.Data.ml_entry .File.BaseFileName }}<br><small>{{ .need }}</small>{{ end }}</p>
       {{ end }}</div>
     </details>
   {{ end }}

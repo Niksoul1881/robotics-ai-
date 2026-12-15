@@ -110,6 +110,7 @@
         {{ end }}
 
         <!-- Текст урока -->
+        {{ if .Params.kind_ml }}{{ partial "ml-entry.html" . }}{{ end }}
         <article class="lesson-article{{ if .Params.kind_ml }} ml-engineer{{ end }}">
             {{ .Content }}
             

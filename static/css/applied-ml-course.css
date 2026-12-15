@@ -153,3 +153,7 @@
 #archive { margin: 3rem 0 2rem; border-top: 1px solid #d6e0e0; }
 #archive > summary { cursor: pointer; padding: 1rem 0; color: #475569; }
 #archive, #archive [id] { scroll-margin-top: 6rem; }
+.ml-entry { margin: 1.5rem auto; padding: 1.15rem; background: #f2faf8; border-left: 4px solid #08786d; border-radius: .4rem; color: #183942; line-height: 1.6; overflow-wrap: anywhere; }
+.ml-entry p { margin: .6rem 0; }
+.ml-entry summary, .ml-entry a { color: #00635d; cursor: pointer; font-weight: 650; }
+.ml-entry details[open] { border-block: 1px solid #c5e1d9; padding: .6rem 0; }

@@ -1,0 +1,18 @@
+{{ with index site.Data.ml_entry .File.BaseFileName }}
+<section class="ml-entry" aria-label="Перед занятием">
+  <strong>Перед занятием · {{ $.Params.duration }} мин</strong>
+  <p>{{ .need }}</p>
+  <p>{{ .question }}</p>
+  <details>
+    <summary>Сверить ответ и найти подсказку</summary>
+    <p>{{ .answer }}</p>
+    {{ if .back }}
+      {{ $previous := site.GetPage (printf "/applied-ml/engineer/%s" .back) }}
+      <a href="{{ $previous.RelPermalink }}">{{ .step }}</a>
+    {{ else }}
+      <a href="{{ (site.GetPage "/applied-ml").RelPermalink }}#praktika-01">{{ .step }}</a>
+    {{ end }}
+  </details>
+  <p><strong>В конце занятия</strong> · {{ .exit }}</p>
+</section>
+{{ end }}
