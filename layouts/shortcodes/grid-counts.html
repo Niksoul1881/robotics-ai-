@@ -1,4 +1,5 @@
-<form class="grid-lab" data-counts>
+<noscript><p>Для самостоятельной проверки возьми час без сообщений. После левого соединения получится одна строка, ноль меток справа и ноль чисел. Для одной записи с нулевой мощностью все три счётчика равны единице.</p></noscript>
+<form class="grid-lab" data-counts hidden>
   <h3>Тренажёр. Посчитай до запуска SQL</h3>
   <p>В календаре один час. <span data-case></span> Соединяем календарь слева с показаниями по времени.</p>
   <fieldset>
@@ -41,5 +42,6 @@
   });
   next.addEventListener('click', () => { i = (i+1)%cases.length; show(); inputs[0].focus(); });
   show();
+  box.hidden = false;
 })();
 </script>
