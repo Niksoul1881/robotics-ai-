@@ -1,1 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 215"><title>Читаем координаты слева направо</title><rect width="760" height="215" rx="14" fill="#edf4fa"/><g font-family="Arial,sans-serif" fill="#152843"><text x="30" y="46" font-size="26" font-weight="bold">Читаем координаты слева направо</text><rect x="30" y="65" width="700" height="36" rx="6" fill="#fff"/><text x="45" y="90" font-size="20">[0, 0, 1, 1]</text><rect x="30" y="109" width="700" height="36" rx="6" fill="#fff"/><text x="45" y="134" font-size="20">первый кадр → серый канал</text><rect x="30" y="153" width="700" height="36" rx="6" fill="#cfe4fc"/><text x="45" y="178" font-size="20">нижняя строка → правый столбец → 0,25</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 281" role="img">
+  <title>Читаем адрес [0, 0, 1, 1]</title>
+  <rect x="0" y="0" width="640" height="281" fill="#f3f6fa" rx="14"/>
+  <g font-family="Arial, sans-serif" fill="#111827" font-size="21">
+    <text x="24" y="46" font-size="28" font-weight="700">Читаем адрес [0, 0, 1, 1]</text>
+    <rect x="420" y="89" width="72" height="72" fill="#bfbfbf" stroke="#64748b"/><text x="456" y="135.07999999999998" text-anchor="middle" >0,75</text>
+<rect x="492" y="89" width="72" height="72" fill="#404040" stroke="#64748b"/><text x="528" y="135.07999999999998" text-anchor="middle" fill="#fff">0,25</text>
+<rect x="420" y="161" width="72" height="72" fill="#bfbfbf" stroke="#64748b"/><text x="456" y="207.07999999999998" text-anchor="middle" >0,75</text>
+<rect x="492" y="161" width="72" height="72" fill="#404040" stroke="#0ea5e9" stroke-width="4"/><text x="528" y="207.07999999999998" text-anchor="middle" fill="#fff">0,25</text><rect x="24" y="72" width="91" height="31" fill="#dbeafe" rx="4"/><text x="36" y="95" >N = 0</text><text x="133" y="95" >Первый кадр</text>
+<rect x="24" y="111" width="91" height="31" fill="#dbeafe" rx="4"/><text x="36" y="134" >C = 0</text><text x="133" y="134" >Единственный канал</text>
+<rect x="24" y="150" width="91" height="31" fill="#dbeafe" rx="4"/><text x="36" y="173" >H = 1</text><text x="133" y="173" >Нижняя строка</text>
+<rect x="24" y="189" width="91" height="31" fill="#dbeafe" rx="4"/><text x="36" y="212" >W = 1</text><text x="133" y="212" >Правый столбец</text><text x="492" y="259" text-anchor="middle" font-size="18">выбранный пиксель</text>
+  </g>
+</svg>
