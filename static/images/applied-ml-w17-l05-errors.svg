@@ -1,1 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 220"><title>Ошибки не исчезли</title><rect width="760" height="220" rx="14" fill="#eef5fb"/><g font-family="Arial,sans-serif" fill="#172944"><text x="30" y="46" font-size="25" font-weight="bold">Ошибки не исчезли</text><rect x="30" y="65" width="700" height="35" rx="7" fill="#fff"/><text x="46" y="89" font-size="19">TP: две боковые царапины</text><rect x="30" y="109" width="700" height="35" rx="7" fill="#fff"/><text x="46" y="133" font-size="19">FN: царапина по центру</text><rect x="30" y="153" width="700" height="35" rx="7" fill="#cce2fb"/><text x="46" y="177" font-size="19">FP: тень · TN: ровный кадр</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 255" role="img">
+  <title>Порог выключает тревоги по порядку</title>
+  <rect x="0" y="0" width="640" height="255" fill="#f3f6fa" rx="14"/>
+  <g font-family="Arial, sans-serif" fill="#111827" font-size="21">
+    <text x="24" y="46" font-size="28" font-weight="700">Порог выключает тревоги по порядку</text>
+    <path d="M70 148L570 148" fill="none" stroke="#334155" stroke-width="2"/><circle cx="98" cy="148" r="8" fill="#475569"/><text x="98" y="119" text-anchor="middle" font-weight="700">C, D</text><text x="98" y="181" text-anchor="middle" >0</text><circle cx="316.25" cy="148" r="8" fill="#1d4ed8"/><text x="316.25" y="119" text-anchor="middle" font-weight="700">A, B</text><text x="316.25" y="181" text-anchor="middle" >0,25</text><circle cx="534.5" cy="148" r="8" fill="#9a3412"/><text x="534.5" y="119" text-anchor="middle" font-weight="700">E</text><text x="534.5" y="181" text-anchor="middle" >0,50</text><path d="M207.125 107L207.125 160" fill="none" stroke="#b45309" stroke-width="2"/><text x="207.125" y="93" text-anchor="middle" font-size="17" fill="#92400e">Текущий порог 0,125</text><text x="320" y="223" text-anchor="middle" font-size="19">Модуль разности средних</text>
+  </g>
+</svg>

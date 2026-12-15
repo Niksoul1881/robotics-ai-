@@ -1,1 +1,39 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 220"><title>Из кадра остаются два средних</title><rect width="760" height="220" rx="14" fill="#eef5fb"/><g font-family="Arial,sans-serif" fill="#172944"><text x="30" y="46" font-size="25" font-weight="bold">Из кадра остаются два средних</text><rect x="30" y="65" width="700" height="35" rx="7" fill="#fff"/><text x="46" y="89" font-size="19">справа: L = 0,75 · R = 0,50</text><rect x="30" y="109" width="700" height="35" rx="7" fill="#fff"/><text x="46" y="133" font-size="19">центр: L = 0,50 · R = 0,50</text><rect x="30" y="153" width="700" height="35" rx="7" fill="#cce2fb"/><text x="46" y="177" font-size="19">ровный кадр: L = 0,50 · R = 0,50</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 311" role="img">
+  <title>Две половины одного кадра</title>
+  <rect x="0" y="0" width="640" height="311" fill="#f3f6fa" rx="14"/>
+  <g font-family="Arial, sans-serif" fill="#111827" font-size="21">
+    <text x="24" y="46" font-size="28" font-weight="700">Две половины одного кадра</text>
+    <text x="162" y="92" text-anchor="middle" font-weight="700">A · справа</text><rect x="82" y="107" width="40" height="40" fill="#bfbfbf" stroke="#475569"/>
+<rect x="122" y="107" width="40" height="40" fill="#bfbfbf" stroke="#475569"/>
+<rect x="162" y="107" width="40" height="40" fill="#bfbfbf" stroke="#475569"/>
+<rect x="202" y="107" width="40" height="40" fill="#404040" stroke="#475569"/>
+<rect x="82" y="147" width="40" height="40" fill="#bfbfbf" stroke="#475569"/>
+<rect x="122" y="147" width="40" height="40" fill="#bfbfbf" stroke="#475569"/>
+<rect x="162" y="147" width="40" height="40" fill="#bfbfbf" stroke="#475569"/>
+<rect x="202" y="147" width="40" height="40" fill="#404040" stroke="#475569"/>
+<rect x="82" y="187" width="40" height="40" fill="#bfbfbf" stroke="#475569"/>
+<rect x="122" y="187" width="40" height="40" fill="#bfbfbf" stroke="#475569"/>
+<rect x="162" y="187" width="40" height="40" fill="#bfbfbf" stroke="#475569"/>
+<rect x="202" y="187" width="40" height="40" fill="#404040" stroke="#475569"/>
+<rect x="82" y="227" width="40" height="40" fill="#bfbfbf" stroke="#475569"/>
+<rect x="122" y="227" width="40" height="40" fill="#bfbfbf" stroke="#475569"/>
+<rect x="162" y="227" width="40" height="40" fill="#bfbfbf" stroke="#475569"/>
+<rect x="202" y="227" width="40" height="40" fill="#404040" stroke="#475569"/><path d="M162 103V271" fill="none" stroke="#0284c7" stroke-width="4"/><text x="122" y="292" text-anchor="middle" font-size="19">L 0,75</text><text x="202" y="292" text-anchor="middle" font-size="19">R 0,50</text>
+<text x="462" y="92" text-anchor="middle" font-weight="700">D · в центре</text><rect x="382" y="107" width="40" height="40" fill="#bfbfbf" stroke="#475569"/>
+<rect x="422" y="107" width="40" height="40" fill="#404040" stroke="#475569"/>
+<rect x="462" y="107" width="40" height="40" fill="#404040" stroke="#475569"/>
+<rect x="502" y="107" width="40" height="40" fill="#bfbfbf" stroke="#475569"/>
+<rect x="382" y="147" width="40" height="40" fill="#bfbfbf" stroke="#475569"/>
+<rect x="422" y="147" width="40" height="40" fill="#404040" stroke="#475569"/>
+<rect x="462" y="147" width="40" height="40" fill="#404040" stroke="#475569"/>
+<rect x="502" y="147" width="40" height="40" fill="#bfbfbf" stroke="#475569"/>
+<rect x="382" y="187" width="40" height="40" fill="#bfbfbf" stroke="#475569"/>
+<rect x="422" y="187" width="40" height="40" fill="#404040" stroke="#475569"/>
+<rect x="462" y="187" width="40" height="40" fill="#404040" stroke="#475569"/>
+<rect x="502" y="187" width="40" height="40" fill="#bfbfbf" stroke="#475569"/>
+<rect x="382" y="227" width="40" height="40" fill="#bfbfbf" stroke="#475569"/>
+<rect x="422" y="227" width="40" height="40" fill="#404040" stroke="#475569"/>
+<rect x="462" y="227" width="40" height="40" fill="#404040" stroke="#475569"/>
+<rect x="502" y="227" width="40" height="40" fill="#bfbfbf" stroke="#475569"/><path d="M462 103V271" fill="none" stroke="#0284c7" stroke-width="4"/><text x="422" y="292" text-anchor="middle" font-size="19">L 0,50</text><text x="502" y="292" text-anchor="middle" font-size="19">R 0,50</text>
+  </g>
+</svg>
