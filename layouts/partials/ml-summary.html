@@ -1,0 +1,46 @@
+<aside class="grid-lab" data-ml-summary hidden>
+  <strong>Мой прогресс по опубликованным занятиям</strong>
+  <p>Занятие засчитывается после всех трёх отметок. Отметки хранятся в этом браузере.</p>
+  <ol>
+    <li data-key="applied-ml:01-grid:v1" data-values="python,sql,report"><a href="#praktika-01">Входная практика</a></li>
+    {{ range .ByWeight }}
+      <li data-key="applied-ml:engineer:v1:{{ .File.BaseFileName }}" data-values="explain,practice,defense"><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>
+    {{ end }}
+  </ol>
+  <output aria-live="polite"></output>
+  <p><a data-next></a></p>
+  <details><summary>Посмотреть отметки по занятиям</summary></details>
+</aside>
+<script>
+(() => {
+  const box = document.currentScript.previousElementSibling;
+  const list = box.querySelector('ol');
+  box.querySelector('details').append(list);
+  const items = [...list.children];
+  const next = box.querySelector('[data-next]');
+  function refresh() {
+    let count = 0, first;
+    try {
+      for (const item of items) {
+        const saved = new Set((localStorage.getItem(item.dataset.key) || '').split(','));
+        const n = item.dataset.values.split(',').filter(x => saved.has(x)).length;
+        if (n === 3) count++;
+        else if (!first) first = item.querySelector('a');
+        const label = item.querySelector('span') || item.appendChild(document.createElement('span'));
+        label.textContent = ' · ' + n + ' из 3';
+      }
+    } catch { box.hidden = true; return; }
+    box.querySelector('output').textContent = 'Завершено ' + count + ' из ' + items.length;
+    next.hidden = !first;
+    if (first) {
+      next.href = first.getAttribute('href');
+      next.textContent = 'Продолжить · ' + first.textContent;
+    }
+    box.hidden = false;
+  }
+  window.addEventListener('pageshow', refresh);
+  window.addEventListener('storage', refresh);
+  document.addEventListener('change', refresh);
+  refresh();
+})();
+</script>

@@ -8,6 +8,7 @@
     <div class="ml-actions">{{ with site.GetPage "/applied-ml/engineer/grid-linear" }}<a href="{{ .RelPermalink }}">Открыть первый урок →</a>{{ end }}<a href="#praktika-01">Диагностика</a><a href="#month-one">Первые 4 недели</a><a href="#year-1">Все 11 этапов</a></div>
   </header>
   <p class="ml-status">Планируй 10 часов в неделю с учётом практики. {{ if $pages }}Опубликовано материалов в новом маршруте — {{ len $pages }}.{{ else }}Сейчас доступна входная практика. Главы будут появляться по мере проверки.{{ end }}</p>
+  {{ partial "ml-summary.html" $pages }}
   {{ partial "grid-practice.html" . }}
   <h2 id="month-one">Первый месяц · Электросеть</h2>
   <p>Цель — прогнозировать нагрузку на час вперёд и объяснить, когда простое правило точнее обученной модели. Каждая неделя занимает 10 часов.</p>
@@ -29,6 +30,19 @@
       <summary>{{ .number }}. {{ .title }}<small>Недели {{ .weeks }} · {{ .hours }} ч</small></summary>
       <div><p>{{ .topics }}.</p><p><strong>Итог.</strong> {{ .result }}.</p>
       {{ if eq (int .number) 1 }}<a href="#month-one">Открыть план первого месяца</a>
+      {{ else if eq (int .number) 2 }}
+      <p>На неделю отведено 4 часа на разбор, 4 на лабораторную и 2 на проверку. На последней неделе вместо разбора проведи ревью кода.</p>
+      {{ range $route.programming }}
+        <details class="ml-unit" id="python-week-{{ .number }}">
+          <summary>Неделя {{ .number }} · {{ .topic }}</summary>
+          <div><p><strong>Лабораторная.</strong> {{ .lab }}.</p>
+          <p><strong>Самопроверка.</strong> {{ .check }}.</p>
+          {{ if ne .math "—" }}<p>Math · {{ .math }}</p>{{ end }}
+          {{ range (where (where $pages "Params.stage" 2) "Params.week" (int .number)).ByWeight }}
+            <p><a href="{{ .RelPermalink }}">{{ .Title }}</a> · {{ .Params.duration }} мин</p>
+          {{ else }}<small>Материалы запланированы</small>{{ end }}</div>
+        </details>
+      {{ end }}
       {{ else }}{{ range (where $pages "Params.stage" (int .number)).ByWeight }}<p><a href="{{ .RelPermalink }}">{{ .Title }}</a></p>{{ else }}<small>В плане обучения</small>{{ end }}{{ end }}</div>
     </details>
     {{ end }}
@@ -38,7 +52,10 @@
 (() => {
   function reveal() {
     const node = document.getElementById(location.hash.slice(1));
-    if (node?.matches('details.ml-unit')) node.open = true;
+    if (node?.matches('details.ml-unit')) {
+      for (let d = node; d; d = d.parentElement.closest('details')) d.open = true;
+      node.scrollIntoView();
+    }
   }
   reveal();
   window.addEventListener('hashchange', reveal);
