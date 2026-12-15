@@ -1,0 +1,29 @@
+<section class="applied-ml-projects" aria-labelledby="proekty-kursa">
+    <p>24 недели, пять занятий в неделю. Выполняй обязательные задачи, а после указанных уроков собирай результат в самостоятельный проект.</p>
+    <div class="applied-ml-start">
+        {{ with site.GetPage "/applied-ml/week-01-lesson-01" }}<a href="{{ .RelPermalink }}" class="btn btn-primary">Начать с урока 1.1</a>{{ end }}
+        <a href="#programma-kursa">К списку уроков ↓</a>
+    </div>
+    <h2 id="proekty-kursa">Проекты по ходу курса</h2>
+    {{ range site.Data.applied_ml_projects }}
+    {{ $checkpoint := .checkpoint }}
+    <details class="applied-ml-project" id="{{ .id }}">
+        <summary><span>{{ .title }}</span><small>После урока {{ .checkpoint }}</small></summary>
+        <div class="applied-ml-project-body">
+            <p>{{ .task }}</p>
+            <ul>{{ range .steps }}<li>{{ . }}</li>{{ end }}</ul>
+            <p><strong>Что должно получиться</strong><br>{{ .deliverable }}</p>
+            <p><strong>Как проверить работу</strong><br>{{ .check }}</p>
+            {{ with site.GetPage (printf "/applied-ml/%s" .lesson) }}<a href="{{ .RelPermalink }}">Перейти к уроку {{ $checkpoint }}</a>{{ end }}
+        </div>
+    </details>
+    {{ end }}
+</section>
+<script>
+    function openLinkedProject() {
+        const target = document.getElementById(location.hash.slice(1));
+        if (target?.classList.contains('applied-ml-project')) target.open = true;
+    }
+    openLinkedProject();
+    window.addEventListener('hashchange', openLinkedProject);
+</script>

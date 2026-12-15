@@ -35,7 +35,7 @@
                 <li class="lesson-nav-item">
                     <a href="{{ $p.Permalink }}" class="lesson-nav-link">
                         <span class="lesson-number">
-                            {{ .num }}
+                            {{ if eq $.Section "applied-ml" }}{{ printf "%d.%d" (add (div (sub .num 1) 5) 1) (add (mod (sub .num 1) 5) 1) }}{{ else }}{{ .num }}{{ end }}
                         </span>
                         <span>{{ $p.Title }}</span>
                     </a>
@@ -48,10 +48,12 @@
     <!-- Контент -->
     <div class="lesson-list-content">
         <div class="lesson-list-container">
+            {{ if eq .Section "applied-ml" }}{{ partial "applied-ml-navigation.html" . }}{{ end }}
             <h1>{{ .Title }}</h1>
-            <p class="subtitle">{{ .Params.description }}</p>
+            {{ if ne .Section "applied-ml" }}<p class="subtitle">{{ .Params.description }}</p>{{ end }}
 
             {{ if eq .Section "applied-ml" }}
+            {{ partial "applied-ml-projects.html" . }}
             <div class="lesson-content applied-ml-toc">{{ .Content }}</div>
             {{ else }}
             <div class="welcome-card">

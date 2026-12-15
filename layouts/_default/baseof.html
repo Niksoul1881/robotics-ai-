@@ -660,6 +660,7 @@
     
     {{/* Метрика — свой счётчик после покупки домена */}}
     {{ partial "math.html" . }}
+    {{ if eq .Section "applied-ml" }}<link rel="stylesheet" href="{{ "css/applied-ml-course.css" | relURL }}">{{ end }}
 </head>
 <body>
     <header class="site-header">
@@ -672,6 +673,7 @@
             <nav>
                 <ul class="nav-links">
                     <li><a href="/program/">Программа</a></li><li><a href="/proizvodstvo/">Производство</a></li><li><a href="/vision/">Зрение</a></li><li><a href="/dannye/">Данные</a></li><li><a href="/proekty/">Проекты</a></li>
+                    {{ with site.GetPage "/applied-ml" }}<li><a href="{{ .RelPermalink }}" data-course-entry>Прикладной ML</a></li>{{ end }}
                 </ul>
 
                 {{ with site.Params.telegramBot }}{{ if ne . "#bot" }}<a href="{{ . }}" class="btn btn-primary">
@@ -686,6 +688,7 @@
         <div class="mobile-menu" id="mobileMenu">
             <ul>
                 <li><a href="/program/">Программа</a></li><li><a href="/proizvodstvo/">Производство</a></li><li><a href="/vision/">Зрение</a></li><li><a href="/dannye/">Данные</a></li><li><a href="/proekty/">Проекты</a></li>
+                {{ with site.GetPage "/applied-ml" }}<li><a href="{{ .RelPermalink }}" data-course-entry>Прикладной ML</a></li>{{ end }}
                 <li>
                     {{ with site.Params.telegramBot }}{{ if ne . "#bot" }}<a href="{{ . }}" class="btn btn-primary">
                         Открыть бота

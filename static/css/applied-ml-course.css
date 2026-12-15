@@ -1,0 +1,86 @@
+.applied-ml-navigation {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    gap: 8px 18px;
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+.applied-ml-navigation a,
+.applied-ml-start > a:not(.btn),
+.applied-ml-project-body a,
+.applied-ml-milestone a {
+    color: #9a3412;
+    font-weight: 650;
+    text-underline-offset: 3px;
+}
+
+#proekty-kursa,
+.applied-ml-project,
+#programma-kursa {
+    scroll-margin-top: 96px;
+}
+
+.applied-ml-projects,
+.applied-ml-toc {
+    text-align: left;
+}
+
+.applied-ml-start {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px 20px;
+    margin: 18px 0 28px;
+}
+
+.applied-ml-projects h2 {
+    margin-bottom: 12px;
+}
+
+.applied-ml-project {
+    margin-bottom: 8px;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    background: white;
+}
+
+.applied-ml-project summary {
+    padding: 14px 16px;
+    cursor: pointer;
+    overflow-wrap: anywhere;
+}
+
+.applied-ml-project summary span {
+    font-weight: 700;
+}
+
+.applied-ml-project summary small {
+    display: block;
+    margin-left: 18px;
+    color: #525963;
+}
+
+.applied-ml-project-body {
+    padding: 0 16px 16px;
+}
+
+.applied-ml-project-body ul {
+    padding-left: 22px;
+}
+
+.applied-ml-project-body p,
+.applied-ml-project-body ul {
+    margin-bottom: 12px;
+}
+
+.applied-ml-milestone {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 16px;
+    margin-top: 28px;
+    padding: 16px;
+    border-left: 4px solid #ea580c;
+    background: #fff7ed;
+}

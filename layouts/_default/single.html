@@ -27,7 +27,9 @@
                 {{ range .CurrentSection.RegularPages }}
                     {{ $numMatch := findRE "^[0-9]+" .File.BaseFileName }}
                     {{ $num := 0 }}
-                    {{ if $numMatch }}
+                    {{ if eq $.Section "applied-ml" }}
+                        {{ $num = .Weight }}
+                    {{ else if $numMatch }}
                         {{ $trimmed := strings.TrimLeft "0" (index $numMatch 0) }}
                         {{ if ne $trimmed "" }}
                             {{ $num = int $trimmed }}
@@ -40,7 +42,7 @@
                     <li class="lesson-nav-item">
                         <a href="{{ $p.Permalink }}" class="lesson-nav-link {{ if eq $p.Permalink $.Permalink }}active{{ end }}">
                             <span class="lesson-number">
-                                {{ $p.Params.lesson_in_course | default .num }}
+                                {{ if eq $.Section "applied-ml" }}{{ printf "%d.%d" (add (div (sub .num 1) 5) 1) (add (mod (sub .num 1) 5) 1) }}{{ else }}{{ $p.Params.lesson_in_course | default .num }}{{ end }}
                             </span>
                             <span>{{ $p.Title }}</span>
                         </a>
@@ -53,11 +55,15 @@
     <!-- 4. ОСНОВНОЙ КОНТЕНТ -->
     <div class="lesson-content">
         <!-- Хлебные крошки -->
+        {{ if eq .Section "applied-ml" }}
+        {{ partial "applied-ml-navigation.html" . }}
+        {{ else }}
         <nav class="breadcrumbs">
             <a href="/">Главная</a> → 
             <a href="{{ .CurrentSection.Permalink }}">{{ .CurrentSection.Title }}</a> → 
             <span>{{ .Title }}</span>
         </nav>
+        {{ end }}
         
         <!-- Заголовок -->
         <header class="lesson-header">
@@ -130,6 +136,15 @@
         </article>
         
         <!-- Навигация Вперед/Назад -->
+        {{ if eq .Section "applied-ml" }}
+            {{ $course := .CurrentSection.RelPermalink }}
+            {{ range where site.Data.applied_ml_projects "lesson" .File.BaseFileName }}
+            <aside class="applied-ml-milestone">
+                <strong>Проект после этого урока</strong>
+                <a href="{{ $course }}#{{ .id }}">{{ .title }}</a>
+            </aside>
+            {{ end }}
+        {{ end }}
         {{ partial "lesson-nav.html" . }}
     </div>
 </div>
