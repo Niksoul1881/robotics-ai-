@@ -1,1 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 220"><title>Производная вручную в точке w = 0</title><rect width="760" height="220" rx="14" fill="#eef5fb"/><g font-family="Arial,sans-serif" fill="#172944"><text x="30" y="46" font-size="25" font-weight="bold">Производная вручную в точке w = 0</text><rect x="30" y="65" width="700" height="35" rx="7" fill="#fff"/><text x="46" y="89" font-size="19">кадр с царапиной: (0,5 − 1) × 0,5 = −0,25</text><rect x="30" y="109" width="700" height="35" rx="7" fill="#fff"/><text x="46" y="133" font-size="19">ровный кадр: (0,5 − 0) × 0 = 0</text><rect x="30" y="153" width="700" height="35" rx="7" fill="#cce2fb"/><text x="46" y="177" font-size="19">среднее: (−0,25 + 0) / 2 = −0,125</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 264" role="img">
+  <title>Вклады кадров в производную</title>
+  <rect x="0" y="0" width="640" height="264" fill="#f3f6fa" rx="14"/>
+  <g font-family="Arial, sans-serif" fill="#111827" font-size="21">
+    <text x="24" y="46" font-size="28" font-weight="700">Вклады кадров в производную</text>
+    <rect x="24" y="77" width="592" height="43" fill="#fef3c7" rx="7" stroke="#64748b"/><text x="40" y="105" >Царапина</text><text x="210" y="105" >(0,5 − 1) × 0,5</text><text x="500" y="105" font-weight="700">−0,250</text>
+<rect x="24" y="132" width="592" height="43" fill="#e2e8f0" rx="7" stroke="#64748b"/><text x="40" y="160" >Норма</text><text x="210" y="160" >(0,5 − 0) × 0</text><text x="500" y="160" font-weight="700">0</text><path d="M24 197L616 197" fill="none" stroke="#64748b" stroke-width="2"/><text x="320" y="232" text-anchor="middle" font-weight="700">Градиент среднего = (−0,250 + 0) / 2 = −0,125</text>
+  </g>
+</svg>
