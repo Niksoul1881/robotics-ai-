@@ -1,0 +1,46 @@
+{{ $route := site.Data.ml_route }}
+{{ $pages := where .RegularPagesRecursive "Params.kind_ml" "!=" nil }}
+<section class="ml-route" id="marshrut" aria-labelledby="route-title">
+  <header class="ml-intro">
+    <div class="ml-kicker">ML Engineer · 3 года · 1 320 часов</div>
+    <h2 id="route-title">От первого прогноза до своего ML-сервиса</h2>
+    <p>Начни с показаний электросети. Затем попробуй предсказать отказ оборудования, найти дефект на снимке и собрать поиск по документам. После трёх проектов выберешь специализацию.</p>
+    <div class="ml-actions"><a href="#praktika-01">Начать диагностику ↓</a><a href="#month-one">Первые 4 недели</a><a href="#year-1">Все 11 этапов</a></div>
+  </header>
+  <p class="ml-status">Планируй 10 часов в неделю с учётом практики. {{ if $pages }}Опубликовано материалов в новом маршруте — {{ len $pages }}.{{ else }}Сейчас доступна входная практика. Главы будут появляться по мере проверки.{{ end }} <a href="#archive">Открыть прежние 120 уроков</a></p>
+  {{ partial "grid-practice.html" . }}
+  <h2 id="month-one">Первый месяц · Электросеть</h2>
+  <p>Цель — прогнозировать нагрузку на час вперёд и объяснить, когда простое правило точнее обученной модели. Каждая неделя занимает 10 часов.</p>
+  {{ range $route.weeks }}
+    <details class="ml-unit" id="grid-week-{{ .number }}" {{ if eq (int .number) 1 }}open{{ end }}>
+      <summary>Неделя {{ .number }} · {{ index (slice "Первый прогноз" "Пропуски и графики" "Сравнение моделей" "Проверка и защита") (sub (int .number) 1) }}</summary>
+      <div><p>{{ .work }}.</p><p><strong>Самопроверка.</strong> {{ .exam }}.</p>
+      {{ if eq (int .number) 1 }}<a href="#praktika-01">Входная практика · 90 минут</a>{{ end }}
+      {{ range (where (where $pages "Params.stage" 1) "Params.week" (int .number)).ByWeight }}
+        <p><a href="{{ .RelPermalink }}">{{ .Title }}</a></p>
+      {{ end }}</div>
+    </details>
+  {{ end }}
+  {{ range $index, $year := slice "Программирование и данные" "Нейросети и выбор профиля" "Специализация и выпуск" }}
+    {{ $n := add $index 1 }}
+    <h2 id="year-{{ $n }}">Год {{ $n }} · {{ $year }}</h2>
+    {{ range where $route.stages "year" (float $n) }}
+    <details class="ml-unit" id="stage-{{ .number }}">
+      <summary>{{ .number }}. {{ .title }}<small>Недели {{ .weeks }} · {{ .hours }} ч</small></summary>
+      <div><p>{{ .topics }}.</p><p><strong>Итог.</strong> {{ .result }}.</p>
+      {{ if eq (int .number) 1 }}<a href="#month-one">Открыть план первого месяца</a>
+      {{ else }}{{ range (where $pages "Params.stage" (int .number)).ByWeight }}<p><a href="{{ .RelPermalink }}">{{ .Title }}</a></p>{{ else }}<small>В плане обучения</small>{{ end }}{{ end }}</div>
+    </details>
+    {{ end }}
+  {{ end }}
+</section>
+<script>
+(() => {
+  function reveal() {
+    const node = document.getElementById(location.hash.slice(1));
+    if (node?.matches('details.ml-unit')) node.open = true;
+  }
+  reveal();
+  window.addEventListener('hashchange', reveal);
+})();
+</script>

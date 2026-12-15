@@ -15,6 +15,15 @@
         </div>
         <nav>
             <ul class="lesson-nav">
+                {{ if eq .Section "applied-ml" }}
+                  <li><a class="lesson-nav-link" href="#marshrut"><strong>Маршрут ML Engineer</strong></a></li>
+                  <li><a class="lesson-nav-link" href="#praktika-01">Практика по электросети</a></li>
+                  <li><a class="lesson-nav-link" href="#month-one">Первый месяц</a></li>
+                  {{ range $i, $label := slice "Основы" "Нейросети" "Специализация" }}
+                  <li><a class="lesson-nav-link" href="#year-{{ add $i 1 }}">Год {{ add $i 1 }} · {{ $label }}</a></li>
+                  {{ end }}
+                  <li><a class="lesson-nav-link" href="#archive"><strong>Прежний курс · 120 уроков</strong></a></li>
+                {{ end }}
                 <!-- Числовая сортировка по номеру урока (не по строке — иначе 100 встаёт раньше 76) -->
                 {{ $items := slice }}
                 {{ range .CurrentSection.RegularPages }}
@@ -53,6 +62,7 @@
             {{ if ne .Section "applied-ml" }}<p class="subtitle">{{ .Params.description }}</p>{{ end }}
 
             {{ if eq .Section "applied-ml" }}
+            {{ partial "ml-route.html" . }}
             {{ partial "applied-ml-projects.html" . }}
             <div class="lesson-content applied-ml-toc">{{ .Content }}</div>
             {{ else }}

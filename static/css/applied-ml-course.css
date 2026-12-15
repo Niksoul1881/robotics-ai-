@@ -7,6 +7,30 @@
     text-align: left;
 }
 
+.ml-route, .ml-route [id], #archive { scroll-margin-top: 100px; }
+.ml-route { text-align: left; margin-bottom: 48px; color: #233344; }
+.ml-route a { color: #116357; font-weight: 650; text-underline-offset: 3px; }
+.ml-route h2 { font-size: 1.45rem; line-height: 1.25; margin: 32px 0 12px; }
+.ml-route p { line-height: 1.6; margin-bottom: 14px; }
+.ml-route .ml-intro { padding: clamp(18px, 4vw, 36px); border-radius: 20px; background: #102f37; color: #e7f6f7; }
+.ml-intro h2 { color: white; font-size: clamp(1.6rem, 3vw, 2.2rem); margin: 12px 0; }
+.ml-kicker { color: #8de5ce; font-size: .9rem; font-weight: 700; }
+.ml-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; margin-top: 22px; }
+.ml-actions a { color: white; font-size: .93rem; }
+.ml-actions a:first-child { padding: 12px 16px; background: #a4efd8; border-radius: 10px; text-decoration: none; color: #102f37; }
+.ml-status { margin-top: 14px; color: #485969; font-size: .94rem; }
+.ml-unit { background: white; border: 1px solid #d5e0e5; border-radius: 12px; margin: 9px 0; }
+.ml-unit summary { cursor: pointer; font-weight: 700; padding: 16px; }
+.ml-unit summary small { display: block; margin: 5px 0 0 18px; font-weight: 500; color: #526170; }
+.ml-unit[open] { border-color: #559389; }
+.ml-unit > div { padding: 0 18px 16px; }
+.grid-warmup { margin: 6px 0; }
+.grid-warmup form { background: white; padding: 14px; border-radius: 12px; }
+.grid-warmup input { width: 7em; max-width: 100%; padding: 9px; font: inherit; border: 1px solid #527b76; border-radius: 6px; }
+.grid-warmup fieldset { border: 0; padding: 10px 0 0; margin: 0; min-width: 0; }
+.grid-warmup label, .grid-warmup output { display: block; }
+.grid-warmup button { margin: 10px 0; padding: 10px 14px; border-radius: 8px; border: 1px solid #116357; color: #fff; background: #116357; font: inherit; cursor: pointer; }
+.grid-warmup button[type=reset] { background: white; color: #116357; margin-bottom: 0; }
 .grid-lab {
     scroll-margin-top: 100px;
     margin: 20px 0 32px;

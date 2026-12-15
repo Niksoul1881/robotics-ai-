@@ -1,0 +1,58 @@
+<details class="grid-warmup">
+  <summary>Попробовать в браузере · 3 минуты</summary>
+  <p>Учебная станция передаёт показания в конце каждого часа. Два часа назад было 78 МВт, час назад — 86 МВт. Последний пакет потерян. Прогноз равен последнему известному измерению.</p>
+  <p>Какой прогноз выпустишь сейчас? Сначала выбери число. Затем открой факт и посчитай абсолютную ошибку.</p>
+  <form hidden>
+    <label>Прогноз, МВт <input type="number" step="any" min="0" required></label>
+    <button type="submit">Проверить прогноз</button>
+    <fieldset hidden>
+      <legend>Пришёл факт · <span></span> МВт</legend>
+      <label>Ошибка, МВт <input type="number" step="any" min="0" disabled required></label>
+      <button type="submit">Проверить ошибку</button>
+    </fieldset>
+    <output aria-live="polite"></output>
+    <button type="reset">Сначала</button>
+  </form>
+  <noscript>Факт следующего часа — 91 МВт. Прогноз равен 86 МВт, абсолютная ошибка равна 5 МВт.</noscript>
+</details>
+<script>
+(() => {
+  const form = document.currentScript.previousElementSibling.querySelector('form');
+  const [prediction, error] = form.querySelectorAll('input');
+  const result = form.querySelector('output');
+  const second = form.querySelector('fieldset');
+  const submit = form.querySelector('button');
+  let fact = 91;
+  form.hidden = false;
+  form.addEventListener('submit', event => {
+    event.preventDefault();
+    if (second.hidden) {
+      if (prediction.valueAsNumber !== 86) {
+        result.textContent = 'Пропуск не означает нулевую нагрузку. Найди самое свежее число до потери пакета.';
+        return;
+      }
+      result.textContent = 'Верно. Теперь найди расстояние между прогнозом и фактом.';
+      prediction.readOnly = true;
+      submit.hidden = true;
+      second.hidden = false;
+      second.querySelector('span').textContent = fact;
+      error.disabled = false;
+      error.focus();
+      return;
+    }
+    const distance = Math.abs(fact - 86);
+    result.textContent = error.valueAsNumber === distance
+      ? 'Верно! |' + fact + ' − 86| = ' + distance + ' МВт. Это ошибка одного часа. В архиве ты посчитаешь среднюю по нескольким часам.'
+      : 'Вычти меньшее число из большего. Ошибку измеряем в МВт.';
+  });
+  form.addEventListener('reset', () => {
+    fact = fact === 91 ? 79 : 91;
+    error.disabled = true;
+    second.hidden = true;
+    prediction.readOnly = false;
+    submit.hidden = false;
+    result.textContent = '';
+    prediction.focus();
+  });
+})();
+</script>

@@ -1,10 +1,10 @@
 <section class="applied-ml-projects" aria-labelledby="proekty-kursa">
-    <p>24 недели, пять занятий в неделю. Выполняй обязательные задачи, а после указанных уроков собирай результат в самостоятельный проект.</p>
+    <h2 id="archive">Прежний курс · 120 уроков</h2>
+    <p>Здесь собраны все материалы прежней программы на 24 недели. Примеры с продажами и доставкой можно проходить по желанию.</p>
     <div class="applied-ml-start">
         {{ with site.GetPage "/applied-ml/week-01-lesson-01" }}<a href="{{ .RelPermalink }}" class="btn btn-primary">Начать с урока 1.1</a>{{ end }}
         <a href="#programma-kursa">К списку уроков ↓</a>
     </div>
-    {{ partial "grid-practice.html" . }}
     <h2 id="proekty-kursa">Проекты по ходу курса</h2>
     {{ range site.Data.applied_ml_projects }}
     {{ $checkpoint := .checkpoint }}
