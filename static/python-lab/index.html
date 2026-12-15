@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Внутри функции · Лаборатория Python</title>
+<link rel="stylesheet" href="./lab.css">
+</head>
+<body>
+<header><a href="../applied-ml/" class="brand"><svg width="32" height="34" viewBox="0 0 32 34" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M16 2 29 10V24L16 32 3 24V10Z"/><path d="m3 10 13 8 13-8M16 18v14M10 6l13 8v7"/></svg>ML Engineer</a><span class="division">Лаборатория Python</span><button id="sound" aria-pressed="false">Звук выкл.</button><button id="restart">↺ Заново</button></header>
+<main>
+<section id="scene" aria-label="Интерактивная модель списка">
+<div class="top"><span id="live">● 3D · РУЧНОЙ РЕЖИМ</span><button id="camera">◎ Вид сверху</button></div>
+<canvas id="surface" aria-label="Пульт с клавишами списка power. Управляй мышью или кнопками под сценой."></canvas>
+<div id="flat" hidden><div id="flatDisplay"></div><div id="flatKeys"></div></div>
+<div class="controls"><div id="keys" role="group" aria-label="Ячейки списка"></div>
+<span id="help">Потяни фон, чтобы повернуть пульт</span></div>
+</section>
+<aside>
+<div class="eyebrow">01 &nbsp; / &nbsp; ФУНКЦИИ И СПИСКИ</div>
+<h1>Внутри функции</h1>
+<p class="subtitle">Как Python находит два последних показания и возвращает разность?</p>
+<div class="codebox"><div class="filename"><span>change.py</span><button id="edit">Изменить числа</button></div><div id="code"></div></div>
+<form id="editor" hidden><p>Введи от 2 до 5 целых чисел через пробел. Каждое от −99 до 99.</p><input id="numbers" aria-label="Список показаний" required><button>Применить</button><button type="button" id="cancel">Отмена</button><div id="problem" role="alert"></div></form>
+<div class="steps"><span id="stage"></span><div id="track"></div></div>
+<div aria-live="polite"><h2 id="task"></h2><p id="instruction"></p></div>
+<form id="calc" hidden><input type="number" step="1" required id="answer" aria-label="Разность" placeholder="Ответ"><button class="primary">Проверить →</button></form>
+<div id="feedback" role="status"></div>
+<button class="primary" id="forward"></button>
+<button id="back">← На шаг назад</button>
+<details><summary>Как это связано с Python?</summary><p>Это пошаговая модель конкретной функции. Клавиши обозначают позиции одного списка. Во время вызова имена power и values ведут к тому же списку. Подсветка показывает, какое выражение мы разбираем. Процессор и память компьютера устроены иначе.</p><a href="../applied-ml/engineer/river/">К уроку пятой недели →</a></details>
+</aside>
+</main>
+<script type="module" src="./lab.js"></script>
+</body></html>
