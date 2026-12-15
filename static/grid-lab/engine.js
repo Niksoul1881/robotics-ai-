@@ -27,8 +27,9 @@ export function choices(shift,i){
 export function score(shift,i,method,reserve){
   const pred=choices(shift,i)[method][1],fact=shift.values[6+i];
   if(fact==null)return {pred,fact,reserve,method,cost:null,short:null,err:null};
-  const err=pred-fact,short=Math.max(0,-err-reserve);
-  return {pred,fact,reserve,method,short,err,cost:reserve+5*short+Math.max(0,err)};
+  const err=pred-fact,need=Math.max(0,-err),used=Math.min(need,reserve);
+  const short=need-used,free=reserve-used;
+  return {pred,fact,reserve,method,short,used,free,err,cost:reserve+5*short+Math.max(0,err)};
 }
 export function stats(log){
   const valid=log.filter(r=>r.err!=null);

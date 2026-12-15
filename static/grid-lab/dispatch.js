@@ -1,4 +1,4 @@
-import {shifts,train,choices,score,stats} from './engine.js';
+import {shifts,train,choices,score,stats} from './engine.js?v=2';
 const $=id=>document.getElementById(id);
 const query=new URLSearchParams(location.search);
 const lesson=query.get('lesson');
@@ -76,7 +76,7 @@ function draw(){
   $('counter').hidden=!result||r?.fact==null;
   $('tryReserve').value=reserve;
   $('tryValue').textContent=mw(reserve);
-  $('impact').textContent='Подвигай ползунок и сравни затраты с решением выше.';
+  if(city)$('sceneNote').textContent='Синим показан резерв · потяни город, чтобы повернуть';
   const pred=r?r.pred:options[method][1],s=stats(log);
   $('clock').textContent=time(hour)+' UTC';
   $('count').textContent=final?'ИТОГ СМЕНЫ':'ЧАС '+(i+1)+' ИЗ 6';
@@ -107,7 +107,21 @@ function draw(){
       '<strong>Затраты · '+reserve+' + 5 × '+fmt(r.short)+' + '+fmt(Math.max(0,r.err))+' = '+fmt(r.cost)+'</strong><p>Резерв + штраф за дефицит + превышение прогноза. За смену — '+fmt(s.cost)+'.</p>';
   }
   $('action').textContent=final?(week===4?'Повторить смену ↻':'Следующий сценарий →'):result?(log.length===6?'Сравнить методы →':'Дальше · '+time(hour+1)+' →'):'Открыть факт за '+time(hour)+' →';
-  city?.update(hour,r?.short||0,pred+reserve);
+  $('prepared').textContent=fmt(pred)+' + '+reserve+' = '+mw(pred+reserve)+' доступно. Каждая синяя секция на набережной даёт 1 МВт резерва.';
+  if(result && r.fact!=null){
+    out.insertAdjacentHTML('afterbegin','<small>В ЖУРНАЛЕ · '+mw(reserve)+'</small><br>');
+    const variants=Array.from({length:13},(_,v)=>score(shift,i,method,v));
+    const max=Math.max(...variants.map(v=>v.cost));
+    $('costs').replaceChildren(...variants.map(v=>{
+      const b=document.createElement('button');
+      b.title=mw(v.reserve)+' · затраты '+fmt(v.cost);
+      b.setAttribute('aria-label',b.title);
+      b.innerHTML='<i style="height:'+Math.max(2,54*v.cost/max)+'px;background:'+(v.short?'#ff746d':'#78efd5')+'"></i>'+v.reserve;
+      b.onclick=()=>{$('tryReserve').value=v.reserve;preview();};
+      return b;
+    }));
+    preview();
+  }else city?.update(hour,r?.short||0,pred+reserve,reserve,r?.used??0);
 }
 $('action').onclick=()=>{
   if(result){result=false;draw();}
@@ -115,23 +129,28 @@ $('action').onclick=()=>{
   else{log.push(score(shift,log.length,method,reserve));result=true;draw();}
   if(matchMedia('(max-width:900px)').matches)$(result?'feedback':'title').scrollIntoView({block:'start'});
 };
-$('tryReserve').oninput=e=>{
-  const i=log.length-1,original=log[i],extra=Number(e.target.value);
+function preview(){
+  const i=log.length-1,original=log[i],extra=Number($('tryReserve').value);
   const trial=score(shift,i,original.method,extra);
   const diff=trial.cost-original.cost;
   $('tryValue').textContent=mw(extra);
-  $('impact').textContent='Дефицит '+mw(trial.short)+'. Затраты '+fmt(trial.cost)+' ('+(diff>0?'+':'')+fmt(diff)+' к исходным). Ошибка прогноза прежняя.';
+  const balance='<span>В работе '+fmt(trial.used)+'</span> · <span>Свободно '+fmt(trial.free)+'</span> · <span>Дефицит '+mw(trial.short)+'</span>';
+  $('impact').innerHTML=balance+'<br>Затраты <b>'+extra+' + 5 × '+fmt(trial.short)+' + '+fmt(Math.max(0,trial.err))+' = '+fmt(trial.cost)+'</b> '+(diff===0?'(как в журнале)':'('+(diff>0?'+':'')+fmt(diff)+' к записи)');
+  Array.from($('costs').children).forEach((b,j)=>b.setAttribute('aria-pressed',j===extra));
   $('reserve').textContent=mw(extra);$('short').textContent=mw(trial.short);
-  $('state').textContent=trial.short?'Проба · не хватает '+mw(trial.short):'Проба · нагрузка покрыта';
-  city?.update(shift.start+i,trial.short,original.pred+extra);
-};
+  $('state').innerHTML=(extra===original.reserve?'':'Проба · ')+balance;
+  if(city)$('sceneNote').textContent='Секция на набережной = 1 МВт · красное кольцо означает дефицит';
+  city?.update(shift.start+i,trial.short,original.pred+extra,extra,trial.used);
+}
+$('tryReserve').oninput=preview;
 $('mission').onchange=e=>{week=Number(e.target.value);load();};
 $('reset').onclick=()=>load(true);
 $('slider').oninput=e=>{reserve=Number(e.target.value);draw();};
 load();
 try{
-  const {createCity}=await import('./city.js');
-  city=createCity($('city'));draw();
+  const {createCity}=await import('./city.js?v=2');
+  city=createCity($('city'));
+  if(result && log.at(-1)?.fact!=null)preview();else draw();
   $('view').onclick=()=>{$('view').textContent=city.toggle()?'Перспектива':'Вид сверху';};
 }catch(e){
   console.warn(e);

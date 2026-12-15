@@ -20,6 +20,11 @@ for(const shift of shifts){
         const change=score(shift,i,method,reserve);
         assert.equal(change.err,original.err);
         assert.equal(change.pred,original.pred);
+        if(original.fact!=null){
+          near(change.used+change.free,reserve);
+          near(change.used+change.short,Math.max(0,original.fact-original.pred));
+          assert.ok(change.used>=0&&change.free>=0&&change.short>=0);
+        }
         if(original.fact==null){
           assert.equal(change.short,null);assert.equal(change.cost,null);
         }else{

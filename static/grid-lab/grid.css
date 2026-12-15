@@ -43,5 +43,16 @@ button[aria-pressed=true]{color:var(--mint);background:#133637;border-color:var(
 #feedback p{margin:6px 0}#feedback strong{color:var(--orange)}#lesson{font-size:14px}
 table{width:100%;text-align:right;font-size:13px;border-collapse:collapse}th,td{padding:6px 3px;border-bottom:1px solid #465767}td:first-child,th:first-child{text-align:left}
 [hidden]{display:none!important}
+#prepared,#impact{font-size:14px;line-height:1.6;font-variant-numeric:tabular-nums;margin:5px 0}
+#prepared{color:#a5cdff}
+:is(#state,#impact) span{white-space:nowrap;color:var(--mint)}
+:is(#state,#impact) span:nth-of-type(2){color:#89bfff}
+:is(#state,#impact) span:nth-of-type(3){color:#ff938e}
+#costs{display:grid;grid-template-columns:repeat(13,1fr);gap:2px;margin:6px 0}
+#costs button{padding:4px 0;display:flex;flex-direction:column;justify-content:end;align-items:center;gap:4px;border-radius:5px;font-size:12px;background:transparent;border-color:transparent}
+#costs button[aria-pressed=true],#costs button:hover{border-color:var(--mint);background:#193746}
+#costs i{width:72%;opacity:.6;border-radius:3px 3px 0 0}
+#costs button[aria-pressed=true] i{opacity:1}
+@media(max-width:900px){#state{font-size:clamp(10px,2.8vw,13px);padding:4px 6px}}
 @media(max-width:900px){main{display:block}.world{position:relative;height:min(62vw,510px);min-height:335px}aside{padding:20px;min-height:0}header{font-size:13px;height:53px}header strong{font-size:15px}.gauges div{font-size:11px;padding:0 7px}.gauges b{font-size:14px}.gauges{padding:9px 0}.note{display:none}.place{top:10px}.place button{font-size:12px;padding:7px}.time{font-size:19px}#state{font-size:12px;margin-bottom:4px}.place small{font-size:10px}#chart svg{max-height:160px}.week{flex-wrap:wrap}}
 @media(max-width:370px){header strong{display:none}.gauges b{font-size:12px}aside{padding:14px}}

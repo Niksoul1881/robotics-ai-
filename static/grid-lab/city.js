@@ -189,6 +189,25 @@ export function createCity(canvas){
     gs.forEach(g=>g.dispose());all.forEach(g=>g.dispose());
   }
   pieces.clear();
+  // Twelve one-MW slots along the west quay. A slot can be partly used.
+  const spare=lit(0x64abff),missing=lit(0xff524e),idle=solid(0x344c60);
+  const block=new T.BoxGeometry(1,1,1);
+  const dock=mesh(block,road);
+  dock.scale.set(1.7,.65,12.4);dock.position.set(-11.2,-.08,0);
+  const cells=Array.from({length:12},(_,i)=>{
+    const z=i-5.5,base=mesh(block,idle);
+    base.position.set(-11.2,.34,z);base.scale.set(1.4,.21,.87);
+    return [aqua,spare,missing].map(material=>{
+      const bar=mesh(block,material);
+      return (start,width,height)=>{
+        bar.visible=width>1e-8;
+        bar.scale.set(1.32,height,.85*width);
+        bar.position.set(-11.2,.45+height/2,z+.85*(start+width/2-.5));
+      };
+    });
+  });
+  const warning=mesh(new T.RingGeometry(11.95,12.16,96),missing);
+  warning.rotation.x=-Math.PI/2;warning.position.y=.12;
   let angle=.47,tilt=.68,drag=null,top=false,level=1,visible=true;
   const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
   function cameraFit(){
@@ -232,7 +251,14 @@ export function createCity(canvas){
   }
   cameraFit();animate(0);
   return {toggle(){top=!top;cameraFit();return top;},
-    update(hour,short,planned){
+    update(hour,short,planned,reserve,used){
+      warning.visible=short>0;
+      cells.forEach(([active,standby,deficit],i)=>{
+        const part=T.MathUtils.clamp(used-i,0,1);
+        active(0,part,1.65);
+        standby(part,i<reserve?1-part:0,.76);
+        deficit(0,T.MathUtils.clamp(used+short-i,0,1)*(i>=reserve?1:0),2.1);
+      });
       const day=Math.max(0,Math.sin(Math.PI*(hour-6)/14));
       sky.intensity=.87+day*1.35;sun.intensity=.78+day*2.35;rim.intensity=1.2+day*.48;
       sun.position.set((hour-13)*2,4+day*12,6);

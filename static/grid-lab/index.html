@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="ru"><head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Диспетчерская · ML Engineer</title><link rel="stylesheet" href="./grid.css">
+<title>Диспетчерская · ML Engineer</title><link rel="stylesheet" href="./grid.css?v=2">
 </head><body>
 <header><a id="return" href="../applied-ml/">← К курсу</a><strong>Диспетчерская</strong><a href="../python-lab/">Python 3D ↗</a></header>
 <main>
@@ -24,13 +24,16 @@
 <label id="rangeLabel" for="slider">Резерв мощности <b id="extra"></b></label>
 <input id="slider" type="range" min="0" max="12" value="2" step="1">
 <div class="ticks"><span>0 МВт</span><span>6</span><span>12 МВт</span></div>
+<div id="prepared"></div>
 </div>
 <div id="feedback" aria-live="polite"></div>
 <div id="counter" hidden>
   <label for="tryReserve">Что если изменить резерв? <b id="tryValue"></b></label>
   <input id="tryReserve" type="range" min="0" max="12" step="1">
   <div id="impact" aria-live="polite"></div>
-  <small>Проба не меняет журнал решений</small>
+  <div class="ticks"><span>Затраты по вариантам</span><span>Ниже — дешевле</span></div>
+  <div id="costs" aria-label="Выбери резерв в МВт"></div>
+  <small>Нажми на столбик, чтобы проверить вариант. В журнале останется исходное решение.</small>
 </div>
 <button class="submit" id="action"></button>
 <details id="rules"><summary>Цель и правила смены</summary><p>Проведи шесть часов с наименьшими затратами. Перед каждым часом выбери прогноз и резерв. Время ускорено, шаг равен одному часу. Факт открывается только после решения.</p>
@@ -38,4 +41,4 @@
 <p>Все ряды учебные. Подсветка города условно показывает долю непокрытой нагрузки. Это упражнение по машинному обучению, физику реальной сети оно не воспроизводит. Активная смена сохраняется в этом браузере.</p></details>
 <a id="lesson" href="../applied-ml/engineer/grid-linear/">Открыть связанный урок →</a>
 </aside></main>
-<script type="module" src="./dispatch.js"></script></body></html>
+<script type="module" src="./dispatch.js?v=2"></script></body></html>
