@@ -25,15 +25,16 @@ def report(tag, config_name="detector.json"):
     base = re.fullmatch(r"FROM (\S+@sha256:[0-9a-f]{64})", line)
     if base is None:
         raise ValueError("Dockerfile base is not pinned")
-    expected = {name: sha256((ROOT / (config_name if name == "detector.json" else name))
-                             .read_bytes()).hexdigest() for name in RUNTIME}
+    config_bytes = (ROOT / config_name).read_bytes()
+    expected = {name: sha256(config_bytes if name == "detector.json"
+                             else (ROOT / name).read_bytes()).hexdigest() for name in RUNTIME}
     observed = json.loads(docker("run", "--pull=never", "--rm", "--network", "none",
                                  image_id, "python", "-c", INSIDE))
     if observed != expected:
         differing = sorted(name for name in set(observed) | set(expected)
                            if observed.get(name) != expected.get(name))
         raise ValueError(f"image files differ: {', '.join(differing)}")
-    config = json.loads((ROOT / config_name).read_text(encoding="utf-8"))
+    config = json.loads(config_bytes)
     return {"image_id": image_id, "tag": tag, "platform": f"{data['Os']}/{data['Architecture']}",
             "base_in_dockerfile": base[1], "model": config["model"],
             "runtime_sha256": expected}
@@ -41,11 +42,18 @@ def report(tag, config_name="detector.json"):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("--image", default="visual-defect-course:local")
-    parser.add_argument("--config", choices=("detector.json", "detector-candidate.json"),
-                        default="detector.json", help="expected source configuration")
+    parser.add_argument("--config", default="detector.json",
+                        help="expected source configuration: a bundled filename or a local path")
     parser.add_argument("--summary", action="store_true")
     args = parser.parse_args()
-    result = report(args.image, args.config)
+    if args.config in ("detector.json", "detector-candidate.json"):
+        config_path = ROOT / args.config
+    else:
+        config_path = Path(args.config).resolve()
+    try:
+        result = report(args.image, config_path)
+    except (OSError, ValueError) as exc:
+        parser.exit(1, f"image report failed: {exc}\n")
     if args.summary:
         print("base: digest pinned in Dockerfile")
         print("image ID: sha256 recorded")

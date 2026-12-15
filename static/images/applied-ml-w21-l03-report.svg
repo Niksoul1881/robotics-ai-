@@ -1,1 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 220"><title>Что остаётся в отчёте</title><rect width="760" height="220" rx="14" fill="#eef5fb"/><g font-family="Arial,sans-serif" fill="#172944"><text x="30" y="46" font-size="25" font-weight="bold">Что остаётся в отчёте</text><rect x="30" y="65" width="700" height="36" rx="7" fill="#fff"/><text x="46" y="89" font-size="19">Тег, Image ID и платформа</text><rect x="30" y="109" width="700" height="36" rx="7" fill="#fff"/><text x="46" y="133" font-size="19">Объявленная база, версия модели</text><rect x="30" y="153" width="700" height="36" rx="7" fill="#cce2fb"/><text x="46" y="177" font-size="19">Три контрольные суммы</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="236" viewBox="0 0 640 236" font-family="system-ui, sans-serif" font-size="21" fill="#eefaff">
+  <title>Поля отчёта об образе</title>
+  <defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5 0 7Z" fill="#90d5db"/></marker></defs>
+  <rect width="640" height="236" rx="20" fill="#0b283c"/>
+  <text x="30" y="40" font-size="26" font-weight="700">Поля отчёта об образе</text>
+  <rect x="27" y="70" width="199" height="54" rx="14" fill="#13445a"/><text x="126.5" y="104" text-anchor="middle">Идентичность</text><text x="246" y="104" >tag, image_id, платформа</text><rect x="27" y="143" width="199" height="54" rx="14" fill="#13445a"/><text x="126.5" y="177" text-anchor="middle">Входные файлы</text><text x="246" y="177" >База, модель и три хеша</text><text x="30" y="214" font-size="17" fill="#a9d8de">Хеши можно отдельно сверить с выбранным checkout.</text>
+</svg>
