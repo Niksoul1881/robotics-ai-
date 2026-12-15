@@ -1,0 +1,44 @@
+main.workshop{width:100%;margin:0;max-width:none;gap:0}
+main.workshop[hidden]{display:none}
+.workshop .bay{grid-template-rows:auto minmax(0,1fr) auto;min-height:0}
+.workshop .machine{max-height:min(67vw,890px);touch-action:pan-y}
+.workshop .railTop select{max-width:62%;font-weight:650}
+#overlay,#traces,#desk{position:absolute;inset:0;width:100%;height:100%}
+#traces{pointer-events:none;overflow:visible}
+#overlay{pointer-events:none}
+.key,.caption{position:absolute;transform:translate(-50%,-50%);white-space:nowrap;display:flex;flex-direction:column;justify-content:center;align-items:center;color:var(--ink);font-weight:680;line-height:1.35;font-size:clamp(11px,2.2cqw,26px);padding:0}
+.key{border-radius:8px;min-height:0;background:#10293b;border:1px solid var(--ink)}
+.ready .key{background:transparent;border:0}
+button.key{pointer-events:auto}
+button.key:hover,button.key:focus-visible{outline:2px solid var(--ink);background:#78dbff16}
+.caption,.key em{font-size:clamp(10px,1.68cqw,18px);color:var(--ink);font-weight:550}
+.key em{font-size:clamp(9px,1.48cqw,17px)}
+#overlay .grip{pointer-events:auto;cursor:ns-resize;touch-action:none;width:36px;height:36px;background:transparent;border:0;min-height:0}
+#overlay .grip:before{content:'';border-radius:50%;width:14px;height:14px;background:#082a32;border:3px solid var(--ink);box-shadow:0 0 0 5px #77f2d52e}
+#traces .pulse{stroke-dasharray:1.3 13;animation:travel 1.65s linear infinite}
+@keyframes travel{to{stroke-dashoffset:-28.6}}
+@media(prefers-reduced-motion:reduce){#traces .pulse{display:none}}
+#summary{padding:14px 4%;text-align:center;min-height:55px;background:#07131ec9;color:#b1ccdf;font:600 clamp(13px,1.6vw,19px)/1.45 system-ui}
+#summary b{color:var(--a)}
+#handsOn{display:grid;gap:9px;margin:12px 0}
+#handsOn button{min-height:44px}
+#handsOn label{justify-content:space-between}
+#handsOn .switch{justify-content:start;padding:9px 10px;border:1px solid #395069;border-radius:10px;cursor:pointer}
+#handsOn input[type=range]{width:100%;height:25px}
+.workshop .message{font-size:15px}
+.workshop .ok{border-color:var(--a);background:#143c3c}
+#readout:not(.ok){border-color:var(--b)}
+.workshop h1{font-size:clamp(25px,2.35vw,37px)}
+.workshop aside details{margin:18px 0}
+.workshop .machine:not(.ready) .rod{background:var(--ink);border:0}
+@media(max-width:900px){
+ .workshop .railTop select{padding:6px;min-height:34px}
+ .workshop .bay{height:clamp(316px,88vw,475px)}
+ #summary{padding:8px 3%;min-height:37px}
+ .workshop .machine{max-height:72vw}
+ .workshop .message{font-size:14px}
+ .workshop #guide h2{font-size:18px}
+ .workshop .key{font-size:clamp(10px,3cqw,18px)}
+ .workshop .caption{font-size:clamp(9px,2.5cqw,14px)}
+}
+@media(max-height:700px){.workshop .bay{position:relative}}

@@ -2,17 +2,22 @@
 <html lang="ru"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Тренажёры · ML Engineer</title><link rel="stylesheet" href="lab.css">
-<link rel="stylesheet" href="join.css"></head><body>
+<link rel="stylesheet" href="join.css?v=studio1"><link rel="stylesheet" href="panel.css"></head><body>
 <header><a id="back" href="../applied-ml/">← К курсу</a><strong>ML Engineer</strong><a href="../grid-lab/">Диспетчерская ↗</a><a href="../python-lab/">Python 3D ↗</a></header>
-<main>
-<nav aria-label="Тренажёры"><small>ПЕРВЫЕ 50 ЧАСОВ</small><div id="list"></div></nav>
-<section>
-<div class="between"><small id="week"></small><button id="restart">↺ Сначала</button></div>
-<h1></h1><p id="task"></p>
-<div id="controls"></div>
-<div id="scene"></div>
-<div id="result" role="status"></div>
-<details open><summary>Как это записать в коде</summary><pre></pre></details>
-<footer class="between"><a id="lesson"></a><a id="next"></a></footer>
+<main class="joinLab workshop">
+<section class="bay">
+ <div class="railTop"><select id="menu" aria-label="Выбрать тренажёр"></select><button id="view">Вид сверху</button></div>
+ <div class="machine" id="board"><canvas id="desk" aria-hidden="true"></canvas>
+ <svg id="traces" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"></svg>
+ <div id="overlay"></div></div>
+ <div id="summary"></div>
 </section>
-</main><script type="module" src="lab.js?v=join2"></script></body></html>
+<aside>
+ <div class="between"><small id="week"></small><button id="restart">↺ Заново</button></div>
+ <h1 id="title"></h1><div id="progress"></div>
+ <div id="guide"></div><pre id="trace" hidden></pre>
+ <div id="handsOn"></div><div class="message" id="readout" role="status"></div>
+ <details id="source"><summary>Как это записать в коде</summary><pre id="program"></pre></details>
+ <footer class="between"><a id="lesson">Читать урок ↗</a><a id="next"></a></footer>
+</aside>
+</main><script type="module" src="lab.js?v=studio1"></script></body></html>

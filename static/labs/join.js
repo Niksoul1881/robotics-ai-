@@ -20,8 +20,8 @@ export function openJoin(){
  </div>
  <aside><div class="between"><small>SQL　/　НЕДЕЛЯ 2</small><button id="resetJoin">↺ Заново</button></div>
  <h1>Внутри JOIN</h1>
- <div id="progress"></div>
- <div id="guide" aria-live="polite"></div>
+ <div id="joinProgress"></div>
+ <div id="joinGuide" aria-live="polite"></div>
  <div id="choices"></div>
  <div id="settings"><small>УСЛОВИЯ СОЕДИНЕНИЯ</small>
  <label><input id="station" type="checkbox"> Совпадают и час, и станция</label>
@@ -85,7 +85,7 @@ ${keys(both,left)}
 ORDER BY p.id, w.station;`;
   $('total').textContent='Вся таблица · 3 → '+rows.length+' '+(rows.length===5?'строк':'строки');
   $('allRows').innerHTML='<table><tr><th>Откуда</th><th>МВт</th><th>Погода</th><th>°C</th></tr>'+rows.map(({i,j})=>`<tr class="${i===pick?'on':''}"><td>${power[i][0]} ${clock(power[i][1])}</td><td>${power[i][2]}</td><td>${weather[j]?.[0]??'—'}</td><td>${weather[j]?.[2]??'NULL'}</td></tr>`).join('')+'</table>';
-  $('progress').innerHTML=Array.from({length:5},(_,i)=>'<i class="'+(step>=i?'lit':'')+'"></i>').join('');
+  $('joinProgress').innerHTML=Array.from({length:5},(_,i)=>'<i class="'+(step>=i?'lit':'')+'"></i>').join('');
   const tasks=[
    ['Сколько строк получится?','На Севере в 06:00 измерили 80 МВт. В таблице погоды в этот час есть Север и Юг. SQL пока сравнивает только час.',[0,1,2].map(n=>action(n,n+' '+['строк','строка','строки'][n])).join('')],
    ['Одно показание раздвоилось','Обе записи подходят по времени. Так к северным 80 МВт попали и северные −2 °C, и южные +4 °C. Как убрать чужую погоду?',action('key','Сравнивать ещё и станцию')],
@@ -95,7 +95,7 @@ ORDER BY p.id, w.station;`;
   ];
   const [title,text,buttons]=tasks[step];
   const verdict=current.length===0?'Строка пропала. INNER JOIN требует пару.':!hits.length?'84 МВт сохранены. NULL означает, что температура неизвестна.':hits.length===2?'Один час совпал дважды. Одна из температур чужая.':'Час и станция совпали. Получилась одна строка.';
-  $('guide').innerHTML='<h2>'+title+'</h2><p>'+text+'</p>'+(note||step===4?'<div class="message">'+(note||verdict)+'</div>':'');
+  $('joinGuide').innerHTML='<h2>'+title+'</h2><p>'+text+'</p>'+(note||step===4?'<div class="message">'+(note||verdict)+'</div>':'');
   $('choices').innerHTML=buttons;
   $('settings').hidden=step!==4;
   $('total').parentElement.hidden=!reveal;

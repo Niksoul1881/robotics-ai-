@@ -19,10 +19,10 @@
 .ready #paths{display:none}
 .joinLab aside{padding:clamp(18px,2.3vw,36px);border-left:1px solid var(--line);background:#0e1a28}
 .joinLab h1{margin-top:16px}
-#progress{display:flex;gap:6px;margin:18px 0 24px}#progress i{height:4px;border-radius:5px;background:#304356;flex:1}
-#progress .lit{background:var(--a)}
-#guide h2{font-size:21px;line-height:1.25;margin:0 0 10px}
-#guide p{color:#c3d6e2}
+:is(#progress,#joinProgress){display:flex;gap:6px;margin:18px 0 24px}:is(#progress,#joinProgress) i{height:4px;border-radius:5px;background:#304356;flex:1}
+:is(#progress,#joinProgress) .lit{background:var(--a)}
+:is(#guide,#joinGuide) h2{font-size:21px;line-height:1.25;margin:0 0 10px}
+:is(#guide,#joinGuide) p{color:#c3d6e2}
 .message{background:#17313d;border-left:3px solid var(--a);padding:12px;margin:10px 0;border-radius:0 10px 10px 0}
 #choices{display:flex;gap:7px}#choices button{flex:1;min-height:50px;padding:8px 4px;color:var(--a);border-color:#468078}
 #choices button:only-child,#choices button:hover{background:var(--a);color:#082825}
@@ -33,7 +33,7 @@
  .joinLab{display:block}.bay{height:clamp(300px,76vw,480px);min-height:0;z-index:2;box-shadow:0 7px 22px #030c189c}
  .railTop,.railBottom{font-size:12px;padding:5px 3%}.railTop button{font-size:12px;padding:5px;min-height:32px}
  .railBottom{font-size:11px;gap:10px}.railBottom i{width:7px;height:7px;margin:0}
- .joinLab aside{padding:15px 5%}.joinLab h1{font-size:24px;margin:0}#progress{margin:10px 0 14px}
+ .joinLab aside{padding:15px 5%}.joinLab h1{font-size:24px;margin:0}:is(#progress,#joinProgress){margin:10px 0 14px}
  .token{width:24%}.token span{font-size:clamp(9px,2.5cqw,14px)}
 }
 @media(max-height:650px){.bay{position:relative}}
