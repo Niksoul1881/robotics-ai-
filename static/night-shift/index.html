@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="ru">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ночная смена · Игровая лаборатория Python</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#ebf4ff;background:radial-gradient(ellipse at 30% 0,#152739,transparent 58%),#080f19;font:16px/1.45 system-ui,sans-serif;min-height:100vh}
+:root{--ice:#70f5da;--amber:#ffc47a;--edge:#29394c;--soft:#aabed2;--mono:Consolas,monospace}
+main{max-width:1290px;margin:auto;padding:0 24px 24px}header,.row,.controls,nav,.slots,.answers{display:flex;align-items:center;gap:12px}header,.row,nav{justify-content:space-between}
+header{padding:18px 0}a{color:var(--soft);text-decoration:none;font-size:14px}a:hover{color:white}button,select{cursor:pointer;color:inherit;background:#182639;border:1px solid #35485e;border-radius:10px;padding:10px 14px;font:600 14px system-ui;min-height:42px}
+button:hover,select:hover{border-color:var(--ice);background:#243951}button:active{transform:translateY(1px)}button:disabled{opacity:.42;cursor:default}button:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid var(--amber)}
+h1,h2,p{margin:0}h1{font-size:clamp(24px,3vw,38px);letter-spacing:-.04em}h2{font-size:21px;line-height:1.26}nav{margin:0 0 16px}
+.tag,small{font:600 12px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--soft)}.tag{color:var(--ice)}
+.layout{display:grid;grid-template-columns:minmax(0,1.85fr) minmax(375px,1fr);gap:16px;align-items:start}
+.panel{min-width:0;background:#101b2a;border:1px solid var(--edge);border-radius:18px;overflow:hidden}
+#scene{isolation:isolate;position:relative;aspect-ratio:2.08;overflow:hidden;background:#0b1930}
+canvas{position:absolute;width:100%;height:100%;image-rendering:pixelated;z-index:-1}
+.clock{position:absolute;top:5%;left:4%;text-shadow:0 2px 6px #000}.clock b{display:block;font:700 clamp(24px,3vw,38px) var(--mono)}.clock small{color:#d2edff}
+.rack{position:absolute;bottom:10%;width:30%;height:40%;display:flex;flex-direction:column;align-items:center;justify-content:center;border-radius:8px;color:var(--ch);background:repeating-linear-gradient(#06121dee 0 3px,#0b1c28ee 3px 4px);border:2px solid currentColor;box-shadow:0 0 0 4px #0e1a29,0 0 0 6px #586779,0 9px 0 6px #111c2c,inset 0 0 24px #204253;transition:box-shadow .3s}
+.rack:before,.rack:after{content:'';position:absolute;top:-12px;height:5px;width:20%;background:currentColor;box-shadow:0 0 10px currentColor}.rack:before{left:6%}.rack:after{right:6%}
+.rack b{font:700 clamp(26px,4vw,55px)/1.1 var(--mono);text-shadow:0 0 20px currentColor}.rack span{font:700 clamp(14px,1.6vw,22px) var(--mono)}.rack small{font-size:clamp(10px,1vw,13px);letter-spacing:.02em;color:#d4dfeb}
+#memory{left:10%;--ch:var(--ice)}#sensor{right:10%;--ch:var(--amber)}
+#bridge{position:absolute;top:68%;left:41%;width:18%;text-align:center;color:#ffdaa4;background:#0c1a28;border:1px solid #6b654e;font:700 14px var(--mono);padding:4px 0}
+.log{padding:14px 20px 17px;background:#0b1420;border-bottom:1px solid var(--edge)}.slots{gap:7px;margin-top:10px}.slots div{flex:1;background:#132235;border:1px solid #22354c;border-radius:8px;text-align:center;padding:5px 0}
+.slots b{display:block;color:var(--ice);font:700 20px var(--mono)}.slots .current{border:1px dashed var(--ice);background:#133233}.slots small{font-size:11px;letter-spacing:0}
+.decision{padding:18px 20px}.decision p{color:#c3d3e2;margin:7px 0 15px;min-height:2.9em}.answers{gap:10px}.answers button{flex:1;font-size:18px;min-height:50px;background:#20354c}.answers .go{color:#05261f;background:var(--ice)}.answers button:hover{border-color:white}
+.answers .wrong{background:#562d39;border-color:#ff8c8c}.answers .right{border-color:var(--ice);color:var(--ice)}
+.controls{gap:8px}.head,.foot{padding:16px 18px}.head{border-bottom:1px solid var(--edge)}.foot{border-top:1px solid var(--edge)}
+#code{padding:14px 0;background:#0b1522;font:clamp(13px,1.12vw,15px)/2 var(--mono);color:#e2ebfb}
+.line{display:flex;white-space:pre;border-left:3px solid transparent}.line i{font-style:normal;text-align:right;width:30px;margin-right:12px;color:#758ba3;user-select:none}.line.active{background:#153831;border-color:var(--ice)}.line.active i{color:var(--ice)}
+.line em{color:#c4a3ff;font-style:normal}.last{color:var(--ice)}.value{color:var(--amber)}
+#trace{font:15px/1.6 var(--mono);overflow-wrap:anywhere;margin:10px 0 16px}.help{font-size:14px;color:#b9cddd;margin:12px 0 0}#trace strong{color:var(--ice)}
+.foot button{flex:1;padding:9px 6px}.flying{position:fixed;pointer-events:none;background:#09262e;box-shadow:0 0 24px currentColor;border:2px solid currentColor;border-radius:10px;padding:6px 12px;font:700 24px var(--mono);z-index:5}
+.meter{display:flex;gap:4px;margin-top:11px}.meter div{height:4px;flex:1;border-radius:4px;background:#34485d}.meter .lit{background:var(--ice)}
+#award{color:var(--amber);font-size:14px}.head b{font-size:15px}#feedback.bad{color:#ffbfae}
+@media(max-width:930px){.layout{grid-template-columns:1fr}main{max-width:760px;padding:0 12px 20px}#code{font-size:15px}.rack b{font-size:6vw}}
+@media(max-width:590px){nav{align-items:flex-start;flex-direction:column;gap:6px}header{padding:10px 0}select{width:100%}#scene{aspect-ratio:1.55}.rack{width:34%;height:37%}#memory{left:6%}#sensor{right:6%}.rack b{font-size:29px}#bridge{font-size:11px}.log,.decision,.head,.foot{padding:12px}.slots{gap:3px}.slots b{font-size:16px}.slots small{font-size:10px}.answers{flex-wrap:wrap;gap:6px}.answers button{font-size:16px;padding:9px 6px}.decision p{font-size:15px}#code{font-size:clamp(11px,3.55vw,15px)}.line i{width:19px;margin-right:6px}.tag,small{font-size:11px}h2{font-size:19px}.controls button{font-size:13px}#award{font-size:12px}}
+</style>
+<main>
+<header><a href="../applied-ml/">← Все занятия ML Engineer</a><button id="sound" aria-pressed="false">Звук выкл.</button></header>
+<nav><div><div class="tag">Python / Диспетчерская ГЭС</div><h1>Ночная смена</h1></div>
+<select id="mission" aria-label="Выбор смены"><option>01 · Разбор с 03:00</option><option>02 · Ноль и потеря связи</option><option>03 · Самостоятельная смена</option></select></nav>
+<div class="row" style="flex-wrap:wrap;margin-bottom:12px">
+<div class="controls"><button id="mode" aria-pressed="true">▶ Смотреть</button><button id="play">Ⅱ Пауза</button><select id="speed" aria-label="Скорость"><option value="0.5">0,5×</option><option value="1" selected>1×</option><option value="2">2×</option></select></div>
+<button id="quiz" aria-pressed="false">Играть самому</button></div>
+<style>button[aria-pressed=true]:is(#mode,#quiz){background:var(--ice);color:#082329}#scrub{width:100%;accent-color:var(--ice);margin:10px 0;height:20px}#sensor{transition:filter .25s}.line{min-height:1.9em}#code{line-height:1.9}.head{padding:12px 16px}.help{font-size:13px}#trace{margin:4px 0}.foot{padding:12px 16px}#bridge{top:67%}.rack b{font-size:clamp(23px,5vw,47px)}@media(max-width:590px){#scene{aspect-ratio:1.75}#bridge{font-size:10px}.controls{gap:4px}#quiz{flex:auto}.rack b{font-size:25px}.clock b{font-size:22px}.controls select{width:auto;padding:6px}.slots b{font-size:14px}}</style>
+<div class="layout">
+<section class="panel">
+<div id="scene">
+<canvas width="540" height="260" aria-hidden="true"></canvas>
+<div class="clock"><small>Станция «Порог»</small><b id="hour"></b></div>
+<div class="rack" id="memory"><small>Память</small><span>last</span><b id="old"></b></div>
+<div id="bridge"></div>
+<div class="rack" id="sensor"><small>Датчик</small><span>value</span><b id="now"></b></div>
+</div>
+<div class="log"><div class="row"><b>predictions</b><small>Журнал прогнозов · МВт</small></div><div id="journal" class="slots"></div></div>
+<style>
+#livecode{display:none}
+@media(max-width:930px){#livecode{display:block;color:var(--ice);background:#153831;font:14px var(--mono);padding:8px 12px}}
+@media(min-width:931px) and (max-height:900px){main{max-width:1160px}header{padding:7px 0}nav{margin:0 0 6px}nav .tag{display:none}h1{font-size:26px}#scene{aspect-ratio:2.35}.decision{padding:12px 18px}.decision p{min-height:0;margin:6px 0 12px}.log{padding:10px 16px}#code{font-size:13px;padding:7px 0}.help{margin-top:7px}.rack{bottom:9%}}
+</style>
+<div id="livecode"></div>
+<div class="decision" aria-live="polite"><h2 id="question"></h2><p id="feedback"></p><div class="answers" id="answers"></div></div>
+</section>
+<aside class="panel">
+<div class="head"><div class="row"><b id="progress"></b><span id="award"></span></div><div class="meter" id="meter"></div></div>
+<div id="code" aria-label="Полный код функции"></div>
+<div class="foot">
+<small id="state"></small><div id="trace"></div>
+<input type="range" min="0" value="0" id="scrub" aria-label="Перемотка по строкам">
+<div class="controls"><button id="back">← Назад</button><button id="next">Шаг →</button><button id="reset">↻ Заново</button></div>
+<p class="help">Сначала запиши прогноз из памяти. Затем проверь показание датчика и реши, что запомнить для следующего часа. Часы учебные.</p>
+</div>
+</aside>
+</div>
+</main>
+<script src="river.js"></script>
+<script src="game.js"></script>
+</html>
